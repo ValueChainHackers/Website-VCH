@@ -1,5 +1,122 @@
 articles:
 - category: supply-chain
+  description: The Med Emre tanker capsized 25 nautical miles off the coast of the
+    island of Ibiza on November 26.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16579324/capsized-tanker-gets-towed-to-spanish-port
+  pub_date: '2026-11-30T18:17:00'
+  source: SupplyChainBrain
+  title: Capsized Tanker Gets Towed to Spanish Port
+- category: supply-chain
+  description: China would be subject to the highest tariffs of any nation at 40%,
+    followed by Vietnam at 35%
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579317/trump-admin-rolls-out-new-proposed-tariffs-against-14-trade-partners
+  pub_date: '2026-11-30T17:50:38'
+  source: SupplyChainBrain
+  title: Trump Admin Rolls Out New Proposed Tariffs Against 14 Trade Partners
+- category: supply-chain
+  description: Government data shows toy prices have climbed about 13.2% over the
+    last 10 months, roughly three times the pace of overall inflation...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579305/us-holiday-shoppers-face-rare-price-rises-for-playthings
+  pub_date: '2026-11-30T16:39:13'
+  source: SupplyChainBrain
+  title: U.S. Holiday Shoppers Face Rare Price Rises for Playthings
+- category: supply-chain
+  description: USPS shares holiday scam tips covering fake stamps, mystery packages,
+    cloned voices, phony charities, and porch theft before peak season.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/usps-holiday-shipping-scams-counterfeit-postage
+  pub_date: '2026-11-30T14:20:00'
+  source: Supply Chain 24/7
+  title: USPS Shares the Holiday Scams Hitting Shoppers the Hardest
+- category: supply-chain
+  description: Sendero Consulting's Jeff Schar lays out six decisions for manufacturers
+    in 2027, from where to buy parts and hold inventory to who signs off on AI recommendations.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/2027-manufacturing-supply-chain-outlook
+  pub_date: '2026-11-30T13:25:00'
+  source: Supply Chain 24/7
+  title: Six Supply Chain Trends Manufacturers Are Watching in 2027
+- category: supply-chain
+  description: Logistics Management's State of Truckload report examines how carrier
+    exits are driving rates higher and making intermodal more competitive for long
+    hauls.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/truckload-rates-rise-as-carriers-exit
+  pub_date: '2026-11-30T12:56:00'
+  source: Supply Chain 24/7
+  title: 'State of Truckload: Rates Rise as Carriers Leave the Market'
+- category: supply-chain
+  description: A. Duie Pyle's Frank Granieri explains what to ask LTL carriers about
+    heated trailers, terminal stays, and pickup restrictions this winter.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/ltl-freight-freeze-protection
+  pub_date: '2026-11-30T12:38:00'
+  source: Supply Chain 24/7
+  title: Will Your Freight Freeze? What to Ask Your LTL Carrier This Winter
+- category: circular
+  description: Mandatory use of DIWASS for Annex VII documents will begin on 1 September
+    2027, following concerns about authorities' and businesses' readiness. The European
+    Commission and EU Member States have exten...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/eu-delays-digital-paperwork-deadline-for-green-listed-waste-shipments/
+  pub_date: '2026-11-30T09:17:10'
+  source: Circular Online
+  title: EU delays digital paperwork deadline for green-listed waste shipments
+- category: circular
+  description: Council-collected waste sent to landfill fell 67.4% in 2025/26, as
+    energy recovery increased and the recycling rate remained broadly unchanged at
+    50.8%. Northern Ireland's councils sent 46,194 tonnes ...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/northern-irelands-landfill-waste-falls-by-two-thirds-as-recycling-stays-flat/
+  pub_date: '2026-11-30T09:14:55'
+  source: Circular Online
+  title: Northern Ireland’s landfill waste falls by two-thirds as recycling stays
+    flat
+- category: circular
+  description: Defra says government funding within a new GBP10m partnership could
+    help redistribute an additional 8,000 tonnes of surplus food from farms, retailers
+    and manufacturers. The post GBP10m partnership ai...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/10m-partnership-aims-to-keep-surplus-food-out-of-waste/
+  pub_date: '2026-11-30T09:12:22'
+  source: Circular Online
+  title: £10m partnership aims to keep surplus food out of waste
+- category: supply-chain
+  description: U.S. households are paying $45 more each month on gas compared to last
+    year, as well as $120 more on basic bills like electricity...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542542/rising-bills-squeeze-us-household-budgets-ahead-of-holidays
+  pub_date: '2026-11-30T08:00:00'
+  source: SupplyChainBrain
+  title: Rising Bills Squeeze U.S. Household Budgets Ahead of Holidays
+- category: supply-chain
+  description: AI agents are making the most decisions without input from humans when
+    it comes to inventory movements (51% of agentic use cases...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16542522/survey-warehouses-look-to-give-ai-more-autonomy-in-coming-years
+  pub_date: '2026-11-30T08:00:00'
+  source: SupplyChainBrain
+  title: 'Survey: Warehouses Look to Give AI More Autonomy in Coming Years'
+- category: supply-chain
+  description: Many transformation efforts fall short of their goals, not because
+    the technology underperforms, but because individual pieces...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16543074/supply-chain-transformation-is-first-and-foremost-a-leadership-challenge
+  pub_date: '2026-11-30T07:02:00'
+  source: SupplyChainBrain
+  title: Supply Chain Transformation Is, First and Foremost, a Leadership Challenge
+- category: supply-chain
+  description: At first glance, paper looks like the obvious economic choice. That
+    calculation changes once the amount of material required is...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16543067/why-epr-changes-the-packaging-cost-equation
+  pub_date: '2026-11-30T06:44:00'
+  source: SupplyChainBrain
+  title: Why EPR Changes the Packaging Cost Equation
+- category: supply-chain
   description: The enormous electricity that data centers use and other potential
     drawbacks has spurred local officials to adjust their zoning...
   icon: fa-truck
@@ -93,62 +210,6 @@ articles:
   source: Circular Online
   title: EU bans plastic waste exports to non-OECD countries
 - category: supply-chain
-  description: The FTC also accused Shein of making unsubstantiated claims about its
-    supply chain.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16542744/shein-to-pay-100m-to-settle-us-shipping-customer-service-claims
-  pub_date: '2026-11-25T08:00:00'
-  source: SupplyChainBrain
-  title: Shein to Pay $100M to Settle U.S. Shipping, Customer Service Claims
-- category: supply-chain
-  description: The first batch of Tesla trucks is scheduled to arrive before the end
-    of the year, with the remaining vehicles coming in 2027.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/green-energy/article/16542737/port-of-oakland-to-purchase-fleet-of-tesla-ev-semitrucks
-  pub_date: '2026-11-25T08:00:00'
-  source: SupplyChainBrain
-  title: Port of Oakland to Purchase Fleet of Tesla EV Semi-Trucks
-- category: supply-chain
-  description: Supply-chain leaders can't predict every event that will affect them
-    next year. They can decide how prepared they'll be when something...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425350/the-holiday-supply-chain-lesson-plan-to-a-longer-horizon
-  pub_date: '2026-11-25T08:00:00'
-  source: SupplyChainBrain
-  title: 'The Holiday Supply Chain Lesson: Plan to a Longer Horizon'
-- category: supply-chain
-  description: Critical U.S. organizations are absorbing cyberattacks, and their supply
-    chains are taking a disproportionate share of the hits...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16424477/how-will-the-supply-chain-be-impacted-by-ai-threats
-  pub_date: '2026-11-25T08:00:00'
-  source: SupplyChainBrain
-  title: How Will the Supply Chain Be Impacted by AI Threats?
-- category: supply-chain
-  description: The quotas will be in effect for 200 days starting on December 1, while
-    the EU conducts an investigation into the economic impacts...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16542694/eu-to-temporarily-cap-hybrid-vehicle-imports-from-china
-  pub_date: '2026-11-24T18:46:05'
-  source: SupplyChainBrain
-  title: EU to Temporarily Cap Hybrid Vehicle Imports from China
-- category: supply-chain
-  description: Although it's unclear when exactly the new tariffs might be announced,
-    the levies could include China, Japan, South Korea, and...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542691/trump-admin-expected-to-raise-tariffs-against-dozens-of-nations
-  pub_date: '2026-11-24T17:50:32'
-  source: SupplyChainBrain
-  title: Trump Admin Expected to Raise Tariffs Against Dozens of Nations
-- category: supply-chain
-  description: Anwar told the South China Morning Post that Malaysia was not leaning
-    to either China or the U.S., though he found it generally...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542673/us-chip-curbs-wont-impact-malaysias-china-ties-pm-says
-  pub_date: '2026-11-24T16:34:53'
-  source: SupplyChainBrain
-  title: U.S. Chip Curbs Won't Impact Malaysia's China Ties, PM Says
-- category: supply-chain
   description: Modern supply chains are being tested from every direction. Rising
     operating costs, capacity constraints, cargo theft and fraud, cybersecurity threats
     and increasingly demanding customer expectations ...
@@ -174,38 +235,6 @@ articles:
   pub_date: '2026-11-24T15:14:00'
   source: Supply Chain 24/7
   title: Descartes Launches Spot to Help Forwarders Win the Race to Quote
-- category: supply-chain
-  description: Manufacturers can prepare for supplier disruptions by identifying the
-    parts that could halt production and securing backup sources ahead of time.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/supplier-risk-management-manufacturing
-  pub_date: '2026-11-24T14:20:00'
-  source: Supply Chain 24/7
-  title: Could Your Factory Keep Running Through a Three-Week Supplier Shock?
-- category: supply-chain
-  description: A tentative deal covering about 250 port watchmen eases the strike
-    threat at six Los Angeles and Long Beach terminals while a union vote is pending.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/los-angeles-long-beach-port-strike-tentative-deal
-  pub_date: '2026-11-24T14:19:00'
-  source: Supply Chain 24/7
-  title: LA and Long Beach Port Watchmen Reach Tentative Labor Deal
-- category: supply-chain
-  description: Niron Magnetics will build a $1.8 billion rare-earth-free magnet plant
-    in Dothan, Alabama, with about 700 jobs and production in 2029.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/niron-magnetics-dothan-alabama-magnet-plant
-  pub_date: '2026-11-24T13:34:00'
-  source: Supply Chain 24/7
-  title: Niron Magnetics Picks Alabama for $1.8 Billion Magnet Plant
-- category: supply-chain
-  description: ATCC opened a $55 million center in Manassas, Virginia, to make and
-    distribute biological materials for medical research and public health programs.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/atcc-opens-biomanufacturing-center-manassas-virginia
-  pub_date: '2026-11-24T11:28:00'
-  source: Supply Chain 24/7
-  title: ATCC Opens $55 Million Biomanufacturing Center in Manassas, Virginia
 - category: circular
   description: A man who dumped 1,200 tonnes of waste on a World War II airfield in
     Suffolk has been handed a six-month prison term, suspended for a year. The post
@@ -224,31 +253,4 @@ articles:
   pub_date: '2026-11-24T09:11:35'
   source: Circular Online
   title: EU and UK agree to link Emissions Trading Schemes
-- category: circular
-  description: New data reveals Haringey Council reported 94,065 fly-tipping incidents
-    over the last five years, the most for any London Borough. The post New data shows
-    which London boroughs reported most fly-tippi...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/new-data-shows-which-london-boroughs-reported-most-fly-tipping-incidents/
-  pub_date: '2026-11-23T10:37:09'
-  source: Circular Online
-  title: New data shows which London boroughs reported most fly-tipping incidents
-- category: circular
-  description: Biffa has announced Sarwjit Sambhi will replace Michael Topham as CEO
-    after eight years in the role. The post Biffa announces new CEO after Michael
-    Topham steps down appeared first on Circular Online.
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/biffa-announces-new-ceo-after-michael-topham-steps-down/
-  pub_date: '2026-11-23T09:07:50'
-  source: Circular Online
-  title: Biffa announces new CEO after Michael Topham steps down
-- category: circular
-  description: Nearly a third of councils are unable to meet demand for fridge and
-    freezer disposal services, a survey by the Local Government Association found.
-    The post 29% of councils unable to meet demand for fr...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/29-of-councils-unable-to-meet-demand-for-fridge-and-freezer-disposal/
-  pub_date: '2026-11-21T01:01:00'
-  source: Circular Online
-  title: 29% of councils unable to meet demand for fridge and freezer disposal
-last_updated: '2026-11-29T15:11:20.649923'
+last_updated: '2026-11-30T18:31:12.714751'

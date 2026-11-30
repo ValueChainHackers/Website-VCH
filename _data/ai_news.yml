@@ -1,4 +1,37 @@
 articles:
+- category: ai-research
+  description: Manage your Google data with a new setting that lets you opt out of
+    AI training while keeping your Search, Maps, and Shopping history. Update yours.
+  icon: fa-google
+  link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+  pub_date: '2026-11-30T15:00:00'
+  source: Google AI Blog
+  title: We're rolling out a new model training control for Search Services History.
+- category: machine-learning
+  description: Data scientist is still one of tech's most sought-after roles, but
+    the job description of 2026 looks very different from what it did even two years
+    ago. Here's how to build toward it.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed
+  pub_date: '2026-11-30T15:00:00'
+  source: KDnuggets
+  title: The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)
+- category: machine-learning
+  description: Learn to build your first AI agent with 5 practical Python scripts
+    covering tool use, planning, memory, error recovery, and safety.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent
+  pub_date: '2026-11-30T13:00:00'
+  source: KDnuggets
+  title: 5 Useful Python Scripts for Building Your First AI Agent
+- category: ai-research
+  description: MIT researchers developed a system that determines when AI assistance
+    is likely to help or hurt human performance, and offers guidance to improve collaboration.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
+  pub_date: '2026-11-30T05:00:00'
+  source: MIT AI News
+  title: A new model helps AI and humans team up effectively
 - category: machine-learning
   description: A two-stage pipeline for document clustering and LLM-driven topic discovery,
     aided by Scikit-LLM's summarization tools.
@@ -82,22 +115,6 @@ articles:
   pub_date: '2026-11-24T16:00:00'
   source: Google AI Blog
   title: How Gemini is changing the game for Golden State's organization and fans.
-- category: machine-learning
-  description: The process of building a bulletproof Python loader based on Pandas'
-    read_csv() function to turn messy data into pristine data.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/from-messy-to-clean-taming-real-world-csv-files-with-pandas-read_csv
-  pub_date: '2026-11-24T15:00:00'
-  source: KDnuggets
-  title: 'From Messy to Clean: Taming Real-World CSV Files with pandas read_csv()'
-- category: machine-learning
-  description: The most downloaded AI models on Hugging Face aren't the ones you'd
-    expect. Discover why smaller, older, and specialized models dominate the rankings.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-most-downloaded-ai-models-on-hugging-face
-  pub_date: '2026-11-24T13:00:00'
-  source: KDnuggets
-  title: 7 Most Downloaded AI Models on Hugging Face
 - category: ai-research
   description: Analyzing speakers of 21 languages, an MIT study using multilingual
     AI finds the human brain may represent meaning in much the same way.
@@ -201,14 +218,6 @@ articles:
   source: Google AI Blog
   title: The Gemini app is now available on lower-memory Android devices.
 - category: ai-research
-  description: A more flexible training method can make AI text detectors more robust
-    when new models emerge or AI-generated text is disguised to appear human.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/helping-ai-text-detectors-keep-up-with-changing-conditions-1118
-  pub_date: '2026-11-18T05:00:00'
-  source: MIT AI News
-  title: Helping AI text detectors keep up with changing conditions
-- category: ai-research
   description: A user interface displaying the prompt "What can I get done for you?"
     above an input box containing placeholder text "Describe a task".
   icon: fa-google
@@ -239,13 +248,4 @@ articles:
   pub_date: '2026-11-11T18:00:00'
   source: Google AI Blog
   title: 'Gemini Decisions API: Fast, calibrated multimodal decisions'
-- category: ai-research
-  description: Tabletop is a new Google Labs experiment for group collaboration. Build
-    interactive itineraries, polls, and brackets with your team. Join the waitlist.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/
-  pub_date: '2026-11-11T16:00:00'
-  source: Google AI Blog
-  title: 'Try Tabletop: Customizable, collaborative spaces for groups to plan, play
-    and do more together.'
-last_updated: '2026-11-29T15:11:21.297095'
+last_updated: '2026-11-30T18:31:13.492205'
