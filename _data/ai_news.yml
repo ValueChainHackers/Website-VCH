@@ -1,5 +1,72 @@
 articles:
 - category: ai-research
+  description: During this year's Arthur Miller Lecture on Science and Ethics, experts
+    discussed AI and its impacts on children, children's devices, and their behaviors.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/children-ai-and-chatbots-1201
+  pub_date: '2026-12-01T22:00:00'
+  source: MIT AI News
+  title: Children, AI, and chatbots
+- category: ai-research
+  description: The method uses large vision-language models to teach smaller models
+    how to remember key details about a robot's surroundings, making the machines
+    more reactive and resourceful.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
+  pub_date: '2026-12-01T21:35:00'
+  source: MIT AI News
+  title: A new form of memory helps robots learn complex skills
+- category: machine-learning
+  description: From LangGraph to MCP, the tools and protocols separating production-grade
+    agent systems from expensive experiments.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027
+  pub_date: '2026-12-01T15:00:00'
+  source: KDnuggets
+  title: Frameworks That Will Define Agentic AI Development in 2027
+- category: machine-learning
+  description: Data Engineering ZoomCamp offers free access to reading materials,
+    video tutorials, assignments, homeworks, projects, and workshops.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer
+  pub_date: '2026-12-01T13:00:48'
+  source: KDnuggets
+  title: The Only Free Course You Need To Become a Professional Data Engineer
+- category: machine-learning
+  description: Explore five free hands-on workshops covering data engineering, machine
+    learning, MLOps, LLMs, AI agents, and AI development through practical lessons,
+    homework, projects, and community-based learning...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents
+  pub_date: '2026-12-01T13:00:14'
+  source: KDnuggets
+  title: 5 Free Zoomcamps From Data Pipelines to AI Agents
+- category: machine-learning
+  description: Explore 7 popular Rust libraries for building AI agents, with LLM integrations,
+    MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026
+  pub_date: '2026-12-01T13:00:00'
+  source: KDnuggets
+  title: 7 Best Rust Packages for Building AI Agents in 2026
+- category: ai-research
+  description: The U.S. under secretary for science spoke at the 2026 Nano Summit
+    about the Genesis mission, AI acceleration, and the future of education.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
+  pub_date: '2026-11-30T21:00:00'
+  source: MIT AI News
+  title: At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing
+    revolution”
+- category: ai-research
+  description: Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing
+    glasses and a dark green knit polo shirt.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
+  pub_date: '2026-11-30T17:00:00'
+  source: Google AI Blog
+  title: How agents are reshaping software engineering
+- category: ai-research
   description: Manage your Google data with a new setting that lets you opt out of
     AI training while keeping your Search, Maps, and Shopping history. Update yours.
   icon: fa-google
@@ -63,32 +130,6 @@ articles:
   pub_date: '2026-11-26T13:00:00'
   source: KDnuggets
   title: Top 5 Open-Source Alternatives to OpenAI Dots
-- category: machine-learning
-  description: Discover how Alaio Vibecode, an AI app builder for Bitrix24, helps
-    teams create custom CRM analytics dashboards, reporting tools, lead scoring apps,
-    and AI agents.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents
-  pub_date: '2026-11-25T18:00:33'
-  source: KDnuggets
-  title: 'Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps,
-    and AI Agents'
-- category: machine-learning
-  description: Pressure disrupts recall in interviews. Timed mock interviews let you
-    rehearse it.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/why-data-job-candidates-freeze-on-questions-they-already-know
-  pub_date: '2026-11-25T15:00:00'
-  source: KDnuggets
-  title: Why Data Job Candidates Freeze on Questions They Already Know
-- category: machine-learning
-  description: From cybersecurity foundations to defending machine learning systems,
-    agentic pipelines, and large language model applications.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/the-roadmap-to-becoming-an-ai-security-engineer-in-2026
-  pub_date: '2026-11-25T13:00:00'
-  source: KDnuggets
-  title: The Roadmap to Becoming an AI Security Engineer in 2027
 - category: ai-research
   description: '"TangiMap" uses an AI agent to reprogram how buttons, knobs, and sliders
     are used, helping users do things like edit photos and perform music in a more
@@ -98,15 +139,6 @@ articles:
   pub_date: '2026-11-24T19:30:00'
   source: MIT AI News
   title: Agentic system personalizes physical controls to help users “DJ their art”
-- category: machine-learning
-  description: American open-source AI is making a comeback, and this powerful local
-    LLM is proving that fast inference, AI coding agents, and impressive results don't
-    require expensive APIs.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/how-to-run-inkling-2-mini-locally-on-an-rtx-3090-using-unsloth-studio
-  pub_date: '2026-11-24T17:00:00'
-  source: KDnuggets
-  title: How to Run Inkling 2 Mini Locally on an RTX 3090 Using Unsloth Studio
 - category: ai-research
   description: Google Gemini partners with Golden State to power fan experiences and
     business operations for the Warriors, Valkyries, and Chase Center. See the news.
@@ -169,15 +201,6 @@ articles:
   source: MIT AI News
   title: Following the “mathocalypse,” mathematicians consider the future
 - category: ai-research
-  description: An MIT and Dana-Farber Institute-led team used large language models
-    to examine nearly 4,000 studies and hundreds of code repositories, revealing gaps
-    in the information needed to scrutinize and reuse...
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119
-  pub_date: '2026-11-19T22:15:00'
-  source: MIT AI News
-  title: AI helps researchers investigate how thousands of medical studies share code
-- category: ai-research
   description: Gemini spark on a space background
   icon: fa-google
   link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
@@ -192,23 +215,6 @@ articles:
   pub_date: '2026-11-19T17:00:00'
   source: Google AI Blog
   title: Walter Isaacson on curiosity and creativity in the AI age.
-- category: ai-research
-  description: Researchers find air pollution from data center electricity use can
-    affect communities far from the facilities, with some of the highest impacts in
-    the Midwest.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119
-  pub_date: '2026-11-19T14:00:00'
-  source: MIT AI News
-  title: Study reveals data centers’ long-distance damage to air quality
-- category: ai-research
-  description: The speedy microrobot flies without an attached motion-capture system,
-    moving it closer to applications like agriculture or industrial surveillance.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118
-  pub_date: '2026-11-18T19:00:00'
-  source: MIT AI News
-  title: This featherweight, flying robot carries its own sensors and computers
 - category: ai-research
   description: The Google Gemini app now supports lower-memory Android devices. Access
     Gemini Live and custom image creation on your phone. Download the app today.
@@ -240,12 +246,4 @@ articles:
   pub_date: '2026-11-12T18:00:00'
   source: Google AI Blog
   title: Google Search gets a major upgrade with Gemini 4 Hydrogen
-- category: ai-research
-  description: Meet the Gemini Decisions API, powered by our state-of-the-art model
-    Gemini Decision for fast, calibrated multimodal decisions.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/
-  pub_date: '2026-11-11T18:00:00'
-  source: Google AI Blog
-  title: 'Gemini Decisions API: Fast, calibrated multimodal decisions'
-last_updated: '2026-11-30T18:31:13.492205'
+last_updated: '2026-12-02T01:23:27.272377'

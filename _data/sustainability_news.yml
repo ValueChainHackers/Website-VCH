@@ -1,5 +1,139 @@
 articles:
 - category: supply-chain
+  description: The decision marks the end of the automaker's 100-year history of vehicle
+    production in Germany.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany
+  pub_date: '2026-12-01T18:44:00'
+  source: SupplyChainBrain
+  title: Ford to End Vehicle Production in Germany
+- category: supply-chain
+  description: Millennials and Generation Y consumers are attracted all anew to the
+    mall experience that seemed to be fading in popularity even...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/retail/article/16579525/thanksgiving-weekend-shopping-exceeds-nrfs-expectations
+  pub_date: '2026-12-01T17:36:38'
+  source: SupplyChainBrain
+  title: Thanksgiving Weekend Shopping Exceeds NRF’s Expectations
+- category: supply-chain
+  description: Augment raised $100 million to expand its freight and wholesale distribution
+    software and get customers' first automated tasks running sooner.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/augment-100-million-series-b-supply-chain-ai
+  pub_date: '2026-12-01T16:43:00'
+  source: Supply Chain 24/7
+  title: Augment Raises $100 Million to Put AI to Work Beyond Freight Booking
+- category: supply-chain
+  description: Obstacles remain, however, with the route hugging Russia's Arctic coast,
+    risking friction with Western allies seeking to isolate...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/global-gateways/article/16579503/south-korea-pursues-arctic-shipping-route-as-hedge-against-suez-risks
+  pub_date: '2026-12-01T16:25:28'
+  source: SupplyChainBrain
+  title: South Korea Pursues Arctic Shipping Route As Hedge Against Suez Risks
+- category: supply-chain
+  description: Gartner found that procurement chiefs were more likely to report very
+    high value from AI in staff productivity and speed than in purchasing costs and
+    commercial outcomes.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/ai-procurement-productivity-purchasing-costs-survey
+  pub_date: '2026-12-01T15:28:00'
+  source: Supply Chain 24/7
+  title: Procurement Teams See More Value From AI in Speed Than in Lower Costs
+- category: supply-chain
+  description: Johnson & Johnson is investing more than $850 million to expand production
+    in Puerto Rico and increase catheter testing space in Irvine, Calif.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/johnson-johnson-puerto-rico-california-manufacturing-investment
+  pub_date: '2026-12-01T14:53:00'
+  source: Supply Chain 24/7
+  title: Johnson & Johnson Puts $850 Million Into Puerto Rico and California
+- category: supply-chain
+  description: Tenaris will invest $580 million in its Bay City, Texas, mill to add
+    a line designed to treat and finish 300,000 tons of steel pipe a year.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/tenaris-bay-city-texas-steel-pipe-mill-expansion
+  pub_date: '2026-12-01T14:07:00'
+  source: Supply Chain 24/7
+  title: Tenaris Bets $580 Million on Steel Pipe Finishing in Bay City, Texas
+- category: supply-chain
+  description: Plus One Robotics' Erik Nieves explains where robots help warehouses
+    handle the holiday rush and when workers need to step in to keep orders moving.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warehouse-robots-workers-holiday-shipping-rush
+  pub_date: '2026-12-01T14:06:00'
+  source: Supply Chain 24/7
+  title: Where Warehouse Robots Help Most When Holiday Orders Pile Up
+- category: circular
+  description: A new text ahead of UN talks in March would put primary plastic production
+    outside the treaty's scope while asking countries to set targets for collection
+    and recycling. Ocean Conservancy says that ap...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/plastics-treaty-chair-proposes-excluding-production-limits-from-global-deal/
+  pub_date: '2026-12-01T09:57:06'
+  source: Circular Online
+  title: Plastics treaty chair proposes excluding production limits from global deal
+- category: circular
+  description: A recycled-content threshold due in 2028 would move to 2040 under revised
+    EU sustainable finance rules. The European Waste Management Association says the
+    delay weakens the case for investing in recyc...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/eu-pushes-65-recycled-plastic-benchmark-back-12-years-as-recyclers-warn-on-investment/
+  pub_date: '2026-12-01T09:47:12'
+  source: Circular Online
+  title: EU pushes 65% recycled plastic benchmark back 12 years as recyclers warn
+    on investment
+- category: circular
+  description: Serious pollution incidents linked to waste management in England have
+    fallen to their lowest level since 2019, according to the Environment Agency.
+    The post Serious waste pollution incidents fall 47%...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/serious-waste-pollution-incidents-fall-47-in-england-as-poor-permit-ratings-rise/
+  pub_date: '2026-12-01T09:38:16'
+  source: Circular Online
+  title: Serious waste pollution incidents fall 47% in England as poor permit ratings
+    rise
+- category: supply-chain
+  description: The push comes as Mexico faces pressure from the Trump administration
+    to tighten rules governing the origin of goods.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579378/mexico-urges-asian-trade-partners-to-crack-down-on-tariff-dodging
+  pub_date: '2026-12-01T08:00:00'
+  source: SupplyChainBrain
+  title: Mexico Urges Asian Trade Partners to Crack Down On Tariff Dodging
+- category: supply-chain
+  description: Of the 351 discount deals on Amazon products reviewed during last year's
+    holiday sales events, just over 29% were priced the same...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/e-commerce-omni-channel/article/16579365/report-nearly-a-third-of-amazon-holiday-deals-offer-no-savings
+  pub_date: '2026-12-01T08:00:00'
+  source: SupplyChainBrain
+  title: 'Report: Nearly a Third of Amazon Holiday Deals Offer No Savings'
+- category: supply-chain
+  description: A safety data sheet is meant to travel with every chemical product,
+    from maker to distributor to buyer to site. But problems can...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16424482/why-sds-handoffs-are-the-weak-link-in-chemical-supply-chains
+  pub_date: '2026-12-01T08:00:00'
+  source: SupplyChainBrain
+  title: Why SDS Handoffs Are the Weak Link in Chemical Supply Chains
+- category: supply-chain
+  description: Needed components and infrastructure come from companies serving markets
+    other than data centers, too.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/special-report/article/16542217/beyond-the-data-center-the-ai-shockwaves-reshaping-supply-chains
+  pub_date: '2026-12-01T05:35:00'
+  source: SupplyChainBrain
+  title: 'Beyond the Data Center: The AI Shockwaves Reshaping Supply Chains'
+- category: supply-chain
+  description: An Amazon Prime Air drone hit a fiber-optic cable and crashed onto
+    a garage roof in Huntington Woods, Michigan, prompting an FAA investigation.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation
+  pub_date: '2026-11-30T18:49:00'
+  source: Supply Chain 24/7
+  title: Amazon Drone Drops Off Shampoo, Then Crashes Onto a Garage Roof
+- category: supply-chain
   description: The Med Emre tanker capsized 25 nautical miles off the coast of the
     island of Ibiza on November 26.
   icon: fa-truck
@@ -84,46 +218,6 @@ articles:
   pub_date: '2026-11-30T09:12:22'
   source: Circular Online
   title: £10m partnership aims to keep surplus food out of waste
-- category: supply-chain
-  description: U.S. households are paying $45 more each month on gas compared to last
-    year, as well as $120 more on basic bills like electricity...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16542542/rising-bills-squeeze-us-household-budgets-ahead-of-holidays
-  pub_date: '2026-11-30T08:00:00'
-  source: SupplyChainBrain
-  title: Rising Bills Squeeze U.S. Household Budgets Ahead of Holidays
-- category: supply-chain
-  description: AI agents are making the most decisions without input from humans when
-    it comes to inventory movements (51% of agentic use cases...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16542522/survey-warehouses-look-to-give-ai-more-autonomy-in-coming-years
-  pub_date: '2026-11-30T08:00:00'
-  source: SupplyChainBrain
-  title: 'Survey: Warehouses Look to Give AI More Autonomy in Coming Years'
-- category: supply-chain
-  description: Many transformation efforts fall short of their goals, not because
-    the technology underperforms, but because individual pieces...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16543074/supply-chain-transformation-is-first-and-foremost-a-leadership-challenge
-  pub_date: '2026-11-30T07:02:00'
-  source: SupplyChainBrain
-  title: Supply Chain Transformation Is, First and Foremost, a Leadership Challenge
-- category: supply-chain
-  description: At first glance, paper looks like the obvious economic choice. That
-    calculation changes once the amount of material required is...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16543067/why-epr-changes-the-packaging-cost-equation
-  pub_date: '2026-11-30T06:44:00'
-  source: SupplyChainBrain
-  title: Why EPR Changes the Packaging Cost Equation
-- category: supply-chain
-  description: The enormous electricity that data centers use and other potential
-    drawbacks has spurred local officials to adjust their zoning...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16543008/why-97-ny-towns-halted-data-centers-on-top-of-state-pause
-  pub_date: '2026-11-27T14:13:00'
-  source: SupplyChainBrain
-  title: Why 97 NY Towns Halted Data Centers on Top of State Pause
 - category: circular
   description: PackUK has published confirmed Extended Producer Responsibility (EPR)
     for packaging waste disposal fees for 2026/27. The post PackUK publishes confirmed
@@ -160,97 +254,4 @@ articles:
   pub_date: '2026-11-26T08:30:00'
   source: Circular Online
   title: Proposals to abolish Environment Agency based on ‘flawed logic’, CIWM warns
-- category: supply-chain
-  description: The IMO finds that even a light layer of small calcareous growth on
-    a container ship can increase greenhouse gas emissions by...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16543062/eu-decision-on-biocide-antifoulings-prompts-objection-from-manufacturer
-  pub_date: '2026-11-25T18:11:54'
-  source: SupplyChainBrain
-  title: EU Decision on Biocide Anti-Foulings Prompts Objection from Manufacturer
-- category: supply-chain
-  description: The post-Thanksgiving spree has long represented a lucrative sales
-    opportunity, but more frequent and sophisticated cyberattacks...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16543011/retailers-face-rising-ai-cyberattack-threat-ahead-of-black-friday-many-uninsured
-  pub_date: '2026-11-25T14:27:03'
-  source: SupplyChainBrain
-  title: Retailers Face Rising AI Cyberattack Threat Ahead of Black Friday, Many Uninsured
-- category: supply-chain
-  description: Shein will pay $100 million to settle FTC charges over late deliveries,
-    deleted bad reviews, and a customer service line staffed by five people.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/shein-ftc-100-million-settlement-shipping-reviews
-  pub_date: '2026-11-25T12:12:00'
-  source: Supply Chain 24/7
-  title: Shein to Pay $100 Million Over Late Packages and Deleted Bad Reviews
-- category: supply-chain
-  description: Retailers expect 19% of holiday sales to be returned as they prepare
-    for more fraud and try to keep returns easy for shoppers.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/holiday-returns-fraud-happy-returns-2026
-  pub_date: '2026-11-25T12:11:00'
-  source: Supply Chain 24/7
-  title: Retailers Expect 19% of 2026 Holiday Sales to Come Back as Returns
-- category: supply-chain
-  description: The U.S. revised its 50% tariff list for Canadian goods on October
-    30, giving importers a reason to recheck product codes and landed costs.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/us-canada-tariff-changes-importer-compliance
-  pub_date: '2026-11-25T12:04:00'
-  source: Supply Chain 24/7
-  title: U.S. Tariffs on Canadian Goods Have Changed. What Should Importers Do?
-- category: circular
-  description: The European Union has banned the export of plastic waste to non-OECD
-    countries until at least May 2029. The post EU bans plastic waste exports to non-OECD
-    countries appeared first on Circular Online.
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/eu-bans-plastic-waste-exports-to-non-oecd-countries/
-  pub_date: '2026-11-25T09:27:58'
-  source: Circular Online
-  title: EU bans plastic waste exports to non-OECD countries
-- category: supply-chain
-  description: Modern supply chains are being tested from every direction. Rising
-    operating costs, capacity constraints, cargo theft and fraud, cybersecurity threats
-    and increasingly demanding customer expectations ...
-  icon: fa-box
-  link: https://www.supplychain247.com/paper/beyond-the-rate-five-measures-of-transportation-quality-that-matter-more-than-ever
-  pub_date: '2026-11-24T16:00:00'
-  source: Supply Chain 24/7
-  title: 'Beyond the Rate: Five Measures of Transportation Quality That Matter More
-    Than Ever'
-- category: supply-chain
-  description: RELEX has bought London-based autone and is folding it into RELEX Lifestyle,
-    a new unit built for fashion, sports, and lifestyle brands.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/relex-acquires-autone-fashion-inventory-planning
-  pub_date: '2026-11-24T15:31:00'
-  source: Supply Chain 24/7
-  title: RELEX Acquires Autone, Launches New Unit for Fashion and Lifestyle
-- category: supply-chain
-  description: Descartes Spot turns a port pair into a full freight quote, letting
-    forwarders answer 90% of requests in 30 seconds or less.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/descartes-spot-freight-forwarder-quoting-tool
-  pub_date: '2026-11-24T15:14:00'
-  source: Supply Chain 24/7
-  title: Descartes Launches Spot to Help Forwarders Win the Race to Quote
-- category: circular
-  description: A man who dumped 1,200 tonnes of waste on a World War II airfield in
-    Suffolk has been handed a six-month prison term, suspended for a year. The post
-    Suspended sentence for man who dumped waste on WWII...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/suspended-sentence-for-man-who-dumped-waste-on-wwii-airfield/
-  pub_date: '2026-11-24T10:33:23'
-  source: Circular Online
-  title: Suspended sentence for man who dumped waste on WWII airfield
-- category: circular
-  description: The EU and UK have announced an agreement to link their Emissions Trading
-    Schemes (ETS), with the aim of going operational by 2028. The post EU and UK agree
-    to link Emissions Trading Schemes appeared ...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/eu-and-uk-agree-to-link-emissions-trading-schemes/
-  pub_date: '2026-11-24T09:11:35'
-  source: Circular Online
-  title: EU and UK agree to link Emissions Trading Schemes
-last_updated: '2026-11-30T18:31:12.714751'
+last_updated: '2026-12-02T01:23:26.852907'
