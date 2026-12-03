@@ -1,5 +1,129 @@
 articles:
 - category: supply-chain
+  description: At least 50 ships carrying oil, liquefied petroleum, chemical products
+    and other substances were reportedly targeted by hackers...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579733/dozens-of-tankers-targeted-in-cyberattacks-potentially-linked-to-iran
+  pub_date: '2026-12-02T20:38:00'
+  source: SupplyChainBrain
+  title: Dozens of Tankers Targeted in Cyberattacks Potentially Linked to Iran
+- category: supply-chain
+  description: A faulty router prompted a flood of automated connection requests that
+    overwhelmed the agency's network, but the FAA should have...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-partly-fault-of-poor-faa-oversight
+  pub_date: '2026-12-02T19:34:00'
+  source: SupplyChainBrain
+  title: Nationwide Ground Stop Partly Fault of Poor FAA Oversight
+- category: supply-chain
+  description: Pigment's Kyle Rish explains how supply chain teams can start with
+    a low-risk task and decide when to trust AI with bigger planning decisions.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/ai-supply-chain-planning-trust-kyle-rish
+  pub_date: '2026-12-02T17:55:00'
+  source: Supply Chain 24/7
+  title: Your CEO Wants AI in Supply Chain Planning. Where Do You Start?
+- category: supply-chain
+  description: Warren Buffett called his BNSF deal a bet on America's future, and
+    the railroad now moves more than 5 million intermodal shipments a year.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warren-buffett-bnsf-freight-rail
+  pub_date: '2026-12-02T16:03:00'
+  source: Supply Chain 24/7
+  title: Why Warren Buffett Made a $44 Billion Bet on U.S. Freight Rail
+- category: supply-chain
+  description: This will bring the state to more than 70 new stores this year, on
+    top of about 60 Aldi stores opened in Florida in 2025.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16579684/aldi-opening-14-florida-stores-in-massive-endofyear-push
+  pub_date: '2026-12-02T15:21:11'
+  source: SupplyChainBrain
+  title: Aldi Opening 14 Florida Stores in Massive End-of-Year Push
+- category: supply-chain
+  description: FedEx ordered 16 Boeing cargo jets, with deliveries through 2034, as
+    it prepares to retire its aging three-engine MD-11 freighters by 2032.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/fedex-boeing-16-cargo-jets-md-11-replacement
+  pub_date: '2026-12-02T14:53:00'
+  source: Supply Chain 24/7
+  title: FedEx Orders 16 Boeing Cargo Jets to Replace Its Aging Freighters
+- category: supply-chain
+  description: U.S. manufacturing grew for an 11th straight month in November as new
+    orders and hiring picked up, while production growth slowed from October.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/us-manufacturing-november-2026-ism-pmi-new-orders
+  pub_date: '2026-12-02T13:00:00'
+  source: Supply Chain 24/7
+  title: U.S. Manufacturing Grows for 11th Straight Month as New Orders Pick Up
+- category: supply-chain
+  description: Foxconn will build modular AI data center units in Houston, while NVIDIA
+    works with colleges and a union local to train data center workers.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/nvidia-foxconn-houston-modular-ai-data-centers
+  pub_date: '2026-12-02T11:02:00'
+  source: Supply Chain 24/7
+  title: NVIDIA Shifts AI Data Center Assembly to Foxconn’s Houston Factory
+- category: circular
+  description: Operators who rely on exemptions to treat end-of-life tyres mechanically,
+    recover scrap metal or use depolluted vehicles for parts will need environmental
+    permits to continue those activities. The ref...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/parliament-approves-plans-to-scrap-three-waste-exemptions-in-england/
+  pub_date: '2026-12-02T09:45:45'
+  source: Circular Online
+  title: Parliament approves plans to scrap three waste exemptions in England
+- category: circular
+  description: More than 2,100 producers reported some red-rated paper and card in
+    2025. Under PackUK's confirmed 2026/27 disposal fees, red-rated paper and card
+    costs GBP59 more per tonne than green-rated material....
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/more-than-4600-producers-reported-red-rated-packaging-under-pepr/
+  pub_date: '2026-12-02T09:29:10'
+  source: Circular Online
+  title: More than 4,600 producers reported red-rated packaging under pEPR
+- category: circular
+  description: Reloop expects the UK to have the world's largest centrally managed
+    deposit return scheme. The post Deposit return schemes reach 415 million people
+    as UK launches bottle and can tests appeared first o...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/deposit-return-schemes-reach-415-million-people-as-uk-launches-bottle-and-can-tests/
+  pub_date: '2026-12-02T09:20:33'
+  source: Circular Online
+  title: Deposit return schemes reach 415 million people as UK launches bottle and
+    can tests
+- category: supply-chain
+  description: U.S. consumers continue to increase spending despite economic strictures,
+    according to figures from the NRF for the Thanksgiving...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/scb-feature/article/16579586/is-ai-driving-shoppers-this-holiday-season
+  pub_date: '2026-12-02T08:00:00'
+  source: SupplyChainBrain
+  title: Is AI Driving Shoppers This Holiday Season?
+- category: supply-chain
+  description: Nvidia plans to install its Blackwell and Rubin graphics processing
+    unit chips in Israeli data centers that are set to come online...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579555/nvidia-to-supply-israel-with-200k-advanced-chips
+  pub_date: '2026-12-02T08:00:00'
+  source: SupplyChainBrain
+  title: Nvidia to Supply Israel With 200K Advanced Chips
+- category: supply-chain
+  description: The export controls include four-legged robot dogs and wheel-legged
+    robots that meet certain high-performance criteria.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/global-trade-management/article/16579539/china-introduces-new-export-controls-for-advanced-robotics
+  pub_date: '2026-12-02T08:00:00'
+  source: SupplyChainBrain
+  title: China Introduces New Export Controls for Advanced Robotics
+- category: supply-chain
+  description: A successful automation project requires both clearly defined responsibilities
+    and someone willing to own the outcome when those...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/special-report/article/16425620/the-ownership-gap-where-automation-projects-lose-their-owner
+  pub_date: '2026-12-02T08:00:00'
+  source: SupplyChainBrain
+  title: 'The Ownership Gap: Where Automation Projects Lose Their Owner'
+- category: supply-chain
   description: The decision marks the end of the automaker's 100-year history of vehicle
     production in Germany.
   icon: fa-truck
@@ -93,103 +217,6 @@ articles:
   source: Circular Online
   title: Serious waste pollution incidents fall 47% in England as poor permit ratings
     rise
-- category: supply-chain
-  description: The push comes as Mexico faces pressure from the Trump administration
-    to tighten rules governing the origin of goods.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579378/mexico-urges-asian-trade-partners-to-crack-down-on-tariff-dodging
-  pub_date: '2026-12-01T08:00:00'
-  source: SupplyChainBrain
-  title: Mexico Urges Asian Trade Partners to Crack Down On Tariff Dodging
-- category: supply-chain
-  description: Of the 351 discount deals on Amazon products reviewed during last year's
-    holiday sales events, just over 29% were priced the same...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/e-commerce-omni-channel/article/16579365/report-nearly-a-third-of-amazon-holiday-deals-offer-no-savings
-  pub_date: '2026-12-01T08:00:00'
-  source: SupplyChainBrain
-  title: 'Report: Nearly a Third of Amazon Holiday Deals Offer No Savings'
-- category: supply-chain
-  description: A safety data sheet is meant to travel with every chemical product,
-    from maker to distributor to buyer to site. But problems can...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16424482/why-sds-handoffs-are-the-weak-link-in-chemical-supply-chains
-  pub_date: '2026-12-01T08:00:00'
-  source: SupplyChainBrain
-  title: Why SDS Handoffs Are the Weak Link in Chemical Supply Chains
-- category: supply-chain
-  description: Needed components and infrastructure come from companies serving markets
-    other than data centers, too.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/special-report/article/16542217/beyond-the-data-center-the-ai-shockwaves-reshaping-supply-chains
-  pub_date: '2026-12-01T05:35:00'
-  source: SupplyChainBrain
-  title: 'Beyond the Data Center: The AI Shockwaves Reshaping Supply Chains'
-- category: supply-chain
-  description: An Amazon Prime Air drone hit a fiber-optic cable and crashed onto
-    a garage roof in Huntington Woods, Michigan, prompting an FAA investigation.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/amazon-drone-crash-huntington-woods-faa-investigation
-  pub_date: '2026-11-30T18:49:00'
-  source: Supply Chain 24/7
-  title: Amazon Drone Drops Off Shampoo, Then Crashes Onto a Garage Roof
-- category: supply-chain
-  description: The Med Emre tanker capsized 25 nautical miles off the coast of the
-    island of Ibiza on November 26.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16579324/capsized-tanker-gets-towed-to-spanish-port
-  pub_date: '2026-11-30T18:17:00'
-  source: SupplyChainBrain
-  title: Capsized Tanker Gets Towed to Spanish Port
-- category: supply-chain
-  description: China would be subject to the highest tariffs of any nation at 40%,
-    followed by Vietnam at 35%
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579317/trump-admin-rolls-out-new-proposed-tariffs-against-14-trade-partners
-  pub_date: '2026-11-30T17:50:38'
-  source: SupplyChainBrain
-  title: Trump Admin Rolls Out New Proposed Tariffs Against 14 Trade Partners
-- category: supply-chain
-  description: Government data shows toy prices have climbed about 13.2% over the
-    last 10 months, roughly three times the pace of overall inflation...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16579305/us-holiday-shoppers-face-rare-price-rises-for-playthings
-  pub_date: '2026-11-30T16:39:13'
-  source: SupplyChainBrain
-  title: U.S. Holiday Shoppers Face Rare Price Rises for Playthings
-- category: supply-chain
-  description: USPS shares holiday scam tips covering fake stamps, mystery packages,
-    cloned voices, phony charities, and porch theft before peak season.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/usps-holiday-shipping-scams-counterfeit-postage
-  pub_date: '2026-11-30T14:20:00'
-  source: Supply Chain 24/7
-  title: USPS Shares the Holiday Scams Hitting Shoppers the Hardest
-- category: supply-chain
-  description: Sendero Consulting's Jeff Schar lays out six decisions for manufacturers
-    in 2027, from where to buy parts and hold inventory to who signs off on AI recommendations.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/2027-manufacturing-supply-chain-outlook
-  pub_date: '2026-11-30T13:25:00'
-  source: Supply Chain 24/7
-  title: Six Supply Chain Trends Manufacturers Are Watching in 2027
-- category: supply-chain
-  description: Logistics Management's State of Truckload report examines how carrier
-    exits are driving rates higher and making intermodal more competitive for long
-    hauls.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/truckload-rates-rise-as-carriers-exit
-  pub_date: '2026-11-30T12:56:00'
-  source: Supply Chain 24/7
-  title: 'State of Truckload: Rates Rise as Carriers Leave the Market'
-- category: supply-chain
-  description: A. Duie Pyle's Frank Granieri explains what to ask LTL carriers about
-    heated trailers, terminal stays, and pickup restrictions this winter.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/ltl-freight-freeze-protection
-  pub_date: '2026-11-30T12:38:00'
-  source: Supply Chain 24/7
-  title: Will Your Freight Freeze? What to Ask Your LTL Carrier This Winter
 - category: circular
   description: Mandatory use of DIWASS for Annex VII documents will begin on 1 September
     2027, following concerns about authorities' and businesses' readiness. The European
@@ -227,31 +254,4 @@ articles:
   pub_date: '2026-11-27T09:11:49'
   source: Circular Online
   title: PackUK publishes confirmed EPR fees for 2026/27
-- category: circular
-  description: 'News updates written by CIWM''s commercial partners. ELT Global Second-Hand
-    Textiles: An Industry Unravelling Vision Techniques Vision Techniques join the
-    nation raising vital funds for Children in Nee...'
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/news-in-brief-commercial-partner-news-27-november/
-  pub_date: '2026-11-27T08:30:00'
-  source: Circular Online
-  title: News in Brief | Commercial Partner News 27 November
-- category: circular
-  description: Waste carrier licence applications more than doubled following the
-    launch of the first phase of mandatory Digital Waste Tracking (DWT), new data
-    shows. The post Waste carrier licence applications more...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/waste-carrier-licence-applications-more-than-double-following-dwt/
-  pub_date: '2026-11-26T10:34:41'
-  source: Circular Online
-  title: Waste carrier licence applications more than double following DWT
-- category: circular
-  description: Minister's plans to potentially abolish the Environment Agency and
-    Natural England are based on 'flawed logic', CIWM warns. The post Proposals to
-    abolish Environment Agency based on 'flawed logic', CI...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/proposals-to-abolish-environment-agency-based-on-flawed-logic-ciwm-warns/
-  pub_date: '2026-11-26T08:30:00'
-  source: Circular Online
-  title: Proposals to abolish Environment Agency based on ‘flawed logic’, CIWM warns
-last_updated: '2026-12-02T01:23:26.852907'
+last_updated: '2026-12-03T06:23:24.727205'

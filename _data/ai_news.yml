@@ -1,4 +1,21 @@
 articles:
+- category: machine-learning
+  description: A practical, distribution-free way to make any model report its own
+    uncertainty.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/a-guide-to-conformal-prediction
+  pub_date: '2026-12-02T15:00:00'
+  source: KDnuggets
+  title: Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction
+- category: machine-learning
+  description: Ten free GitHub repositories, arranged as a learning path, that take
+    you from SQL interview practice and realistic sample data to window functions,
+    query performance tuning, and production analytics w...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science
+  pub_date: '2026-12-02T13:00:00'
+  source: KDnuggets
+  title: 10 GitHub Repositories to Master SQL for Data Science
 - category: ai-research
   description: During this year's Arthur Miller Lecture on Science and Ethics, experts
     discussed AI and its impacts on children, children's devices, and their behaviors.
@@ -115,21 +132,6 @@ articles:
   pub_date: '2026-11-27T13:00:00'
   source: KDnuggets
   title: 10 GitHub Repositories to Master AI Decision Models
-- category: machine-learning
-  description: The skills that keep you irreplaceable when AI handles the boilerplate.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work
-  pub_date: '2026-11-26T15:00:00'
-  source: KDnuggets
-  title: How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work
-- category: machine-learning
-  description: Explore top open-source alternatives to OpenAI Dots for building always-on
-    AI agents with persistent memory, task automation, custom skills, and local deployment.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots
-  pub_date: '2026-11-26T13:00:00'
-  source: KDnuggets
-  title: Top 5 Open-Source Alternatives to OpenAI Dots
 - category: ai-research
   description: '"TangiMap" uses an AI agent to reprogram how buttons, knobs, and sliders
     are used, helping users do things like edit photos and perform music in a more
@@ -246,4 +248,4 @@ articles:
   pub_date: '2026-11-12T18:00:00'
   source: Google AI Blog
   title: Google Search gets a major upgrade with Gemini 4 Hydrogen
-last_updated: '2026-12-02T01:23:27.272377'
+last_updated: '2026-12-03T06:23:25.361335'
