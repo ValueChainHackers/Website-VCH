@@ -1,20 +1,127 @@
 articles:
 - category: supply-chain
-  description: At least 50 ships carrying oil, liquefied petroleum, chemical products
-    and other substances were reportedly targeted by hackers...
+  description: Saudi Arabia and the UAE accounted for most of the decline, with loadings
+    falling to 7.7 million bpd and 4.7 million bpd respectively...
   icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579733/dozens-of-tankers-targeted-in-cyberattacks-potentially-linked-to-iran
-  pub_date: '2026-12-02T20:38:00'
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16579946/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high
+  pub_date: '2026-12-04T08:00:00'
   source: SupplyChainBrain
-  title: Dozens of Tankers Targeted in Cyberattacks Potentially Linked to Iran
+  title: Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High
 - category: supply-chain
-  description: A faulty router prompted a flood of automated connection requests that
-    overwhelmed the agency's network, but the FAA should have...
+  description: 2024 marked the third straight year in which annual congestion costs
+    were above $120 billion.
   icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579726/nationwide-ground-stop-partly-fault-of-poor-faa-oversight
-  pub_date: '2026-12-02T19:34:00'
+  link: https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16579934/traffic-congestion-cost-trucking-industry-128b-in-2024
+  pub_date: '2026-12-04T08:00:00'
   source: SupplyChainBrain
-  title: Nationwide Ground Stop Partly Fault of Poor FAA Oversight
+  title: Traffic Congestion Cost Trucking Industry $128B in 2024
+- category: supply-chain
+  description: The risk lies in creating a plausible model output that moves real
+    material, labor and capacity before anyone with authority has...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425099/ai-boms-arent-the-only-governance-gap
+  pub_date: '2026-12-04T08:00:00'
+  source: SupplyChainBrain
+  title: AI BOMs Aren't the Only Governance Gap
+- category: supply-chain
+  description: With the season tilting later each year, the risk window has moved
+    past Christmas, and the plan has to move with it.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/retail/article/16424575/why-holiday-inventory-planning-doesnt-end-at-christmas
+  pub_date: '2026-12-04T08:00:00'
+  source: SupplyChainBrain
+  title: Why Holiday Inventory Planning Doesn't End at Christmas
+- category: supply-chain
+  description: The satellite was built by Chinese company Chang Guang Satellite Technology
+    Co. and then sold to Iran's Revolutionary Guard.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579889/nvidia-chips-reportedly-used-to-train-ai-for-iranian-military-satellite
+  pub_date: '2026-12-03T19:51:53'
+  source: SupplyChainBrain
+  title: Nvidia Chips Reportedly Used to Train AI for Iranian Military Satellite
+- category: supply-chain
+  description: The recall covers certain 2020-2022 Ford Escape SUVs, as well as 2021-2024
+    Ford Bronco Sport vehicles sold in the U.S. and U.S...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16579881/ford-recalls-700k-vehicles-at-risk-for-carbon-monoxide-leak
+  pub_date: '2026-12-03T18:09:31'
+  source: SupplyChainBrain
+  title: Ford Recalls 700K+ Vehicles At Risk For Carbon Monoxide Leak
+- category: supply-chain
+  description: The report identified widespread gaps in laws intended to protect children
+    from exploitation, excessive work hours, and hazardous...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16579854/report-nearly-half-of-us-states-fail-to-protect-children-from-workplace-abuses
+  pub_date: '2026-12-03T15:53:30'
+  source: SupplyChainBrain
+  title: 'Report: Nearly Half of U.S. States Fail to Protect Children from Workplace
+    Abuses'
+- category: supply-chain
+  description: NC Ports plans to add refrigerated storage and container-to-truck transfers
+    less than a mile from the Port of Wilmington's container gate.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/nc-ports-wilmington-cold-chain-center
+  pub_date: '2026-12-03T14:30:00'
+  source: Supply Chain 24/7
+  title: NC Ports Plans 120,000-Square-Foot Cold Storage Center in Wilmington
+- category: supply-chain
+  description: Freight brokers can set a five-minute callback target, assign each
+    quote request to a rep, and track response times and win rates for 30 days.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/freight-broker-quote-request-five-minute-response
+  pub_date: '2026-12-03T14:19:00'
+  source: Supply Chain 24/7
+  title: What Happens After a Shipper Hits “Request a Quote”?
+- category: supply-chain
+  description: Amazon plans to spend nearly $2 billion on a Seattle factory that will
+    triple its satellite production capacity and a research campus in nearby Bellevue.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/amazon-leo-seattle-satellite-factory-bellevue-investment
+  pub_date: '2026-12-03T14:18:00'
+  source: Supply Chain 24/7
+  title: Amazon Plans New Seattle Satellite Factory in $2 Billion Expansion
+- category: supply-chain
+  description: Breakthrough bought Searoutes to help shippers check the fuel and emissions
+    surcharges that ocean carriers add to freight bills.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/breakthrough-acquires-searoutes-ocean-fuel-surcharges
+  pub_date: '2026-12-03T11:19:00'
+  source: Supply Chain 24/7
+  title: Breakthrough Buys Searoutes to Help Shippers Check Ocean Fuel Costs
+- category: circular
+  description: A UK study estimates that switching from disposable cups, food containers
+    and cutlery to reusables could save UK venues and workplaces GBP29m a year The
+    post Reusable packaging could save UK venues an...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/reusable-packaging-could-save-uk-venues-and-workplaces-29m-a-year/
+  pub_date: '2026-12-03T09:29:19'
+  source: Circular Online
+  title: Reusable packaging could save UK venues and workplaces £29m a year
+- category: supply-chain
+  description: UPS says that it's handling about 70% more packages this week than
+    normal, driven by sales linked to Black Friday.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/parcel-express/article/16579789/ups-ceo-says-early-holiday-package-volumes-at-or-above-retailer-forecasts
+  pub_date: '2026-12-03T08:00:00'
+  source: SupplyChainBrain
+  title: UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts
+- category: supply-chain
+  description: Thanks in large part to AI investments, global trade is expected to
+    grow by around 8% year-over-year, helping offset the drag...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16579782/airelated-trade-will-likely-drive-more-than-half-of-global-trade-growth-in-2026
+  pub_date: '2026-12-03T08:00:00'
+  source: SupplyChainBrain
+  title: AI-Related Trade Will Likely Drive More Than Half of Global Trade Growth
+    in 2026
+- category: supply-chain
+  description: AI won't eliminate entry-level jobs. Manufacturers that use it for
+    that purpose risk weakening the talent pipeline they need to...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/industrial-manufacturing/article/16424552/for-manufacturers-ai-replaces-tasks-not-talent
+  pub_date: '2026-12-03T08:00:00'
+  source: SupplyChainBrain
+  title: For Manufacturers, AI Replaces Tasks, Not Talent
 - category: supply-chain
   description: Pigment's Kyle Rish explains how supply chain teams can start with
     a low-risk task and decide when to trust AI with bigger planning decisions.
@@ -31,14 +138,6 @@ articles:
   pub_date: '2026-12-02T16:03:00'
   source: Supply Chain 24/7
   title: Why Warren Buffett Made a $44 Billion Bet on U.S. Freight Rail
-- category: supply-chain
-  description: This will bring the state to more than 70 new stores this year, on
-    top of about 60 Aldi stores opened in Florida in 2025.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16579684/aldi-opening-14-florida-stores-in-massive-endofyear-push
-  pub_date: '2026-12-02T15:21:11'
-  source: SupplyChainBrain
-  title: Aldi Opening 14 Florida Stores in Massive End-of-Year Push
 - category: supply-chain
   description: FedEx ordered 16 Boeing cargo jets, with deliveries through 2034, as
     it prepares to retire its aging three-engine MD-11 freighters by 2032.
@@ -92,54 +191,6 @@ articles:
   title: Deposit return schemes reach 415 million people as UK launches bottle and
     can tests
 - category: supply-chain
-  description: U.S. consumers continue to increase spending despite economic strictures,
-    according to figures from the NRF for the Thanksgiving...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/scb-feature/article/16579586/is-ai-driving-shoppers-this-holiday-season
-  pub_date: '2026-12-02T08:00:00'
-  source: SupplyChainBrain
-  title: Is AI Driving Shoppers This Holiday Season?
-- category: supply-chain
-  description: Nvidia plans to install its Blackwell and Rubin graphics processing
-    unit chips in Israeli data centers that are set to come online...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579555/nvidia-to-supply-israel-with-200k-advanced-chips
-  pub_date: '2026-12-02T08:00:00'
-  source: SupplyChainBrain
-  title: Nvidia to Supply Israel With 200K Advanced Chips
-- category: supply-chain
-  description: The export controls include four-legged robot dogs and wheel-legged
-    robots that meet certain high-performance criteria.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/global-trade-management/article/16579539/china-introduces-new-export-controls-for-advanced-robotics
-  pub_date: '2026-12-02T08:00:00'
-  source: SupplyChainBrain
-  title: China Introduces New Export Controls for Advanced Robotics
-- category: supply-chain
-  description: A successful automation project requires both clearly defined responsibilities
-    and someone willing to own the outcome when those...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/special-report/article/16425620/the-ownership-gap-where-automation-projects-lose-their-owner
-  pub_date: '2026-12-02T08:00:00'
-  source: SupplyChainBrain
-  title: 'The Ownership Gap: Where Automation Projects Lose Their Owner'
-- category: supply-chain
-  description: The decision marks the end of the automaker's 100-year history of vehicle
-    production in Germany.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16579520/ford-to-end-vehicle-production-in-germany
-  pub_date: '2026-12-01T18:44:00'
-  source: SupplyChainBrain
-  title: Ford to End Vehicle Production in Germany
-- category: supply-chain
-  description: Millennials and Generation Y consumers are attracted all anew to the
-    mall experience that seemed to be fading in popularity even...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/retail/article/16579525/thanksgiving-weekend-shopping-exceeds-nrfs-expectations
-  pub_date: '2026-12-01T17:36:38'
-  source: SupplyChainBrain
-  title: Thanksgiving Weekend Shopping Exceeds NRF’s Expectations
-- category: supply-chain
   description: Augment raised $100 million to expand its freight and wholesale distribution
     software and get customers' first automated tasks running sooner.
   icon: fa-box
@@ -147,47 +198,6 @@ articles:
   pub_date: '2026-12-01T16:43:00'
   source: Supply Chain 24/7
   title: Augment Raises $100 Million to Put AI to Work Beyond Freight Booking
-- category: supply-chain
-  description: Obstacles remain, however, with the route hugging Russia's Arctic coast,
-    risking friction with Western allies seeking to isolate...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/global-gateways/article/16579503/south-korea-pursues-arctic-shipping-route-as-hedge-against-suez-risks
-  pub_date: '2026-12-01T16:25:28'
-  source: SupplyChainBrain
-  title: South Korea Pursues Arctic Shipping Route As Hedge Against Suez Risks
-- category: supply-chain
-  description: Gartner found that procurement chiefs were more likely to report very
-    high value from AI in staff productivity and speed than in purchasing costs and
-    commercial outcomes.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/ai-procurement-productivity-purchasing-costs-survey
-  pub_date: '2026-12-01T15:28:00'
-  source: Supply Chain 24/7
-  title: Procurement Teams See More Value From AI in Speed Than in Lower Costs
-- category: supply-chain
-  description: Johnson & Johnson is investing more than $850 million to expand production
-    in Puerto Rico and increase catheter testing space in Irvine, Calif.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/johnson-johnson-puerto-rico-california-manufacturing-investment
-  pub_date: '2026-12-01T14:53:00'
-  source: Supply Chain 24/7
-  title: Johnson & Johnson Puts $850 Million Into Puerto Rico and California
-- category: supply-chain
-  description: Tenaris will invest $580 million in its Bay City, Texas, mill to add
-    a line designed to treat and finish 300,000 tons of steel pipe a year.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/tenaris-bay-city-texas-steel-pipe-mill-expansion
-  pub_date: '2026-12-01T14:07:00'
-  source: Supply Chain 24/7
-  title: Tenaris Bets $580 Million on Steel Pipe Finishing in Bay City, Texas
-- category: supply-chain
-  description: Plus One Robotics' Erik Nieves explains where robots help warehouses
-    handle the holiday rush and when workers need to step in to keep orders moving.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/warehouse-robots-workers-holiday-shipping-rush
-  pub_date: '2026-12-01T14:06:00'
-  source: Supply Chain 24/7
-  title: Where Warehouse Robots Help Most When Holiday Orders Pile Up
 - category: circular
   description: A new text ahead of UN talks in March would put primary plastic production
     outside the treaty's scope while asking countries to set targets for collection
@@ -245,13 +255,4 @@ articles:
   pub_date: '2026-11-30T09:12:22'
   source: Circular Online
   title: £10m partnership aims to keep surplus food out of waste
-- category: circular
-  description: PackUK has published confirmed Extended Producer Responsibility (EPR)
-    for packaging waste disposal fees for 2026/27. The post PackUK publishes confirmed
-    EPR fees for 2026/27 appeared first on Circular...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/packuk-publishes-confirmed-epr-fees-for-2026-27/
-  pub_date: '2026-11-27T09:11:49'
-  source: Circular Online
-  title: PackUK publishes confirmed EPR fees for 2026/27
-last_updated: '2026-12-03T06:23:24.727205'
+last_updated: '2026-12-04T14:24:28.058323'
