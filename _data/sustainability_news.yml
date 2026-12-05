@@ -1,5 +1,63 @@
 articles:
 - category: supply-chain
+  description: Growing debt issuance to finance AI-related investment and increased
+    use of complex financing arrangements could amplify a potential...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk
+  pub_date: '2026-12-04T19:20:57'
+  source: SupplyChainBrain
+  title: 'OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk'
+- category: supply-chain
+  description: U.S. refrigerated spot rates rose 7.6% in November, and C.H. Robinson
+    now expects costs to climb another 11% in 2027.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/refrigerated-trucking-spot-rates-november-2026
+  pub_date: '2026-12-04T17:05:00'
+  source: Supply Chain 24/7
+  title: Refrigerated Trucking Rates Post Biggest November Jump in 11 Years
+- category: supply-chain
+  description: The newly formed United Transport Mutual will offer mutual insurance
+    spanning maritime, logistics, ports and terminals industries...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579956/two-insurance-mutuals-to-merge-widening-maritime-coverage
+  pub_date: '2026-12-04T14:35:00'
+  source: SupplyChainBrain
+  title: Two Insurance Mutuals to Merge, Widening Maritime Coverage
+- category: supply-chain
+  description: Renewal Logistics CEO Courtney Folk reflects on what she learned from
+    watching her mother run a business and how those lessons shaped the way she leads
+    today.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/leadership-lessons-courtney-folk
+  pub_date: '2026-12-04T14:16:00'
+  source: Supply Chain 24/7
+  title: 'Leadership Lessons: Courtney Folk of Renewal Logistics'
+- category: supply-chain
+  description: Managers can ease year-end burnout by protecting time off, making clear
+    which deadlines come first, and asking what's getting in the way.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/five-ways-ease-employee-burnout-holiday-season
+  pub_date: '2026-12-04T13:13:00'
+  source: Supply Chain 24/7
+  title: Five Ways to Ease Employee Burnout During the Holiday Season
+- category: supply-chain
+  description: Two U.S. companies filed a proposed class action seeking more than
+    $31 billion in refunds on the temporary 10% tariff that expired in July.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/us-importers-section-122-tariff-refund-lawsuit
+  pub_date: '2026-12-04T13:11:00'
+  source: Supply Chain 24/7
+  title: Two U.S. Companies Lead a $31 Billion Fight Over Trump Tariff Refunds
+- category: supply-chain
+  description: Jeff Radford of Hanwha Vision America explains how AI cameras can spot
+    speeding forklifts and other warehouse hazards, and what managers should do when
+    they get an alert.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warehouse-automation-safety-ai-cameras
+  pub_date: '2026-12-04T13:09:00'
+  source: Supply Chain 24/7
+  title: When Robots Take On More Warehouse Work, Who Spots the Hazards?
+- category: supply-chain
   description: Saudi Arabia and the UAE accounted for most of the decline, with loadings
     falling to 7.7 million bpd and 4.7 million bpd respectively...
   icon: fa-truck
@@ -106,23 +164,6 @@ articles:
   source: SupplyChainBrain
   title: UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts
 - category: supply-chain
-  description: Thanks in large part to AI investments, global trade is expected to
-    grow by around 8% year-over-year, helping offset the drag...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16579782/airelated-trade-will-likely-drive-more-than-half-of-global-trade-growth-in-2026
-  pub_date: '2026-12-03T08:00:00'
-  source: SupplyChainBrain
-  title: AI-Related Trade Will Likely Drive More Than Half of Global Trade Growth
-    in 2026
-- category: supply-chain
-  description: AI won't eliminate entry-level jobs. Manufacturers that use it for
-    that purpose risk weakening the talent pipeline they need to...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/industrial-manufacturing/article/16424552/for-manufacturers-ai-replaces-tasks-not-talent
-  pub_date: '2026-12-03T08:00:00'
-  source: SupplyChainBrain
-  title: For Manufacturers, AI Replaces Tasks, Not Talent
-- category: supply-chain
   description: Pigment's Kyle Rish explains how supply chain teams can start with
     a low-risk task and decide when to trust AI with bigger planning decisions.
   icon: fa-box
@@ -130,38 +171,6 @@ articles:
   pub_date: '2026-12-02T17:55:00'
   source: Supply Chain 24/7
   title: Your CEO Wants AI in Supply Chain Planning. Where Do You Start?
-- category: supply-chain
-  description: Warren Buffett called his BNSF deal a bet on America's future, and
-    the railroad now moves more than 5 million intermodal shipments a year.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/warren-buffett-bnsf-freight-rail
-  pub_date: '2026-12-02T16:03:00'
-  source: Supply Chain 24/7
-  title: Why Warren Buffett Made a $44 Billion Bet on U.S. Freight Rail
-- category: supply-chain
-  description: FedEx ordered 16 Boeing cargo jets, with deliveries through 2034, as
-    it prepares to retire its aging three-engine MD-11 freighters by 2032.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/fedex-boeing-16-cargo-jets-md-11-replacement
-  pub_date: '2026-12-02T14:53:00'
-  source: Supply Chain 24/7
-  title: FedEx Orders 16 Boeing Cargo Jets to Replace Its Aging Freighters
-- category: supply-chain
-  description: U.S. manufacturing grew for an 11th straight month in November as new
-    orders and hiring picked up, while production growth slowed from October.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/us-manufacturing-november-2026-ism-pmi-new-orders
-  pub_date: '2026-12-02T13:00:00'
-  source: Supply Chain 24/7
-  title: U.S. Manufacturing Grows for 11th Straight Month as New Orders Pick Up
-- category: supply-chain
-  description: Foxconn will build modular AI data center units in Houston, while NVIDIA
-    works with colleges and a union local to train data center workers.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/nvidia-foxconn-houston-modular-ai-data-centers
-  pub_date: '2026-12-02T11:02:00'
-  source: Supply Chain 24/7
-  title: NVIDIA Shifts AI Data Center Assembly to Foxconn’s Houston Factory
 - category: circular
   description: Operators who rely on exemptions to treat end-of-life tyres mechanically,
     recover scrap metal or use depolluted vehicles for parts will need environmental
@@ -190,14 +199,6 @@ articles:
   source: Circular Online
   title: Deposit return schemes reach 415 million people as UK launches bottle and
     can tests
-- category: supply-chain
-  description: Augment raised $100 million to expand its freight and wholesale distribution
-    software and get customers' first automated tasks running sooner.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/augment-100-million-series-b-supply-chain-ai
-  pub_date: '2026-12-01T16:43:00'
-  source: Supply Chain 24/7
-  title: Augment Raises $100 Million to Put AI to Work Beyond Freight Booking
 - category: circular
   description: A new text ahead of UN talks in March would put primary plastic production
     outside the treaty's scope while asking countries to set targets for collection
@@ -255,4 +256,4 @@ articles:
   pub_date: '2026-11-30T09:12:22'
   source: Circular Online
   title: £10m partnership aims to keep surplus food out of waste
-last_updated: '2026-12-04T14:24:28.058323'
+last_updated: '2026-12-05T15:16:09.264281'
