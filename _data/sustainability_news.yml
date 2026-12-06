@@ -1,5 +1,13 @@
 articles:
 - category: supply-chain
+  description: Poultry and egg producers are operating below the cost of production,
+    USDA officials said.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments
+  pub_date: '2026-12-05T19:14:00'
+  source: SupplyChainBrain
+  title: U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments
+- category: supply-chain
   description: Growing debt issuance to finance AI-related investment and increased
     use of complex financing arrangements could amplify a potential...
   icon: fa-truck
@@ -156,14 +164,6 @@ articles:
   source: Circular Online
   title: Reusable packaging could save UK venues and workplaces £29m a year
 - category: supply-chain
-  description: UPS says that it's handling about 70% more packages this week than
-    normal, driven by sales linked to Black Friday.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/parcel-express/article/16579789/ups-ceo-says-early-holiday-package-volumes-at-or-above-retailer-forecasts
-  pub_date: '2026-12-03T08:00:00'
-  source: SupplyChainBrain
-  title: UPS CEO Says Early Holiday Package Volumes At or Above Retailer Forecasts
-- category: supply-chain
   description: Pigment's Kyle Rish explains how supply chain teams can start with
     a low-risk task and decide when to trust AI with bigger planning decisions.
   icon: fa-box
@@ -256,4 +256,4 @@ articles:
   pub_date: '2026-11-30T09:12:22'
   source: Circular Online
   title: £10m partnership aims to keep surplus food out of waste
-last_updated: '2026-12-05T15:16:09.264281'
+last_updated: '2026-12-06T15:18:43.433435'
