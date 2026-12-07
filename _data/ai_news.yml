@@ -1,5 +1,32 @@
 articles:
 - category: machine-learning
+  description: Learn how to automate web scraping with Python, Olostep's AI-powered
+    LLM extractor, and custom schemas to extract media files without HTML selectors
+    or Beautiful Soup.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines
+  pub_date: '2026-12-07T17:00:00'
+  source: KDnuggets
+  title: Scrape Images, PDFs, and Videos with Python in 2 Lines
+- category: ai-research
+  description: Nobel laureate Demis Hassabis discussed the technology's potential
+    to transform scientific discovery in a conversation with MIT President Sally Kornbluth.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207
+  pub_date: '2026-12-07T14:00:00'
+  source: MIT AI News
+  title: What does it mean to be a scientist in a world with AI?
+- category: machine-learning
+  description: Learn how Apache Iceberg handles adding, dropping, renaming, and widening
+    columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema
+    gate that applies safe changes and blocks ...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines
+  pub_date: '2026-12-07T13:00:00'
+  source: KDnuggets
+  title: 'Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without
+    Breaking Pipelines'
+- category: machine-learning
   description: Python libraries move fast, and the last three months were busy. If
     you want the new Python libraries worth your time before 2026 ends, this list
     covers 12 of them across data, AI agents, and develope...
@@ -127,23 +154,6 @@ articles:
   pub_date: '2026-12-01T15:00:00'
   source: KDnuggets
   title: Frameworks That Will Define Agentic AI Development in 2027
-- category: machine-learning
-  description: Data Engineering ZoomCamp offers free access to reading materials,
-    video tutorials, assignments, homeworks, projects, and workshops.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer
-  pub_date: '2026-12-01T13:00:48'
-  source: KDnuggets
-  title: The Only Free Course You Need To Become a Professional Data Engineer
-- category: machine-learning
-  description: Explore five free hands-on workshops covering data engineering, machine
-    learning, MLOps, LLMs, AI agents, and AI development through practical lessons,
-    homework, projects, and community-based learning...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents
-  pub_date: '2026-12-01T13:00:14'
-  source: KDnuggets
-  title: 5 Free Zoomcamps From Data Pipelines to AI Agents
 - category: ai-research
   description: The U.S. under secretary for science spoke at the 2026 Nano Summit
     about the Genesis mission, AI acceleration, and the future of education.
@@ -221,16 +231,6 @@ articles:
   title: AI-driven technique could help engineers design analog chips faster and with
     less expense
 - category: ai-research
-  description: Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing
-    Research Lab collaboration connects perception and language, and addresses the
-    shortcoming of current models.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120
-  pub_date: '2026-11-20T21:00:00'
-  source: MIT AI News
-  title: 'Q&A: Enabling more human-like interactions and understanding in multimodal
-    foundation models'
-- category: ai-research
   description: Gemini spark on a space background
   icon: fa-google
   link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
@@ -253,4 +253,4 @@ articles:
   pub_date: '2026-11-18T17:00:00'
   source: Google AI Blog
   title: The Gemini app is now available on lower-memory Android devices.
-last_updated: '2026-12-06T15:18:44.048993'
+last_updated: '2026-12-07T18:36:36.574105'

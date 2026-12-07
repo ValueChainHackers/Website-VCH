@@ -1,5 +1,88 @@
 articles:
 - category: supply-chain
+  description: The fire started inside the pipeline of a high-pressure gas main in
+    the Maasvlakte area of Rotterdam in Amsterdam on December...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580439/pipeline-leak-fire-close-parts-of-rotterdam-port
+  pub_date: '2026-12-07T18:06:33'
+  source: SupplyChainBrain
+  title: Pipeline Leak, Fire Close Parts of Rotterdam Port
+- category: supply-chain
+  description: In this MHI roundtable, John Paxton of MHI, Dan Garcia of TGW Logistics
+    and Michael Cavanaugh of KPI Solutions look at AI and other 2027 supply chain
+    trends.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/2027-supply-chain-outlook-ai-automation-tariffs
+  pub_date: '2026-12-07T15:46:00'
+  source: Supply Chain 24/7
+  title: How Much Should Supply Chain Leaders Hand Over to AI in 2027?
+- category: supply-chain
+  description: The government said it is cooperating with U.S. authorities, and assisting
+    domestic investigative agencies, in several investigations...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16580403/taiwan-mulls-tighter-export-controls-on-advanced-chips
+  pub_date: '2026-12-07T15:10:04'
+  source: SupplyChainBrain
+  title: Taiwan Mulls Tighter Export Controls on Advanced Chips
+- category: supply-chain
+  description: StockIQ CEO Tasos Angelopoulos explains what an 85% demand forecast
+    accuracy score can hide and how planners can spot their costliest misses.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/demand-forecast-accuracy-85-percent-stockiq
+  pub_date: '2026-12-07T14:03:00'
+  source: Supply Chain 24/7
+  title: What an 85% Demand Forecast Accuracy Score Can Hide
+- category: supply-chain
+  description: Moving slow stock off-site frees up warehouse space for active orders,
+    while scheduled transfers and pallet scans keep inventory accounted for
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warehouse-inventory-overflow-storage
+  pub_date: '2026-12-07T13:19:00'
+  source: Supply Chain 24/7
+  title: Managing Inventory Overflow Without Disrupting Warehouse Operations
+- category: supply-chain
+  description: China-to-U.S. air freight spot rates rose 36% in November from a year
+    earlier as data center gear competed with holiday cargo for space.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/us-data-center-demand-air-cargo-rates
+  pub_date: '2026-12-07T13:16:00'
+  source: Supply Chain 24/7
+  title: China-to-U.S. Air Freight Rates Jump 36% as Data Center Demand Grows
+- category: supply-chain
+  description: The right packaging solution starts with a slate of crucial questions.
+    Some of these might seem basic, but they frame the entire...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16579965/to-make-the-right-packaging-decision-consider-the-whole-supply-chain
+  pub_date: '2026-12-07T11:14:00'
+  source: SupplyChainBrain
+  title: To Make the Right Packaging Decision, Consider the Whole Supply Chain
+- category: circular
+  description: A Devonshire man has been handed a suspended sentence after orchestrating
+    the illegal dumping of thousands of tonnes of waste. The post Man handed suspended
+    sentence in multi-site waste crackdown appe...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/man-handed-suspended-sentence-in-multi-site-waste-crackdown/
+  pub_date: '2026-12-07T09:45:53'
+  source: Circular Online
+  title: Man handed suspended sentence in multi-site waste crackdown
+- category: supply-chain
+  description: Modern-day thieves are drawing on an extensive playbook for stealing
+    data-center equipment in transit.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/scb-feature/article/16579874/beware-cargo-thieves-are-evolving-their-tactics-to-steal-datacenter-equipment-in-transit
+  pub_date: '2026-12-07T08:53:00'
+  source: SupplyChainBrain
+  title: 'Beware: Cargo Thieves Are Evolving Their Tactics to Steal Data-Center Equipment
+    in Transit'
+- category: supply-chain
+  description: But they remained well above year-earlier levels, the United Nations'
+    Food and Agriculture Organization (FAO) said.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16580113/world-food-prices-extend-monthly-fall-in-november
+  pub_date: '2026-12-06T18:55:00'
+  source: SupplyChainBrain
+  title: World Food Prices Extend Monthly Fall in November
+- category: supply-chain
   description: Poultry and egg producers are operating below the cost of production,
     USDA officials said.
   icon: fa-truck
@@ -82,47 +165,6 @@ articles:
   source: SupplyChainBrain
   title: Traffic Congestion Cost Trucking Industry $128B in 2024
 - category: supply-chain
-  description: The risk lies in creating a plausible model output that moves real
-    material, labor and capacity before anyone with authority has...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425099/ai-boms-arent-the-only-governance-gap
-  pub_date: '2026-12-04T08:00:00'
-  source: SupplyChainBrain
-  title: AI BOMs Aren't the Only Governance Gap
-- category: supply-chain
-  description: With the season tilting later each year, the risk window has moved
-    past Christmas, and the plan has to move with it.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/retail/article/16424575/why-holiday-inventory-planning-doesnt-end-at-christmas
-  pub_date: '2026-12-04T08:00:00'
-  source: SupplyChainBrain
-  title: Why Holiday Inventory Planning Doesn't End at Christmas
-- category: supply-chain
-  description: The satellite was built by Chinese company Chang Guang Satellite Technology
-    Co. and then sold to Iran's Revolutionary Guard.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579889/nvidia-chips-reportedly-used-to-train-ai-for-iranian-military-satellite
-  pub_date: '2026-12-03T19:51:53'
-  source: SupplyChainBrain
-  title: Nvidia Chips Reportedly Used to Train AI for Iranian Military Satellite
-- category: supply-chain
-  description: The recall covers certain 2020-2022 Ford Escape SUVs, as well as 2021-2024
-    Ford Bronco Sport vehicles sold in the U.S. and U.S...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16579881/ford-recalls-700k-vehicles-at-risk-for-carbon-monoxide-leak
-  pub_date: '2026-12-03T18:09:31'
-  source: SupplyChainBrain
-  title: Ford Recalls 700K+ Vehicles At Risk For Carbon Monoxide Leak
-- category: supply-chain
-  description: The report identified widespread gaps in laws intended to protect children
-    from exploitation, excessive work hours, and hazardous...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16579854/report-nearly-half-of-us-states-fail-to-protect-children-from-workplace-abuses
-  pub_date: '2026-12-03T15:53:30'
-  source: SupplyChainBrain
-  title: 'Report: Nearly Half of U.S. States Fail to Protect Children from Workplace
-    Abuses'
-- category: supply-chain
   description: NC Ports plans to add refrigerated storage and container-to-truck transfers
     less than a mile from the Port of Wilmington's container gate.
   icon: fa-box
@@ -130,30 +172,6 @@ articles:
   pub_date: '2026-12-03T14:30:00'
   source: Supply Chain 24/7
   title: NC Ports Plans 120,000-Square-Foot Cold Storage Center in Wilmington
-- category: supply-chain
-  description: Freight brokers can set a five-minute callback target, assign each
-    quote request to a rep, and track response times and win rates for 30 days.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/freight-broker-quote-request-five-minute-response
-  pub_date: '2026-12-03T14:19:00'
-  source: Supply Chain 24/7
-  title: What Happens After a Shipper Hits “Request a Quote”?
-- category: supply-chain
-  description: Amazon plans to spend nearly $2 billion on a Seattle factory that will
-    triple its satellite production capacity and a research campus in nearby Bellevue.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/amazon-leo-seattle-satellite-factory-bellevue-investment
-  pub_date: '2026-12-03T14:18:00'
-  source: Supply Chain 24/7
-  title: Amazon Plans New Seattle Satellite Factory in $2 Billion Expansion
-- category: supply-chain
-  description: Breakthrough bought Searoutes to help shippers check the fuel and emissions
-    surcharges that ocean carriers add to freight bills.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/breakthrough-acquires-searoutes-ocean-fuel-surcharges
-  pub_date: '2026-12-03T11:19:00'
-  source: Supply Chain 24/7
-  title: Breakthrough Buys Searoutes to Help Shippers Check Ocean Fuel Costs
 - category: circular
   description: A UK study estimates that switching from disposable cups, food containers
     and cutlery to reusables could save UK venues and workplaces GBP29m a year The
@@ -163,14 +181,6 @@ articles:
   pub_date: '2026-12-03T09:29:19'
   source: Circular Online
   title: Reusable packaging could save UK venues and workplaces £29m a year
-- category: supply-chain
-  description: Pigment's Kyle Rish explains how supply chain teams can start with
-    a low-risk task and decide when to trust AI with bigger planning decisions.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/ai-supply-chain-planning-trust-kyle-rish
-  pub_date: '2026-12-02T17:55:00'
-  source: Supply Chain 24/7
-  title: Your CEO Wants AI in Supply Chain Planning. Where Do You Start?
 - category: circular
   description: Operators who rely on exemptions to treat end-of-life tyres mechanically,
     recover scrap metal or use depolluted vehicles for parts will need environmental
@@ -247,13 +257,4 @@ articles:
   source: Circular Online
   title: Northern Ireland’s landfill waste falls by two-thirds as recycling stays
     flat
-- category: circular
-  description: Defra says government funding within a new GBP10m partnership could
-    help redistribute an additional 8,000 tonnes of surplus food from farms, retailers
-    and manufacturers. The post GBP10m partnership ai...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/10m-partnership-aims-to-keep-surplus-food-out-of-waste/
-  pub_date: '2026-11-30T09:12:22'
-  source: Circular Online
-  title: £10m partnership aims to keep surplus food out of waste
-last_updated: '2026-12-06T15:18:43.433435'
+last_updated: '2026-12-07T18:36:35.747654'
