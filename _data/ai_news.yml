@@ -1,4 +1,47 @@
 articles:
+- category: ai-research
+  description: Create and edit images in Google Search with Nano Banana 3. Enjoy precise
+    step-by-step editing and transparent backgrounds. See what's new.
+  icon: fa-google
+  link: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+  pub_date: '2026-12-08T17:00:00'
+  source: Google AI Blog
+  title: Create and edit images in Search with Nano Banana 3, our best image model
+    yet.
+- category: ai-research
+  description: Review your 2026 results with Ask Advisor in Google Analytics. Use
+    conversational Gemini insights to diagnose performance. Get the details.
+  icon: fa-google
+  link: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+  pub_date: '2026-12-08T17:00:00'
+  source: Google AI Blog
+  title: See what worked in 2026 before you plan 2027, with Ask Advisor in Google
+    Analytics.
+- category: machine-learning
+  description: Learn how to use the Gemini 4 Carbon API with Python, including thinking
+    levels, Google Search, code execution, structured outputs, PDF analysis, and background
+    tasks.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial
+  pub_date: '2026-12-08T15:00:50'
+  source: KDnuggets
+  title: 'Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial'
+- category: machine-learning
+  description: Learn how Python can simplify LLM tool calling workflows, reduce manual
+    schema maintenance, improve validation, and make tool integration across AI providers
+    more reliable.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow
+  pub_date: '2026-12-08T13:00:00'
+  source: KDnuggets
+  title: 5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow
+- category: ai-research
+  description: Abstract intersecting boxes
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+  pub_date: '2026-12-07T18:00:00'
+  source: Google AI Blog
+  title: Join Google and Kaggle’s new AI Evaluation Intensive
 - category: machine-learning
   description: Learn how to automate web scraping with Python, Olostep's AI-powered
     LLM extractor, and custom schemas to extract media files without HTML selectors
@@ -120,15 +163,6 @@ articles:
   pub_date: '2026-12-02T15:00:00'
   source: KDnuggets
   title: Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction
-- category: machine-learning
-  description: Ten free GitHub repositories, arranged as a learning path, that take
-    you from SQL interview practice and realistic sample data to window functions,
-    query performance tuning, and production analytics w...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science
-  pub_date: '2026-12-02T13:00:00'
-  source: KDnuggets
-  title: 10 GitHub Repositories to Master SQL for Data Science
 - category: ai-research
   description: During this year's Arthur Miller Lecture on Science and Ethics, experts
     discussed AI and its impacts on children, children's devices, and their behaviors.
@@ -146,14 +180,6 @@ articles:
   pub_date: '2026-12-01T21:35:00'
   source: MIT AI News
   title: A new form of memory helps robots learn complex skills
-- category: machine-learning
-  description: From LangGraph to MCP, the tools and protocols separating production-grade
-    agent systems from expensive experiments.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027
-  pub_date: '2026-12-01T15:00:00'
-  source: KDnuggets
-  title: Frameworks That Will Define Agentic AI Development in 2027
 - category: ai-research
   description: The U.S. under secretary for science spoke at the 2026 Nano Summit
     about the Genesis mission, AI acceleration, and the future of education.
@@ -230,27 +256,4 @@ articles:
   source: MIT AI News
   title: AI-driven technique could help engineers design analog chips faster and with
     less expense
-- category: ai-research
-  description: Gemini spark on a space background
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
-  pub_date: '2026-11-19T18:00:00'
-  source: Google AI Blog
-  title: Introducing Tool Retrieval in the Gemini API
-- category: ai-research
-  description: Walter Isaacson joins Google to discuss how history's greatest innovators
-    inspire creativity and human judgment in the AI age. Watch the episode.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/
-  pub_date: '2026-11-19T17:00:00'
-  source: Google AI Blog
-  title: Walter Isaacson on curiosity and creativity in the AI age.
-- category: ai-research
-  description: The Google Gemini app now supports lower-memory Android devices. Access
-    Gemini Live and custom image creation on your phone. Download the app today.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
-  pub_date: '2026-11-18T17:00:00'
-  source: Google AI Blog
-  title: The Gemini app is now available on lower-memory Android devices.
-last_updated: '2026-12-07T18:36:36.574105'
+last_updated: '2026-12-08T17:44:38.774041'

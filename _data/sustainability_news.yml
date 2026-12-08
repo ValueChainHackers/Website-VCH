@@ -1,7 +1,93 @@
 articles:
 - category: supply-chain
-  description: The fire started inside the pipeline of a high-pressure gas main in
-    the Maasvlakte area of Rotterdam in Amsterdam on December...
+  description: China's export boom is fueled by a global AI investment splurge, but
+    also by weak demand at home pushing factories to seek clients...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580629/chinas-116-trillion-trade-surplus-raises-stakes-for-xitrump-summit
+  pub_date: '2026-12-08T15:17:46'
+  source: SupplyChainBrain
+  title: China's $1.16 Trillion Trade Surplus Raises Stakes for Xi-Trump Summit
+- category: circular
+  description: The government's own taskforce has called on it to publish the long-delayed
+    Circular Economy Growth Plan. The post Government taskforce calls on it to publish
+    Circular Economy Growth Plan appeared fir...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/government-taskforce-calls-on-it-to-publish-circular-economy-growth-plan/
+  pub_date: '2026-12-08T12:08:59'
+  source: Circular Online
+  title: Government taskforce calls on it to publish Circular Economy Growth Plan
+- category: circular
+  description: Broxtowe Borough Council now collects household batteries at the kerbside
+    on normal general waste or recycling collection days. The post Kerbside battery
+    collections launch in Broxtowe appeared first ...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/kerbside-battery-collections-launch-in-broxtowe/
+  pub_date: '2026-12-08T10:28:10'
+  source: Circular Online
+  title: Kerbside battery collections launch in Broxtowe
+- category: circular
+  description: Two Scottish universities have been awarded GBP1.2 million to develop
+    technologies that can repurpose processed ash into low-carbon materials to support
+    sustainability in construction. The post Resear...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/researchers-awarded-1-2m-to-repurpose-processed-ash-for-low-carbon-construction/
+  pub_date: '2026-12-08T09:42:56'
+  source: Circular Online
+  title: Researchers awarded £1.2m to repurpose processed ash for low carbon construction
+- category: circular
+  description: Scotland's major mainland non-hazardous landfill sites could run out
+    of capacity as early as April 2027, according to a new report from the CIWM. The
+    post Scotland's major mainland landfills could run...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/scotlands-major-mainland-landfills-could-run-out-of-capacity-next-year-ciwm-warns/
+  pub_date: '2026-12-08T09:19:27'
+  source: Circular Online
+  title: Scotland’s major mainland landfills could run out of capacity next year,
+    CIWM warns
+- category: supply-chain
+  description: At a separate economic symposium, Xi said the international and domestic
+    environment would remain 'complex and severe' next year...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580496/china-pledges-to-modernize-factories-as-us-trade-truce-nears-expiry
+  pub_date: '2026-12-08T08:00:00'
+  source: SupplyChainBrain
+  title: China Pledges to Modernize Factories as U.S. Trade Truce Nears Expiry
+- category: supply-chain
+  description: In exchange, Mercedes will invest more than 7 billion in its German
+    vehicle assembly and components plants.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16580489/mercedes-workers-in-germany-agree-to-work-extra-unpaid-hours
+  pub_date: '2026-12-08T08:00:00'
+  source: SupplyChainBrain
+  title: Mercedes Workers in Germany Agree to Work Extra Unpaid Hours
+- category: supply-chain
+  description: Mobility data is a powerful complement to more traditional economic
+    and enterprise metrics.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425333/how-mobility-data-can-inform-supply-chain-planning
+  pub_date: '2026-12-08T08:00:00'
+  source: SupplyChainBrain
+  title: How Mobility Data Can Inform Supply Chain Planning
+- category: supply-chain
+  description: The advantage goes to shippers who act on what their data shows, catching
+    the cost before it compounds and the opportunity before...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/sc-planning-optimization/article/16425160/why-decision-intelligence-needs-detection-prediction-interpretation-and-modeling
+  pub_date: '2026-12-08T08:00:00'
+  source: SupplyChainBrain
+  title: Why Decision Intelligence Needs Detection, Prediction, Interpretation and
+    Modeling
+- category: supply-chain
+  description: Transnet says that it detected malicious software on December 4 that
+    impacted an operating system used at its terminals.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580450/cyberattack-disrupts-operations-at-south-african-container-terminals
+  pub_date: '2026-12-07T19:56:03'
+  source: SupplyChainBrain
+  title: Cyberattack Disrupts Operations at South African Container Terminals
+- category: supply-chain
+  description: The fire started inside the pipeline of a high-pressure hydrogen supply
+    pipe in the Maasvlakte area of Rotterdam in Amsterdam...
   icon: fa-truck
   link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580439/pipeline-leak-fire-close-parts-of-rotterdam-port
   pub_date: '2026-12-07T18:06:33'
@@ -75,30 +161,6 @@ articles:
   title: 'Beware: Cargo Thieves Are Evolving Their Tactics to Steal Data-Center Equipment
     in Transit'
 - category: supply-chain
-  description: But they remained well above year-earlier levels, the United Nations'
-    Food and Agriculture Organization (FAO) said.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16580113/world-food-prices-extend-monthly-fall-in-november
-  pub_date: '2026-12-06T18:55:00'
-  source: SupplyChainBrain
-  title: World Food Prices Extend Monthly Fall in November
-- category: supply-chain
-  description: Poultry and egg producers are operating below the cost of production,
-    USDA officials said.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16580117/us-farm-income-drops-nearly-15-despite-surging-government-payments
-  pub_date: '2026-12-05T19:14:00'
-  source: SupplyChainBrain
-  title: U.S. Farm Income Drops Nearly 15% Despite Surging Government Payments
-- category: supply-chain
-  description: Growing debt issuance to finance AI-related investment and increased
-    use of complex financing arrangements could amplify a potential...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580013/oecd-ai-borrowing-iran-war-put-global-economy-at-growing-risk
-  pub_date: '2026-12-04T19:20:57'
-  source: SupplyChainBrain
-  title: 'OECD: AI Borrowing, Iran War Put Global Economy at Growing Risk'
-- category: supply-chain
   description: U.S. refrigerated spot rates rose 7.6% in November, and C.H. Robinson
     now expects costs to climb another 11% in 2027.
   icon: fa-box
@@ -106,14 +168,6 @@ articles:
   pub_date: '2026-12-04T17:05:00'
   source: Supply Chain 24/7
   title: Refrigerated Trucking Rates Post Biggest November Jump in 11 Years
-- category: supply-chain
-  description: The newly formed United Transport Mutual will offer mutual insurance
-    spanning maritime, logistics, ports and terminals industries...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16579956/two-insurance-mutuals-to-merge-widening-maritime-coverage
-  pub_date: '2026-12-04T14:35:00'
-  source: SupplyChainBrain
-  title: Two Insurance Mutuals to Merge, Widening Maritime Coverage
 - category: supply-chain
   description: Renewal Logistics CEO Courtney Folk reflects on what she learned from
     watching her mother run a business and how those lessons shaped the way she leads
@@ -148,22 +202,6 @@ articles:
   pub_date: '2026-12-04T13:09:00'
   source: Supply Chain 24/7
   title: When Robots Take On More Warehouse Work, Who Spots the Hazards?
-- category: supply-chain
-  description: Saudi Arabia and the UAE accounted for most of the decline, with loadings
-    falling to 7.7 million bpd and 4.7 million bpd respectively...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16579946/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high
-  pub_date: '2026-12-04T08:00:00'
-  source: SupplyChainBrain
-  title: Gulf Oil Exports Edge Down in November as Ship Attacks Stay Near Record High
-- category: supply-chain
-  description: 2024 marked the third straight year in which annual congestion costs
-    were above $120 billion.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16579934/traffic-congestion-cost-trucking-industry-128b-in-2024
-  pub_date: '2026-12-04T08:00:00'
-  source: SupplyChainBrain
-  title: Traffic Congestion Cost Trucking Industry $128B in 2024
 - category: supply-chain
   description: NC Ports plans to add refrigerated storage and container-to-truck transfers
     less than a mile from the Port of Wilmington's container gate.
@@ -218,43 +256,4 @@ articles:
   pub_date: '2026-12-01T09:57:06'
   source: Circular Online
   title: Plastics treaty chair proposes excluding production limits from global deal
-- category: circular
-  description: A recycled-content threshold due in 2028 would move to 2040 under revised
-    EU sustainable finance rules. The European Waste Management Association says the
-    delay weakens the case for investing in recyc...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/eu-pushes-65-recycled-plastic-benchmark-back-12-years-as-recyclers-warn-on-investment/
-  pub_date: '2026-12-01T09:47:12'
-  source: Circular Online
-  title: EU pushes 65% recycled plastic benchmark back 12 years as recyclers warn
-    on investment
-- category: circular
-  description: Serious pollution incidents linked to waste management in England have
-    fallen to their lowest level since 2019, according to the Environment Agency.
-    The post Serious waste pollution incidents fall 47%...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/serious-waste-pollution-incidents-fall-47-in-england-as-poor-permit-ratings-rise/
-  pub_date: '2026-12-01T09:38:16'
-  source: Circular Online
-  title: Serious waste pollution incidents fall 47% in England as poor permit ratings
-    rise
-- category: circular
-  description: Mandatory use of DIWASS for Annex VII documents will begin on 1 September
-    2027, following concerns about authorities' and businesses' readiness. The European
-    Commission and EU Member States have exten...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/eu-delays-digital-paperwork-deadline-for-green-listed-waste-shipments/
-  pub_date: '2026-11-30T09:17:10'
-  source: Circular Online
-  title: EU delays digital paperwork deadline for green-listed waste shipments
-- category: circular
-  description: Council-collected waste sent to landfill fell 67.4% in 2025/26, as
-    energy recovery increased and the recycling rate remained broadly unchanged at
-    50.8%. Northern Ireland's councils sent 46,194 tonnes ...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/northern-irelands-landfill-waste-falls-by-two-thirds-as-recycling-stays-flat/
-  pub_date: '2026-11-30T09:14:55'
-  source: Circular Online
-  title: Northern Ireland’s landfill waste falls by two-thirds as recycling stays
-    flat
-last_updated: '2026-12-07T18:36:35.747654'
+last_updated: '2026-12-08T17:44:38.046995'
