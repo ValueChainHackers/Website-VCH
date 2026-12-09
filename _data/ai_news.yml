@@ -1,5 +1,82 @@
 articles:
 - category: ai-research
+  description: Engineers used satellite observations to show a significant spike in
+    nitrogen oxide emissions from a major data center in the U.S.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
+  pub_date: '2026-12-09T19:20:00'
+  source: MIT AI News
+  title: Data centers can produce pollution that is detectable from space, MIT study
+    finds
+- category: ai-research
+  description: Google is co-designing Policy Compass, an AI assistant to help policymakers
+    test draft policies in South Africa. Get the details.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+  pub_date: '2026-12-09T17:00:00'
+  source: Google AI Blog
+  title: We’re co-designing an AI research assistant for policymakers.
+- category: ai-research
+  description: An AI model from MIT CSAIL detects signs of antidepressant use from
+    breathing during sleep, which could help clinicians spot a lapse in treatment
+    before symptoms return.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
+  pub_date: '2026-12-09T16:25:00'
+  source: MIT AI News
+  title: An AI sensor can tell from thin air when someone is taking an antidepressant
+- category: machine-learning
+  description: How to safely execute AI-generated code using E2B's isolated microVM
+    environment, from setup to a working agent loop.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide
+  pub_date: '2026-12-09T15:00:54'
+  source: KDnuggets
+  title: 'Running a Sandboxed Coding Agent: A Practical Guide'
+- category: machine-learning
+  description: 'Run five weekend projects with Claude Code and open data: hunt for
+    transiting planets in TESS light curves, screen solar cell materials, find the
+    first gravitational wave, measure aftershocks and chec...'
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents
+  pub_date: '2026-12-09T13:00:00'
+  source: KDnuggets
+  title: 5 Science Projects You Can Run with AI Agents
+- category: ai-research
+  description: The quantum computing system will enable researchers to work with on-premises
+    hardware to explore the full transformative potential of quantum science and engineering.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209
+  pub_date: '2026-12-09T11:30:00'
+  source: MIT AI News
+  title: MIT to site a Google quantum computer at its new Quantum Systems Laboratory
+- category: ai-research
+  description: The "ICEBERG" deep-learning model could accelerate drug discovery,
+    improve disease diagnoses, or enhance pollution monitoring.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
+  pub_date: '2026-12-09T10:00:00'
+  source: MIT AI News
+  title: A better way to identify unknown molecules
+- category: ai-research
+  description: With a new technique, engineers could reduce the amount of time, money,
+    and electricity required for AI training while developing models most suitable
+    for their intended tasks.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
+  pub_date: '2026-12-09T05:00:00'
+  source: MIT AI News
+  title: Designing deep-learning models that require less memory and power when deployed
+- category: ai-research
+  description: The MIT Center for Theoretical Physics - A Leinweber Institute invited
+    fellows from all nine Leinweber institutes and forums around the nation.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208
+  pub_date: '2026-12-08T21:50:00'
+  source: MIT AI News
+  title: MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows
+    to discuss the future of physics
+- category: ai-research
   description: Create and edit images in Google Search with Nano Banana 3. Enjoy precise
     step-by-step editing and transparent backgrounds. See what's new.
   icon: fa-google
@@ -148,21 +225,6 @@ articles:
   pub_date: '2026-12-03T14:00:00'
   source: Google AI Blog
   title: 3 Gemini holiday trends — and prompts to try
-- category: machine-learning
-  description: Your favorite coding agent can do so much more with these 10 tools.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier
-  pub_date: '2026-12-03T13:00:00'
-  source: KDnuggets
-  title: 10 AI DevTools You’ll Wish You Discovered Earlier
-- category: machine-learning
-  description: A practical, distribution-free way to make any model report its own
-    uncertainty.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/a-guide-to-conformal-prediction
-  pub_date: '2026-12-02T15:00:00'
-  source: KDnuggets
-  title: Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction
 - category: ai-research
   description: During this year's Arthur Miller Lecture on Science and Ethics, experts
     discussed AI and its impacts on children, children's devices, and their behaviors.
@@ -171,24 +233,6 @@ articles:
   pub_date: '2026-12-01T22:00:00'
   source: MIT AI News
   title: Children, AI, and chatbots
-- category: ai-research
-  description: The method uses large vision-language models to teach smaller models
-    how to remember key details about a robot's surroundings, making the machines
-    more reactive and resourceful.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
-  pub_date: '2026-12-01T21:35:00'
-  source: MIT AI News
-  title: A new form of memory helps robots learn complex skills
-- category: ai-research
-  description: The U.S. under secretary for science spoke at the 2026 Nano Summit
-    about the Genesis mission, AI acceleration, and the future of education.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
-  pub_date: '2026-11-30T21:00:00'
-  source: MIT AI News
-  title: At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing
-    revolution”
 - category: ai-research
   description: Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing
     glasses and a dark green knit polo shirt.
@@ -206,23 +250,6 @@ articles:
   source: Google AI Blog
   title: We're rolling out a new model training control for Search Services History.
 - category: ai-research
-  description: MIT researchers developed a system that determines when AI assistance
-    is likely to help or hurt human performance, and offers guidance to improve collaboration.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
-  pub_date: '2026-11-30T05:00:00'
-  source: MIT AI News
-  title: A new model helps AI and humans team up effectively
-- category: ai-research
-  description: '"TangiMap" uses an AI agent to reprogram how buttons, knobs, and sliders
-    are used, helping users do things like edit photos and perform music in a more
-    dynamic, tactile way.'
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124
-  pub_date: '2026-11-24T19:30:00'
-  source: MIT AI News
-  title: Agentic system personalizes physical controls to help users “DJ their art”
-- category: ai-research
   description: Google Gemini partners with Golden State to power fan experiences and
     business operations for the Warriors, Valkyries, and Chase Center. See the news.
   icon: fa-google
@@ -230,30 +257,4 @@ articles:
   pub_date: '2026-11-24T16:00:00'
   source: Google AI Blog
   title: How Gemini is changing the game for Golden State's organization and fans.
-- category: ai-research
-  description: Analyzing speakers of 21 languages, an MIT study using multilingual
-    AI finds the human brain may represent meaning in much the same way.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/many-languages-one-common-neural-code-1123
-  pub_date: '2026-11-23T21:15:00'
-  source: MIT AI News
-  title: Many languages, one common neural code
-- category: ai-research
-  description: Google Search bar with the text "Personal Intelligence" surrounded
-    by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and
-    Google G logo icons
-  icon: fa-google
-  link: https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
-  pub_date: '2026-11-23T17:00:00'
-  source: Google AI Blog
-  title: A more tailored Google Search that’s uniquely yours
-- category: ai-research
-  description: The "SLIC" training method enables a small LLM to compete with much
-    more resource-intensive models in complex circuit design tasks.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123
-  pub_date: '2026-11-23T05:00:00'
-  source: MIT AI News
-  title: AI-driven technique could help engineers design analog chips faster and with
-    less expense
-last_updated: '2026-12-08T17:44:38.774041'
+last_updated: '2026-12-09T20:03:22.576469'
