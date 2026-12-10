@@ -1,5 +1,105 @@
 articles:
 - category: supply-chain
+  description: Total transit cargo volumes reached 6.29 million tonnes during the
+    2026 summer-autumn navigation season through the NSR, up 97...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16581040/arctic-shipping-cargo-volumes-nearly-double-in-2026
+  pub_date: '2026-12-10T20:17:00'
+  source: SupplyChainBrain
+  title: Arctic Shipping Cargo Volumes Nearly Double in 2026
+- category: supply-chain
+  description: The investigation is expected to include a comprehensive review of
+    all parts of the businesses of Brazilian meatpackers JBS and...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581025/usda-opens-probe-into-pair-of-meatpacking-giants
+  pub_date: '2026-12-10T18:11:35'
+  source: SupplyChainBrain
+  title: USDA Opens Probe Into Pair of Meatpacking Giants
+- category: supply-chain
+  description: The announcement came just days ahead of Trump's second meeting with
+    Chinese President Xi Jinping in as many months.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581010/trump-vows-to-extend-us-trade-truce-with-china
+  pub_date: '2026-12-10T15:58:55'
+  source: SupplyChainBrain
+  title: Trump Vows to Extend U.S. Trade Truce with China
+- category: supply-chain
+  description: The U.S. trade deficit widened sharply in October, and continued demand
+    for AI-related imports suggests trade could remain a...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16581003/november-us-container-imports-were-secondhighest-on-record-descartes-says
+  pub_date: '2026-12-10T15:34:17'
+  source: SupplyChainBrain
+  title: November U.S. Container Imports Were Second-Highest on Record, Descartes
+    Says
+- category: supply-chain
+  description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
+    and outran new supply, pushing vacancy down, Colliers says.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warehouse-demand-industrial-vacancy-colliers-2026
+  pub_date: '2026-12-10T15:03:00'
+  source: Supply Chain 24/7
+  title: Warehouse Demand Now Outpaces New Supply In Top 25 U.S. Markets
+- category: circular
+  description: The Minister for Waste Crime and the Circular Economy Emma Hardy is
+    urging Brits to recycle old tech items this Christmas. The post Circular Economy
+    Minister urges Brits to recycle old tech this Chris...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/circular-economy-minister-urges-brits-to-recycle-old-tech-this-christmas/
+  pub_date: '2026-12-10T09:17:54'
+  source: Circular Online
+  title: Circular Economy Minister urges Brits to recycle old tech this Christmas
+- category: supply-chain
+  description: Company says it is answering demand for secure, cyber-attack-proof
+    archiving, as threats to digital record-keeping rises.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580847/kodak-revives-microfilm-for-longterm-records-preservation
+  pub_date: '2026-12-10T09:14:00'
+  source: SupplyChainBrain
+  title: Kodak Revives Microfilm for Long-Term Records Preservation
+- category: circular
+  description: Government commits GBP37.5m as part of Landfill Tax rebate scheme for
+    councils to clear illegal waste sites. The post Government to cut councils' bills
+    for clearing illegal waste sites appeared first ...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites/
+  pub_date: '2026-12-10T08:30:00'
+  source: Circular Online
+  title: Government to cut councils’ bills for clearing illegal waste sites
+- category: supply-chain
+  description: 'Signal priority addresses a problem that operators have long treated
+    as unavoidable: the time and energy lost at the intersection...'
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425354/how-signal-priority-can-support-supply-chain-freight-networks
+  pub_date: '2026-12-10T08:00:00'
+  source: SupplyChainBrain
+  title: How Signal Priority Can Support Supply Chain Freight Networks
+- category: supply-chain
+  description: While AI is creating new opportunities for international expansion,
+    businesses recognize the importance of local expertise and...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/business-strategy-alignment/article/16580662/companies-look-to-ai-to-foster-growth-in-international-business
+  pub_date: '2026-12-10T07:51:00'
+  source: SupplyChainBrain
+  title: Companies Look to AI to Foster Growth in International Business
+- category: supply-chain
+  description: The U.S. Department of Energy estimates that there are at least 95,000
+    metric tons of spent nuclear fuel across 79 sites in 30...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/scb-feature/article/16580837/can-recycling-fuel-help-america-realize-its-nuclear-ambitions
+  pub_date: '2026-12-10T05:57:00'
+  source: SupplyChainBrain
+  title: Can Recycling Fuel Help America Realize its Nuclear Ambitions?
+- category: supply-chain
+  description: Learn how accurate labor forecasting reduces costs, improves productivity,
+    and prevents overtime. A practical guide to better workforce planning in modern
+    operations.
+  icon: fa-box
+  link: https://www.supplychain247.com/paper/labor-forecasting-guide-how-to-reduce-costs-and-improve-workforce-planning
+  pub_date: '2026-12-09T20:04:00'
+  source: Supply Chain 24/7
+  title: 'Labor Forecasting Guide: How to Reduce Costs and Improve Workforce Planning'
+- category: supply-chain
   description: The U.S. DoT says the proposed new rule strengthens broker accountability
     and levels the playing field for American truckers.
   icon: fa-truck
@@ -15,14 +115,6 @@ articles:
   pub_date: '2026-12-09T18:13:00'
   source: SupplyChainBrain
   title: Immigration Restrictions, Retirement Are Shrinking U.S. Workforce
-- category: supply-chain
-  description: Due to state-run company PDVSA's deteriorated crude upgrading, storage
-    and transportation infrastructure, more cargoes are leaving...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/chemicals-energy/article/16580798/quality-issues-hurt-us-demand-for-venezuelan-oil
-  pub_date: '2026-12-09T15:17:28'
-  source: SupplyChainBrain
-  title: Quality Issues Hurt U.S. Demand for Venezuelan Oil
 - category: circular
   description: Material recovery facilities monitored by Greyparrot lost a smaller
     share of recyclables to residue in 2026, new Greyparrot report finds. The post
@@ -41,38 +133,6 @@ articles:
   pub_date: '2026-12-09T09:31:15'
   source: Circular Online
   title: Wales delays mandatory collections of flexible plastics
-- category: supply-chain
-  description: For organizations struggling to keep training current, the potential
-    benefits of AI are significant.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16580519/trusting-ai-with-food-safety-training
-  pub_date: '2026-12-09T08:00:00'
-  source: SupplyChainBrain
-  title: Trusting AI With Food Safety Training
-- category: supply-chain
-  description: Ofcom found that more than 70% of package recipients reported experiencing
-    delivery issues with a parcel operator over the last...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/parcel-express/article/16580723/uk-regulator-pushes-parcel-firms-to-address-delivery-issues
-  pub_date: '2026-12-09T08:00:00'
-  source: SupplyChainBrain
-  title: U.K. Regulator Pushes Parcel Firms to Address Delivery Issues
-- category: supply-chain
-  description: Expectations on supply chain due diligence continue to move beyond
-    Tier 1 suppliers.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425341/moving-beyond-the-visibility-illusion-in-supply-chains
-  pub_date: '2026-12-09T08:00:00'
-  source: SupplyChainBrain
-  title: Moving Beyond the 'Visibility Illusion' in Supply Chains
-- category: supply-chain
-  description: The robots would be capable of climbing up and down stairs and navigating
-    curbs, and would operate alongside delivery drivers...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16580717/amazon-tests-fourlegged-delivery-robots-in-texas
-  pub_date: '2026-12-09T08:00:00'
-  source: SupplyChainBrain
-  title: Amazon Tests Four-Legged Delivery Robots in Texas
 - category: supply-chain
   description: DoorDash and Wing plan to add seven U.S. metro areas in 2027, bringing
     drone delivery to 50 communities and adding several DashMart stores.
@@ -98,30 +158,6 @@ articles:
   source: Supply Chain 24/7
   title: How One of North America’s Busiest Cargo Airports Handles the Holidays
 - category: supply-chain
-  description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
-    and outran new supply, pushing vacancy down, Colliers says.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/warehouse-demand-industrial-vacancy-colliers-2026
-  pub_date: '2026-12-09T05:05:00'
-  source: Supply Chain 24/7
-  title: Warehouse Demand Now Outpaces New Supply In Top 25 U.S. Markets
-- category: supply-chain
-  description: The websites for Australia's Woolworths' supermarkets and Big W e-commerce
-    subsidiary were both offline for much of December 8...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580700/cyberattack-shuts-down-woolworths-online-services
-  pub_date: '2026-12-08T20:25:00'
-  source: SupplyChainBrain
-  title: Cyberattack Shuts Down Woolworths' Online Services
-- category: supply-chain
-  description: Hackers are said to have told the company that they will publicly release
-    hundreds of thousands of internal files by December...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580675/hackers-demand-80m-ransom-in-cyberattack-against-nestl
-  pub_date: '2026-12-08T18:40:44'
-  source: SupplyChainBrain
-  title: Hackers Demand $80M Ransom in Cyberattack Against Nestlé
-- category: supply-chain
   description: Only five states earned a good rating for road safety laws in a new
     report. See where your state ranks among all 50 in our full table.
   icon: fa-box
@@ -129,14 +165,6 @@ articles:
   pub_date: '2026-12-08T18:22:00'
   source: Supply Chain 24/7
   title: 'Ranking All 50 States On Roadway Safety Laws: Where Does Yours Land?'
-- category: supply-chain
-  description: China's export boom is fueled by a global AI investment splurge, but
-    also by weak demand at home pushing factories to seek clients...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16580629/chinas-116-trillion-trade-surplus-raises-stakes-for-xitrump-summit
-  pub_date: '2026-12-08T15:17:46'
-  source: SupplyChainBrain
-  title: China's $1.16 Trillion Trade Surplus Raises Stakes for Xi-Trump Summit
 - category: supply-chain
   description: Maersk says AI, modular robots, real-time inventory, and flexible networks
     will shape warehousing in 2027, but bad data could slow it down.
@@ -206,15 +234,6 @@ articles:
   source: Circular Online
   title: Scotland’s major mainland landfills could run out of capacity next year,
     CIWM warns
-- category: supply-chain
-  description: In this MHI roundtable, John Paxton of MHI, Dan Garcia of TGW Logistics
-    and Michael Cavanaugh of KPI Solutions look at AI and other 2027 supply chain
-    trends.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/2027-supply-chain-outlook-ai-automation-tariffs
-  pub_date: '2026-12-07T15:46:00'
-  source: Supply Chain 24/7
-  title: How Much Should Supply Chain Leaders Hand Over to AI in 2027?
 - category: circular
   description: A Devonshire man has been handed a suspended sentence after orchestrating
     the illegal dumping of thousands of tonnes of waste. The post Man handed suspended
@@ -233,22 +252,4 @@ articles:
   pub_date: '2026-12-03T09:29:19'
   source: Circular Online
   title: Reusable packaging could save UK venues and workplaces £29m a year
-- category: circular
-  description: Operators who rely on exemptions to treat end-of-life tyres mechanically,
-    recover scrap metal or use depolluted vehicles for parts will need environmental
-    permits to continue those activities. The ref...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/parliament-approves-plans-to-scrap-three-waste-exemptions-in-england/
-  pub_date: '2026-12-02T09:45:45'
-  source: Circular Online
-  title: Parliament approves plans to scrap three waste exemptions in England
-- category: circular
-  description: More than 2,100 producers reported some red-rated paper and card in
-    2025. Under PackUK's confirmed 2026/27 disposal fees, red-rated paper and card
-    costs GBP59 more per tonne than green-rated material....
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/more-than-4600-producers-reported-red-rated-packaging-under-pepr/
-  pub_date: '2026-12-02T09:29:10'
-  source: Circular Online
-  title: More than 4,600 producers reported red-rated packaging under pEPR
-last_updated: '2026-12-09T20:03:21.407912'
+last_updated: '2026-12-10T22:00:44.496275'

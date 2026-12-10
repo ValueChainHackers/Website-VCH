@@ -1,5 +1,80 @@
 articles:
 - category: ai-research
+  description: Google updates SynthID Detector to check C2PA Content Credentials and
+    launches the Verify AI API. See what's new.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+  pub_date: '2026-12-10T17:00:00'
+  source: Google AI Blog
+  title: New updates to SynthID Detector
+- category: ai-research
+  description: Google Playground expands to 30+ new countries and 40+ languages. Build
+    and share browser games without writing code. See what's new.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+  pub_date: '2026-12-10T17:00:00'
+  source: Google AI Blog
+  title: Playground is expanding to more countries and languages around the world.
+- category: ai-research
+  description: Google Search Live now delivers visual responses to support voice conversations.
+    Get the details.
+  icon: fa-google
+  link: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+  pub_date: '2026-12-10T17:00:00'
+  source: Google AI Blog
+  title: Search Live adds new visual responses for your voice conversations.
+- category: ai-research
+  description: A barn in a grass field
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/
+  pub_date: '2026-12-10T16:00:00'
+  source: Google AI Blog
+  title: Our work with the Farm Bureau to support U.S. farmers
+- category: machine-learning
+  description: Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5,
+    and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing
+    accuracy, latency, and common failure modes.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama
+  pub_date: '2026-12-10T15:00:00'
+  source: KDnuggets
+  title: Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama
+- category: machine-learning
+  description: Which speech-to-speech AI models offer the most natural conversations?
+    We compare seven leading models on response speed, interruptions, task completion,
+    and cost.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations
+  pub_date: '2026-12-10T13:00:00'
+  source: KDnuggets
+  title: 7 Real-Time AI Models for Natural Voice Conversations
+- category: ai-research
+  description: A new technique called AlgoPilot would help LLMs tackle multifaceted
+    tasks like robot task planning or supply chain optimization.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
+  pub_date: '2026-12-10T05:00:00'
+  source: MIT AI News
+  title: Reasoning system guides LLMs to choose the best problem-solving strategy
+- category: ai-research
+  description: Minimal editorial banner showing the Gemini spark alongside Google
+    AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips
+    for Amp Code, fx from Vercel, Hermes Agent, omp, O...
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+  pub_date: '2026-12-09T22:30:00'
+  source: Google AI Blog
+  title: Try your Google AI Ultra plan in eligible coding agents
+- category: ai-research
+  description: At an event marking 10 years of the Social and Engineering Systems
+    PhD program, attendees reflected on the program's beginnings, explored research,
+    and looked to the future.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209
+  pub_date: '2026-12-09T22:15:00'
+  source: MIT AI News
+  title: Tackling society’s biggest challenges with interdisciplinary expertise
+- category: ai-research
   description: Engineers used satellite observations to show a significant spike in
     nitrogen oxide emissions from a major data center in the U.S.
   icon: fa-graduation-cap
@@ -164,15 +239,6 @@ articles:
   pub_date: '2026-12-04T15:00:00'
   source: KDnuggets
   title: 'Forget LLMs: Next-Concept Modeling Could Change AI Forever'
-- category: machine-learning
-  description: Five small, dependency-free Python scripts for a local Ollama setup
-    that pack notes, resume prompt batches, validate extracted records, search notes,
-    and smoke-test model changes, each leaving a file ...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows
-  pub_date: '2026-12-04T13:00:00'
-  source: KDnuggets
-  title: 5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama
 - category: ai-research
   description: Using data routinely gathered during doctor's visits, MIT researchers
     looked at whether AI can help predict pregnancy complications and adverse birth
@@ -183,78 +249,10 @@ articles:
   source: MIT AI News
   title: Could AI be used to predict pregnancy complications?
 - category: ai-research
-  description: For more than a decade, MIT computer scientist Kalyan Veeramachaneni
-    has explored how AI can help enterprises predict what will happen - all while
-    solving broader problems.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203
-  pub_date: '2026-12-03T21:35:00'
-  source: MIT AI News
-  title: Seeing the future with enterprise AI
-- category: ai-research
   description: Mid-conversation instruction and tool changes preview
   icon: fa-google
   link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
   pub_date: '2026-12-03T18:00:00'
   source: Google AI Blog
   title: Introducing mid-conversation instructions in the Gemini API
-- category: ai-research
-  description: iframe showing a hero asset moving through image cards depicting different
-    AI news updates
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/
-  pub_date: '2026-12-03T17:00:00'
-  source: Google AI Blog
-  title: The latest AI news we announced in November 2026
-- category: machine-learning
-  description: Learn how to run lightweight AI decision models locally using Python,
-    classify requests, generate structured predictions, and build fast AI applications
-    without a GPU.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu
-  pub_date: '2026-12-03T15:00:00'
-  source: KDnuggets
-  title: 'Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without
-    a GPU'
-- category: ai-research
-  description: 'Three angled card overlays side-by-side: wrapped holiday presents
-    under a tree on the left, a person taking a photo of cooking ingredients with
-    a smartphone in the center, and a view of a city from an...'
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/
-  pub_date: '2026-12-03T14:00:00'
-  source: Google AI Blog
-  title: 3 Gemini holiday trends — and prompts to try
-- category: ai-research
-  description: During this year's Arthur Miller Lecture on Science and Ethics, experts
-    discussed AI and its impacts on children, children's devices, and their behaviors.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/children-ai-and-chatbots-1201
-  pub_date: '2026-12-01T22:00:00'
-  source: MIT AI News
-  title: Children, AI, and chatbots
-- category: ai-research
-  description: Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing
-    glasses and a dark green knit polo shirt.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/
-  pub_date: '2026-11-30T17:00:00'
-  source: Google AI Blog
-  title: How agents are reshaping software engineering
-- category: ai-research
-  description: Manage your Google data with a new setting that lets you opt out of
-    AI training while keeping your Search, Maps, and Shopping history. Update yours.
-  icon: fa-google
-  link: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
-  pub_date: '2026-11-30T15:00:00'
-  source: Google AI Blog
-  title: We're rolling out a new model training control for Search Services History.
-- category: ai-research
-  description: Google Gemini partners with Golden State to power fan experiences and
-    business operations for the Warriors, Valkyries, and Chase Center. See the news.
-  icon: fa-google
-  link: https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/
-  pub_date: '2026-11-24T16:00:00'
-  source: Google AI Blog
-  title: How Gemini is changing the game for Golden State's organization and fans.
-last_updated: '2026-12-09T20:03:22.576469'
+last_updated: '2026-12-10T22:00:45.279507'
