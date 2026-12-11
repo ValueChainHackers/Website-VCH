@@ -1,5 +1,118 @@
 articles:
 - category: supply-chain
+  description: It's already difficult for U.S. drivers to buy Chinese cars because
+    they are required to go through a lengthy customs process...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how
+  pub_date: '2026-12-11T22:11:42'
+  source: SupplyChainBrain
+  title: Congress Almost Banned Mercedes-Benz over China Ties. Here's How
+- category: supply-chain
+  description: Learn how warehouse operators can reduce walking, waiting, and process
+    waste to improve throughput, accuracy, and labor productivity.
+  icon: fa-box
+  link: https://www.supplychain247.com/paper/how-can-warehouse-leaders-eliminate-operational-waste-without-adding-labor
+  pub_date: '2026-12-11T17:30:00'
+  source: Supply Chain 24/7
+  title: How Can Warehouse Leaders Eliminate Operational Waste Without Adding Labor?
+- category: supply-chain
+  description: Climate shocks will increasingly create second-order effects, including
+    food insecurity and civil unrest, that will cascade through...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581212/report-super-el-nio-shows-how-climate-will-shape-the-future-of-trade
+  pub_date: '2026-12-11T16:57:25'
+  source: SupplyChainBrain
+  title: 'Report: ''Super'' El Niño Shows How Climate Will Shape the Future of Trade'
+- category: supply-chain
+  description: Amazon is testing robots in Austin that carry packages from vans to
+    doorsteps while drivers handle other work on the route.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/amazon-delivery-robots-austin-doorstep-test
+  pub_date: '2026-12-11T16:49:00'
+  source: Supply Chain 24/7
+  title: Amazon Puts Stair-Climbing RIVR Delivery Robots To Work In Austin, TX
+- category: supply-chain
+  description: An OpenAI spokesperson said the unit was established to support supply
+    chain operations.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16581178/openai-sets-up-first-mainland-china-subsidiary
+  pub_date: '2026-12-11T14:21:00'
+  source: SupplyChainBrain
+  title: OpenAI Sets up First Mainland China Subsidiary
+- category: supply-chain
+  description: PepsiCo ended its test of shared snack and drink deliveries after deciding
+    that fewer trucks and miles didn't justify the time and work involved.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/pepsico-snack-beverage-supply-chain-pilot
+  pub_date: '2026-12-11T14:08:00'
+  source: Supply Chain 24/7
+  title: PepsiCo Drops Supply Chain Plan to Deliver Snacks and Drinks Together
+- category: supply-chain
+  description: Millhouse Logistics CEO Bryan Foe explains when to expedite freight,
+    how to pick a truck, and what to have ready before the driver arrives.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/when-to-expedite-freight-bryan-foe
+  pub_date: '2026-12-11T14:01:00'
+  source: Supply Chain 24/7
+  title: When Is It Worth Paying More to Expedite a Freight Shipment?
+- category: supply-chain
+  description: Reveel's 2027 parcel rate guide shows how higher UPS and FedEx surcharges
+    could push some shipping bills above the carriers' 5.9% average rate increases.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/ups-fedex-parcel-surcharges-shipping-rates-2027
+  pub_date: '2026-12-11T13:48:00'
+  source: Supply Chain 24/7
+  title: UPS and FedEx Surcharges Could Push 2027 Parcel Costs Above 5.9%
+- category: supply-chain
+  description: Maersk says transport fuel costs will stay high into Q1 2027, even
+    as crude prices ease, citing tight diesel supply and low inventories.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/maersk-fuel-costs-stay-high-q1-2027
+  pub_date: '2026-12-11T12:12:00'
+  source: Supply Chain 24/7
+  title: Maersk Says Fuel Costs Could Stay High Into 2027 as Oil Prices Fall
+- category: circular
+  description: LondonEnergy to test whether waste could be transported using London's
+    waterways as part of new trial. The post LondonEnergy to transport waste using
+    waterways as part of trial appeared first on Circu...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/londonenergy-to-transport-waste-using-waterways-as-part-of-trial/
+  pub_date: '2026-12-11T11:05:17'
+  source: Circular Online
+  title: LondonEnergy to transport waste using waterways as part of trial
+- category: supply-chain
+  description: Three documents tell you most of what you need to know before a deposit
+    leaves the account.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425357/three-documents-to-get-from-a-chinese-factory-before-you-pay-a-deposit
+  pub_date: '2026-12-11T08:00:00'
+  source: SupplyChainBrain
+  title: Three Documents to Get From a Chinese Factory Before You Pay a Deposit
+- category: supply-chain
+  description: The FCC has over the past year added new models of drones, wireless
+    routers, robots and power inverters to its so-called Covered...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581083/fcc-chair-to-bar-some-new-tech-imports-on-national-security-grounds
+  pub_date: '2026-12-11T08:00:00'
+  source: SupplyChainBrain
+  title: FCC Chair to Bar Some New Tech Imports on National Security Grounds
+- category: supply-chain
+  description: '''Operation Holiday Cheer'' will send trees, ornaments, menorahs and
+    handwritten letters from school children to U.S. military bases...'
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/air-cargo/article/16581078/dhl-delivers-christmas-trees-to-us-troops-across-the-globe
+  pub_date: '2026-12-11T08:00:00'
+  source: SupplyChainBrain
+  title: DHL Delivers Christmas Trees to U.S. Troops Across the Globe
+- category: supply-chain
+  description: 'The goal is simple: Move from reacting to shipment delays toward anticipating
+    them, and make better decisions.'
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16541978/the-sevenday-lie-why-your-carriers-transit-quote-runs-late-by-design
+  pub_date: '2026-12-11T08:00:00'
+  source: SupplyChainBrain
+  title: 'The Seven-Day Lie: Why Your Carrier''s Transit Quote Runs Late by Design'
+- category: supply-chain
   description: Total transit cargo volumes reached 6.29 million tonnes during the
     2026 summer-autumn navigation season through the NSR, up 97...
   icon: fa-truck
@@ -24,15 +137,6 @@ articles:
   source: SupplyChainBrain
   title: Trump Vows to Extend U.S. Trade Truce with China
 - category: supply-chain
-  description: The U.S. trade deficit widened sharply in October, and continued demand
-    for AI-related imports suggests trade could remain a...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16581003/november-us-container-imports-were-secondhighest-on-record-descartes-says
-  pub_date: '2026-12-10T15:34:17'
-  source: SupplyChainBrain
-  title: November U.S. Container Imports Were Second-Highest on Record, Descartes
-    Says
-- category: supply-chain
   description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
     and outran new supply, pushing vacancy down, Colliers says.
   icon: fa-box
@@ -49,14 +153,6 @@ articles:
   pub_date: '2026-12-10T09:17:54'
   source: Circular Online
   title: Circular Economy Minister urges Brits to recycle old tech this Christmas
-- category: supply-chain
-  description: Company says it is answering demand for secure, cyber-attack-proof
-    archiving, as threats to digital record-keeping rises.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16580847/kodak-revives-microfilm-for-longterm-records-preservation
-  pub_date: '2026-12-10T09:14:00'
-  source: SupplyChainBrain
-  title: Kodak Revives Microfilm for Long-Term Records Preservation
 - category: circular
   description: Government commits GBP37.5m as part of Landfill Tax rebate scheme for
     councils to clear illegal waste sites. The post Government to cut councils' bills
@@ -67,30 +163,6 @@ articles:
   source: Circular Online
   title: Government to cut councils’ bills for clearing illegal waste sites
 - category: supply-chain
-  description: 'Signal priority addresses a problem that operators have long treated
-    as unavoidable: the time and energy lost at the intersection...'
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425354/how-signal-priority-can-support-supply-chain-freight-networks
-  pub_date: '2026-12-10T08:00:00'
-  source: SupplyChainBrain
-  title: How Signal Priority Can Support Supply Chain Freight Networks
-- category: supply-chain
-  description: While AI is creating new opportunities for international expansion,
-    businesses recognize the importance of local expertise and...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/business-strategy-alignment/article/16580662/companies-look-to-ai-to-foster-growth-in-international-business
-  pub_date: '2026-12-10T07:51:00'
-  source: SupplyChainBrain
-  title: Companies Look to AI to Foster Growth in International Business
-- category: supply-chain
-  description: The U.S. Department of Energy estimates that there are at least 95,000
-    metric tons of spent nuclear fuel across 79 sites in 30...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/scb-feature/article/16580837/can-recycling-fuel-help-america-realize-its-nuclear-ambitions
-  pub_date: '2026-12-10T05:57:00'
-  source: SupplyChainBrain
-  title: Can Recycling Fuel Help America Realize its Nuclear Ambitions?
-- category: supply-chain
   description: Learn how accurate labor forecasting reduces costs, improves productivity,
     and prevents overtime. A practical guide to better workforce planning in modern
     operations.
@@ -100,21 +172,13 @@ articles:
   source: Supply Chain 24/7
   title: 'Labor Forecasting Guide: How to Reduce Costs and Improve Workforce Planning'
 - category: supply-chain
-  description: The U.S. DoT says the proposed new rule strengthens broker accountability
-    and levels the playing field for American truckers.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16580863/fmcsa-seeks-to-combat-trucking-fraud-with-increased-freight-broker-transparency
-  pub_date: '2026-12-09T19:21:52'
-  source: SupplyChainBrain
-  title: FMCSA Seeks to Combat Trucking Fraud with Increased Freight Broker Transparency
-- category: supply-chain
-  description: If sustained, a drop in the workforce would have far-reaching consequences
-    for the economy, businesses and the future of the country...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16580830/immigration-restrictions-retirement-are-shrinking-us-workforce
-  pub_date: '2026-12-09T18:13:00'
-  source: SupplyChainBrain
-  title: Immigration Restrictions, Retirement Are Shrinking U.S. Workforce
+  description: Learn how AI-enabled supply chain execution coordinates orders, warehousing
+    and transportation to improve disruption response and protect customer commitments.
+  icon: fa-box
+  link: https://www.supplychain247.com/paper/how-can-ai-improve-supply-chain-disruption-response
+  pub_date: '2026-12-09T16:49:00'
+  source: Supply Chain 24/7
+  title: How Can AI Improve Supply Chain Disruption Response?
 - category: circular
   description: Material recovery facilities monitored by Greyparrot lost a smaller
     share of recyclables to residue in 2026, new Greyparrot report finds. The post
@@ -141,62 +205,6 @@ articles:
   pub_date: '2026-12-09T06:20:00'
   source: Supply Chain 24/7
   title: DoorDash and Wing to Expand Drone Delivery to 50 U.S. Communities
-- category: supply-chain
-  description: Volvo is offering a handheld remote that lets VNX drivers maneuver
-    their trucks from outside the cab at speeds of up to 5 mph.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/volvo-vnx-remote-steer-heavy-haul-truck
-  pub_date: '2026-12-09T06:02:00'
-  source: Supply Chain 24/7
-  title: Volvo Brings Remote Steering To North America For The First Time
-- category: supply-chain
-  description: CVG CEO Larry Krauter explains how the Northern Kentucky cargo hub
-    moves freight during the holiday rush and what shippers can do to avoid delays.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/cvg-air-cargo-holiday-rush-larry-krauter
-  pub_date: '2026-12-09T05:19:00'
-  source: Supply Chain 24/7
-  title: How One of North America’s Busiest Cargo Airports Handles the Holidays
-- category: supply-chain
-  description: Only five states earned a good rating for road safety laws in a new
-    report. See where your state ranks among all 50 in our full table.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/state-roadway-safety-rankings-2027
-  pub_date: '2026-12-08T18:22:00'
-  source: Supply Chain 24/7
-  title: 'Ranking All 50 States On Roadway Safety Laws: Where Does Yours Land?'
-- category: supply-chain
-  description: Maersk says AI, modular robots, real-time inventory, and flexible networks
-    will shape warehousing in 2027, but bad data could slow it down.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/maersk-2027-warehouse-trends
-  pub_date: '2026-12-08T14:45:00'
-  source: Supply Chain 24/7
-  title: Maersk Names Four Warehouse Trends To Watch Heading Into 2027
-- category: supply-chain
-  description: Five practical checks help warehouse teams catch worn forklift charging
-    cables and connectors before the damage sidelines a truck.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/five-ways-to-prevent-forklift-charging-problems
-  pub_date: '2026-12-08T14:44:00'
-  source: Supply Chain 24/7
-  title: Five Ways To Stop Forklift Charging Problems Before They Start
-- category: supply-chain
-  description: Uber Freight expects a December jump in truckload spot rates to last
-    into mid-January, with the Pacific Northwest facing the most pressure.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/truckload-spot-rates-january-2027-uber-freight
-  pub_date: '2026-12-08T12:43:00'
-  source: Supply Chain 24/7
-  title: Late Holiday Freight Rush Could Keep Spot Rates High Into January
-- category: supply-chain
-  description: Huron's Greg Pitstick explains how manufacturers decide whether a factory
-    expansion will still pay off if tariffs rise or customer demand shifts.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/tariffs-manufacturing-investment-factory-expansion-greg-pitstick
-  pub_date: '2026-12-08T12:27:00'
-  source: Supply Chain 24/7
-  title: How Manufacturers Decide Whether to Expand When Tariffs Keep Changing
 - category: circular
   description: The government's own taskforce has called on it to publish the long-delayed
     Circular Economy Growth Plan. The post Government taskforce calls on it to publish
@@ -243,13 +251,4 @@ articles:
   pub_date: '2026-12-07T09:45:53'
   source: Circular Online
   title: Man handed suspended sentence in multi-site waste crackdown
-- category: circular
-  description: A UK study estimates that switching from disposable cups, food containers
-    and cutlery to reusables could save UK venues and workplaces GBP29m a year The
-    post Reusable packaging could save UK venues an...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/reusable-packaging-could-save-uk-venues-and-workplaces-29m-a-year/
-  pub_date: '2026-12-03T09:29:19'
-  source: Circular Online
-  title: Reusable packaging could save UK venues and workplaces £29m a year
-last_updated: '2026-12-10T22:00:44.496275'
+last_updated: '2026-12-11T22:56:24.032110'

@@ -1,4 +1,20 @@
 articles:
+- category: machine-learning
+  description: We tested how AI handles clear questions and ambiguous business requests.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job
+  pub_date: '2026-12-11T15:00:00'
+  source: KDnuggets
+  title: Can AI Pass a Data Science Interview but Fail the Actual Job?
+- category: machine-learning
+  description: Learn how to use Python, MoE Lightup, and OLMoE to explore interactive
+    animations of token routing, expert activation, and batch processing inside large
+    language models.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python
+  pub_date: '2026-12-11T13:00:00'
+  source: KDnuggets
+  title: 'See Inside an LLM: Visualize Mixture-of-Experts Routing with Python'
 - category: ai-research
   description: Google updates SynthID Detector to check C2PA Content Credentials and
     launches the Verify AI API. See what's new.
@@ -221,24 +237,6 @@ articles:
   source: KDnuggets
   title: 'Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without
     Breaking Pipelines'
-- category: machine-learning
-  description: Python libraries move fast, and the last three months were busy. If
-    you want the new Python libraries worth your time before 2026 ends, this list
-    covers 12 of them across data, AI agents, and develope...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end
-  pub_date: '2026-12-05T13:00:00'
-  source: KDnuggets
-  title: 12 Python Libraries You Need to Try by Year End
-- category: machine-learning
-  description: Could Next-Concept Modeling (NCM) change the future of AI? Explore
-    how coarse-to-fine text generation challenges traditional LLMs and diffusion models,
-    promising faster inference, lower costs, and mor...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever
-  pub_date: '2026-12-04T15:00:00'
-  source: KDnuggets
-  title: 'Forget LLMs: Next-Concept Modeling Could Change AI Forever'
 - category: ai-research
   description: Using data routinely gathered during doctor's visits, MIT researchers
     looked at whether AI can help predict pregnancy complications and adverse birth
@@ -255,4 +253,4 @@ articles:
   pub_date: '2026-12-03T18:00:00'
   source: Google AI Blog
   title: Introducing mid-conversation instructions in the Gemini API
-last_updated: '2026-12-10T22:00:45.279507'
+last_updated: '2026-12-11T22:56:24.845308'
