@@ -1,5 +1,13 @@
 articles:
 - category: supply-chain
+  description: Huang announced the company would retain ownership of its prized AI
+    chips even after they were shipped to some of its foreign...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling
+  pub_date: '2026-12-12T07:53:00'
+  source: SupplyChainBrain
+  title: U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling
+- category: supply-chain
   description: It's already difficult for U.S. drivers to buy Chinese cars because
     they are required to go through a lengthy customs process...
   icon: fa-truck
@@ -129,14 +137,6 @@ articles:
   source: SupplyChainBrain
   title: USDA Opens Probe Into Pair of Meatpacking Giants
 - category: supply-chain
-  description: The announcement came just days ahead of Trump's second meeting with
-    Chinese President Xi Jinping in as many months.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581010/trump-vows-to-extend-us-trade-truce-with-china
-  pub_date: '2026-12-10T15:58:55'
-  source: SupplyChainBrain
-  title: Trump Vows to Extend U.S. Trade Truce with China
-- category: supply-chain
   description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
     and outran new supply, pushing vacancy down, Colliers says.
   icon: fa-box
@@ -251,4 +251,4 @@ articles:
   pub_date: '2026-12-07T09:45:53'
   source: Circular Online
   title: Man handed suspended sentence in multi-site waste crackdown
-last_updated: '2026-12-11T22:56:24.032110'
+last_updated: '2026-12-12T21:40:18.327150'

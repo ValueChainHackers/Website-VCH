@@ -1,5 +1,13 @@
 articles:
 - category: machine-learning
+  description: I explored the crowded world of agent skills and MCP servers so you
+    don't have to. Here are 10 worth trying.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code
+  pub_date: '2026-12-12T13:00:00'
+  source: KDnuggets
+  title: 10 Skills, Plugins, and MCP Servers to Supercharge Claude Code
+- category: machine-learning
   description: We tested how AI handles clear questions and ambiguous business requests.
   icon: fa-chart-bar
   link: https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job
@@ -227,16 +235,6 @@ articles:
   pub_date: '2026-12-07T14:00:00'
   source: MIT AI News
   title: What does it mean to be a scientist in a world with AI?
-- category: machine-learning
-  description: Learn how Apache Iceberg handles adding, dropping, renaming, and widening
-    columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema
-    gate that applies safe changes and blocks ...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines
-  pub_date: '2026-12-07T13:00:00'
-  source: KDnuggets
-  title: 'Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without
-    Breaking Pipelines'
 - category: ai-research
   description: Using data routinely gathered during doctor's visits, MIT researchers
     looked at whether AI can help predict pregnancy complications and adverse birth
@@ -253,4 +251,4 @@ articles:
   pub_date: '2026-12-03T18:00:00'
   source: Google AI Blog
   title: Introducing mid-conversation instructions in the Gemini API
-last_updated: '2026-12-11T22:56:24.845308'
+last_updated: '2026-12-12T21:40:19.030203'
