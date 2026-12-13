@@ -1,5 +1,13 @@
 articles:
 - category: supply-chain
+  description: Smaller portions, trimmed product weights and substitutions with cheaper
+    ingredients are also increasingly prevalent in the chocolate...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16581260/british-chocoholics-face-shock-price-increases-this-christmas
+  pub_date: '2026-12-13T09:53:00'
+  source: SupplyChainBrain
+  title: British Chocoholics Face Shock Price Increases This Christmas
+- category: supply-chain
   description: Huang announced the company would retain ownership of its prized AI
     chips even after they were shipped to some of its foreign...
   icon: fa-truck
@@ -129,14 +137,6 @@ articles:
   source: SupplyChainBrain
   title: Arctic Shipping Cargo Volumes Nearly Double in 2026
 - category: supply-chain
-  description: The investigation is expected to include a comprehensive review of
-    all parts of the businesses of Brazilian meatpackers JBS and...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581025/usda-opens-probe-into-pair-of-meatpacking-giants
-  pub_date: '2026-12-10T18:11:35'
-  source: SupplyChainBrain
-  title: USDA Opens Probe Into Pair of Meatpacking Giants
-- category: supply-chain
   description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
     and outran new supply, pushing vacancy down, Colliers says.
   icon: fa-box
@@ -251,4 +251,4 @@ articles:
   pub_date: '2026-12-07T09:45:53'
   source: Circular Online
   title: Man handed suspended sentence in multi-site waste crackdown
-last_updated: '2026-12-12T21:40:18.327150'
+last_updated: '2026-12-13T20:58:11.559440'
