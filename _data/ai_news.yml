@@ -1,4 +1,29 @@
 articles:
+- category: ai-research
+  description: As the college's inaugural dean, Huttenlocher advanced research and
+    educational programs at the forefront of computing and AI, reaching broadly across
+    the Institute.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
+  pub_date: '2026-12-14T18:00:00'
+  source: MIT AI News
+  title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing
+- category: machine-learning
+  description: A step-by-step guide to setting up Claude Code GitHub Actions.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code
+  pub_date: '2026-12-14T15:00:00'
+  source: KDnuggets
+  title: 7 Easy Steps to Set Up Automatic Code Reviews With Claude Code
+- category: machine-learning
+  description: Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify
+    and OpenHands, with setup commands, free hosting options and a plain reality check
+    on what free tiers and free models can actually ...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers
+  pub_date: '2026-12-14T13:00:00'
+  source: KDnuggets
+  title: 5 Self-Hosted AI Agents You Can Run on Free Tiers
 - category: machine-learning
   description: I explored the crowded world of agent skills and MCP servers so you
     don't have to. Here are 10 worth trying.
@@ -202,15 +227,6 @@ articles:
   pub_date: '2026-12-08T15:00:50'
   source: KDnuggets
   title: 'Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial'
-- category: machine-learning
-  description: Learn how Python can simplify LLM tool calling workflows, reduce manual
-    schema maintenance, improve validation, and make tool integration across AI providers
-    more reliable.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow
-  pub_date: '2026-12-08T13:00:00'
-  source: KDnuggets
-  title: 5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow
 - category: ai-research
   description: Abstract intersecting boxes
   icon: fa-google
@@ -218,15 +234,6 @@ articles:
   pub_date: '2026-12-07T18:00:00'
   source: Google AI Blog
   title: Join Google and Kaggle’s new AI Evaluation Intensive
-- category: machine-learning
-  description: Learn how to automate web scraping with Python, Olostep's AI-powered
-    LLM extractor, and custom schemas to extract media files without HTML selectors
-    or Beautiful Soup.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines
-  pub_date: '2026-12-07T17:00:00'
-  source: KDnuggets
-  title: Scrape Images, PDFs, and Videos with Python in 2 Lines
 - category: ai-research
   description: Nobel laureate Demis Hassabis discussed the technology's potential
     to transform scientific discovery in a conversation with MIT President Sally Kornbluth.
@@ -236,19 +243,10 @@ articles:
   source: MIT AI News
   title: What does it mean to be a scientist in a world with AI?
 - category: ai-research
-  description: Using data routinely gathered during doctor's visits, MIT researchers
-    looked at whether AI can help predict pregnancy complications and adverse birth
-    outcomes.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203
-  pub_date: '2026-12-03T22:00:00'
-  source: MIT AI News
-  title: Could AI be used to predict pregnancy complications?
-- category: ai-research
   description: Mid-conversation instruction and tool changes preview
   icon: fa-google
   link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
   pub_date: '2026-12-03T18:00:00'
   source: Google AI Blog
   title: Introducing mid-conversation instructions in the Gemini API
-last_updated: '2026-12-13T20:58:12.254336'
+last_updated: '2026-12-15T00:44:07.737330'

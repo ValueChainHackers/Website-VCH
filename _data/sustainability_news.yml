@@ -1,5 +1,94 @@
 articles:
 - category: supply-chain
+  description: The sanctions will freeze assets held within the EU by certain Iran
+    Revolutionary Guard commanders, as well as by the leaders...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581407/eu-sanctions-iran-in-response-to-supermarket-cyberattacks
+  pub_date: '2026-12-14T19:51:21'
+  source: SupplyChainBrain
+  title: EU Sanctions Iran in Response to Supermarket Cyberattacks
+- category: supply-chain
+  description: Canada has been actively seeking improved trading relationships with
+    nations other than the U.S.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581367/india-and-canada-agree-to-gut-bilateral-tariffs
+  pub_date: '2026-12-14T17:27:50'
+  source: SupplyChainBrain
+  title: India and Canada Agree to Gut Bilateral Tariffs
+- category: supply-chain
+  description: Amazon now delivers fresh groceries the same day in more than 3,000
+    U.S. cities and towns, including Buffalo, Carson City, and Daphne.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/amazon-same-day-grocery-delivery-3000-cities
+  pub_date: '2026-12-14T15:20:00'
+  source: Supply Chain 24/7
+  title: Amazon’s Same-Day Grocery Delivery Reaches 3,000 U.S. Cities and Towns
+- category: supply-chain
+  description: Rising shipping costs are a major concern for 52% of small and midsize
+    businesses, ahead of tariffs and weaker consumer spending.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/rising-shipping-costs-small-businesses-tariffs
+  pub_date: '2026-12-14T14:40:00'
+  source: Supply Chain 24/7
+  title: Rising Shipping Costs Worry Small Businesses More Than Tariffs
+- category: supply-chain
+  description: The bill would effectively bar Chinese cars from the lucrative U.S.
+    market until at least 2042.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16581316/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill
+  pub_date: '2026-12-14T14:25:51'
+  source: SupplyChainBrain
+  title: China Summons GM, Other U.S. Automakers over Connected-Vehicle Security Bill
+- category: supply-chain
+  description: ePost Global launched a returns service that moves customer returns
+    from four overseas markets back to U.S. merchants in one to three weeks.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/epost-global-launches-international-managed-returns-service
+  pub_date: '2026-12-14T14:12:00'
+  source: Supply Chain 24/7
+  title: ePost Global Launches Service To Bring Overseas Returns Back To U.S.
+- category: supply-chain
+  description: AssistIQ's Lisa Israelovitch shares five ways hospitals can track surgical
+    supplies more accurately and spot pricing errors on invoices.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/hospital-supply-costs-operating-room
+  pub_date: '2026-12-14T14:12:00'
+  source: Supply Chain 24/7
+  title: Five Ways Hospitals Can Cut Supply Costs in the Operating Room
+- category: supply-chain
+  description: Logistics costs kept rising to a multiyear high in November as warehouse
+    prices climbed at their fastest rate since the summer of 2022.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/logistics-costs-warehouse-prices-november-2026-lmi
+  pub_date: '2026-12-14T14:08:00'
+  source: Supply Chain 24/7
+  title: Warehouse Prices Rise at Their Fastest Pace Since the Summer of 2022
+- category: circular
+  description: The Environment Agency is investigating if a 2,000 tonne illegal waste
+    dump in an industrial unit in Bradford is connected to a separate site in Yorkshire.
+    The post Environment Agency investigates 2,0...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/environment-agency-investigates-2000-tonne-illegal-waste-site-in-bradford/
+  pub_date: '2026-12-14T11:18:27'
+  source: Circular Online
+  title: Environment Agency investigates 2,000 tonne illegal waste site in Bradford
+- category: supply-chain
+  description: Are U.S. importers becoming accustomed to tariff chaos?
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/scb-feature/article/16581053/tariff-chaos-isnt-over-but-smart-importers-are-learning-how-to-adjust
+  pub_date: '2026-12-14T08:59:00'
+  source: SupplyChainBrain
+  title: Tariff Chaos Isn't Over, But Smart Importers Are Learning How to Adjust
+- category: supply-chain
+  description: Keeping parcel shipping costs under control requires understanding
+    how the agreement works, and which charges can change.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/parcel-express/article/16542154/transimpact-the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts
+  pub_date: '2026-12-14T07:26:00'
+  source: SupplyChainBrain
+  title: The Hidden Economics of Peak Season Surcharges and General Rate Increases
+    in Parcel Contracts
+- category: supply-chain
   description: Smaller portions, trimmed product weights and substitutions with cheaper
     ingredients are also increasingly prevalent in the chocolate...
   icon: fa-truck
@@ -79,14 +168,6 @@ articles:
   pub_date: '2026-12-11T13:48:00'
   source: Supply Chain 24/7
   title: UPS and FedEx Surcharges Could Push 2027 Parcel Costs Above 5.9%
-- category: supply-chain
-  description: Maersk says transport fuel costs will stay high into Q1 2027, even
-    as crude prices ease, citing tight diesel supply and low inventories.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/maersk-fuel-costs-stay-high-q1-2027
-  pub_date: '2026-12-11T12:12:00'
-  source: Supply Chain 24/7
-  title: Maersk Says Fuel Costs Could Stay High Into 2027 as Oil Prices Fall
 - category: circular
   description: LondonEnergy to test whether waste could be transported using London's
     waterways as part of new trial. The post LondonEnergy to transport waste using
@@ -96,54 +177,6 @@ articles:
   pub_date: '2026-12-11T11:05:17'
   source: Circular Online
   title: LondonEnergy to transport waste using waterways as part of trial
-- category: supply-chain
-  description: Three documents tell you most of what you need to know before a deposit
-    leaves the account.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16425357/three-documents-to-get-from-a-chinese-factory-before-you-pay-a-deposit
-  pub_date: '2026-12-11T08:00:00'
-  source: SupplyChainBrain
-  title: Three Documents to Get From a Chinese Factory Before You Pay a Deposit
-- category: supply-chain
-  description: The FCC has over the past year added new models of drones, wireless
-    routers, robots and power inverters to its so-called Covered...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581083/fcc-chair-to-bar-some-new-tech-imports-on-national-security-grounds
-  pub_date: '2026-12-11T08:00:00'
-  source: SupplyChainBrain
-  title: FCC Chair to Bar Some New Tech Imports on National Security Grounds
-- category: supply-chain
-  description: '''Operation Holiday Cheer'' will send trees, ornaments, menorahs and
-    handwritten letters from school children to U.S. military bases...'
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/air-cargo/article/16581078/dhl-delivers-christmas-trees-to-us-troops-across-the-globe
-  pub_date: '2026-12-11T08:00:00'
-  source: SupplyChainBrain
-  title: DHL Delivers Christmas Trees to U.S. Troops Across the Globe
-- category: supply-chain
-  description: 'The goal is simple: Move from reacting to shipment delays toward anticipating
-    them, and make better decisions.'
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16541978/the-sevenday-lie-why-your-carriers-transit-quote-runs-late-by-design
-  pub_date: '2026-12-11T08:00:00'
-  source: SupplyChainBrain
-  title: 'The Seven-Day Lie: Why Your Carrier''s Transit Quote Runs Late by Design'
-- category: supply-chain
-  description: Total transit cargo volumes reached 6.29 million tonnes during the
-    2026 summer-autumn navigation season through the NSR, up 97...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16581040/arctic-shipping-cargo-volumes-nearly-double-in-2026
-  pub_date: '2026-12-10T20:17:00'
-  source: SupplyChainBrain
-  title: Arctic Shipping Cargo Volumes Nearly Double in 2026
-- category: supply-chain
-  description: Warehouse demand in the 25 biggest U.S. industrial markets jumped 87%
-    and outran new supply, pushing vacancy down, Colliers says.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/warehouse-demand-industrial-vacancy-colliers-2026
-  pub_date: '2026-12-10T15:03:00'
-  source: Supply Chain 24/7
-  title: Warehouse Demand Now Outpaces New Supply In Top 25 U.S. Markets
 - category: circular
   description: The Minister for Waste Crime and the Circular Economy Emma Hardy is
     urging Brits to recycle old tech items this Christmas. The post Circular Economy
@@ -162,23 +195,6 @@ articles:
   pub_date: '2026-12-10T08:30:00'
   source: Circular Online
   title: Government to cut councils’ bills for clearing illegal waste sites
-- category: supply-chain
-  description: Learn how accurate labor forecasting reduces costs, improves productivity,
-    and prevents overtime. A practical guide to better workforce planning in modern
-    operations.
-  icon: fa-box
-  link: https://www.supplychain247.com/paper/labor-forecasting-guide-how-to-reduce-costs-and-improve-workforce-planning
-  pub_date: '2026-12-09T20:04:00'
-  source: Supply Chain 24/7
-  title: 'Labor Forecasting Guide: How to Reduce Costs and Improve Workforce Planning'
-- category: supply-chain
-  description: Learn how AI-enabled supply chain execution coordinates orders, warehousing
-    and transportation to improve disruption response and protect customer commitments.
-  icon: fa-box
-  link: https://www.supplychain247.com/paper/how-can-ai-improve-supply-chain-disruption-response
-  pub_date: '2026-12-09T16:49:00'
-  source: Supply Chain 24/7
-  title: How Can AI Improve Supply Chain Disruption Response?
 - category: circular
   description: Material recovery facilities monitored by Greyparrot lost a smaller
     share of recyclables to residue in 2026, new Greyparrot report finds. The post
@@ -197,14 +213,6 @@ articles:
   pub_date: '2026-12-09T09:31:15'
   source: Circular Online
   title: Wales delays mandatory collections of flexible plastics
-- category: supply-chain
-  description: DoorDash and Wing plan to add seven U.S. metro areas in 2027, bringing
-    drone delivery to 50 communities and adding several DashMart stores.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/doordash-wing-drone-delivery-expansion-2027
-  pub_date: '2026-12-09T06:20:00'
-  source: Supply Chain 24/7
-  title: DoorDash and Wing to Expand Drone Delivery to 50 U.S. Communities
 - category: circular
   description: The government's own taskforce has called on it to publish the long-delayed
     Circular Economy Growth Plan. The post Government taskforce calls on it to publish
@@ -242,13 +250,4 @@ articles:
   source: Circular Online
   title: Scotland’s major mainland landfills could run out of capacity next year,
     CIWM warns
-- category: circular
-  description: A Devonshire man has been handed a suspended sentence after orchestrating
-    the illegal dumping of thousands of tonnes of waste. The post Man handed suspended
-    sentence in multi-site waste crackdown appe...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/man-handed-suspended-sentence-in-multi-site-waste-crackdown/
-  pub_date: '2026-12-07T09:45:53'
-  source: Circular Online
-  title: Man handed suspended sentence in multi-site waste crackdown
-last_updated: '2026-12-13T20:58:11.559440'
+last_updated: '2026-12-15T00:44:07.164932'
