@@ -1,5 +1,81 @@
 articles:
 - category: supply-chain
+  description: Taiwan and Japan have close ties, which often irritate Beijing given
+    it views Taiwan as its own territory.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581683/taiwan-says-it-has-signed-economic-framework-agreement-with-japan
+  pub_date: '2026-12-16T15:30:20'
+  source: SupplyChainBrain
+  title: Taiwan Says It Has Signed Economic Framework Agreement With Japan
+- category: circular
+  description: The European Commission says the Circular Economy Act will strengthen
+    the Single Market, simplify rules, and incentivise circularity along the value
+    chain. The post EU adopts Circular Economy Act appe...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/eu-adopts-circular-economy-act/
+  pub_date: '2026-12-16T11:51:45'
+  source: Circular Online
+  title: EU adopts Circular Economy Act
+- category: circular
+  description: Co-op has signed a deal with Dutch supplier Envipco to purchase 2,400
+    Reverse Vending Machines ahead of Deposit Return Scheme launch next year. The
+    post Co-op signs deal for 2,400 RVMs ahead of DRS la...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/co-op-signs-deal-for-2400-rvms-ahead-of-drs-launch/
+  pub_date: '2026-12-16T09:19:24'
+  source: Circular Online
+  title: Co-op signs deal for 2,400 RVMs ahead of DRS launch
+- category: supply-chain
+  description: Tesla's assisted driving system has been widely available in the United
+    States since 2020, but has faced regulatory hurdles in...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581613/eu-approves-teslas-assisted-driving-system
+  pub_date: '2026-12-16T08:00:00'
+  source: SupplyChainBrain
+  title: EU Approves Tesla's Assisted Driving System
+- category: supply-chain
+  description: The real challenge is whether AI can understand the business context
+    behind data, and apply it within the rules, policies and...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16581085/the-knowledge-gap-holding-back-supply-chain-ai
+  pub_date: '2026-12-16T08:00:00'
+  source: SupplyChainBrain
+  title: The Knowledge Gap Holding Back Supply Chain AI
+- category: supply-chain
+  description: The highest-performing manufacturing automation initiatives begin with
+    process optimization, not equipment selection.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16542032/chinas-robotics-slowdown-reveals-the-next-battle-for-manufacturing-competitiveness
+  pub_date: '2026-12-16T08:00:00'
+  source: SupplyChainBrain
+  title: China’s Robotics Slowdown Reveals the Next Battle for Manufacturing Competitiveness
+- category: supply-chain
+  description: Kodiak and IKEA have been testing autonomous trucking on the Dallas-to-Houston
+    route with human safety drivers in cabs since 2022...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/transportation-distribution/article/16581621/kodiak-partners-with-ikea-on-driverless-trucking-route-in-texas
+  pub_date: '2026-12-16T08:00:00'
+  source: SupplyChainBrain
+  title: Kodiak Partners With IKEA on Driverless Trucking Route in Texas
+- category: supply-chain
+  description: Advancing Construction Supply Chain & Procurement 2027 will bring the
+    industry together in Dallas to tackle the supply chain pressures...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581657/construction-supply-chains-take-center-stage-as-contractors-navigate-tariffs-capacity-constraints-and-delivery-risk
+  pub_date: '2026-12-16T02:30:00'
+  source: SupplyChainBrain
+  title: Construction Supply Chains Take Center Stage as Contractors Navigate Tariffs,
+    Capacity Constraints and Delivery Risk
+- category: supply-chain
+  description: ProcureCon Total Talent 2027 takes place on 17-18 March 2027, bringing
+    together more than 300 procurement professionals to discuss...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581656/procurecon-total-talent-2027-returns-to-amsterdam-to-address-the-biggest-challenges-in-workforce-procurement
+  pub_date: '2026-12-16T02:23:39'
+  source: SupplyChainBrain
+  title: ProcureCon Total Talent 2027 Returns to Amsterdam to Address the Biggest
+    Challenges in Workforce Procurement
+- category: supply-chain
   description: Woolworths is still working to bring its systems back online, but does
     not have an exact timeline regarding how long that might...
   icon: fa-truck
@@ -73,54 +149,6 @@ articles:
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
 - category: supply-chain
-  description: Businesses must aim to allocate each risk to whoever is best placed
-    to manage it, before attacks grow in scale and speed.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16541997/the-gap-exposed-by-supermarket-refrigeration-cyberattacks
-  pub_date: '2026-12-15T08:00:00'
-  source: SupplyChainBrain
-  title: The Gap Exposed by Supermarket Refrigeration Cyberattacks
-- category: supply-chain
-  description: Going digital doesn't always make for better procurement. In some cases,
-    it creates dependencies that businesses do not fully...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16542008/the-dark-side-of-procurement-digitization
-  pub_date: '2026-12-15T08:00:00'
-  source: SupplyChainBrain
-  title: The Dark Side of Procurement Digitization
-- category: supply-chain
-  description: Dubbed the 'Promoting Resilient Supply Chains Act,' the bill would
-    establish a federal supply chain working group led by the Commerce...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581441/congress-passes-bill-to-map-us-supply-chain-gaps
-  pub_date: '2026-12-15T08:00:00'
-  source: SupplyChainBrain
-  title: Congress Passes Bill to Map U.S. Supply Chain Gaps
-- category: supply-chain
-  description: BP first started operating in the North Sea in the 1960s, but has since
-    turned its attention elsewhere as the region's oil reserves...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/chemicals-energy/article/16581438/bp-to-sell-off-remaining-north-sea-assets
-  pub_date: '2026-12-15T08:00:00'
-  source: SupplyChainBrain
-  title: BP to Sell Off Remaining North Sea Assets
-- category: supply-chain
-  description: The sanctions will freeze assets held within the EU by certain Iran
-    Revolutionary Guard commanders, as well as by the leaders...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581407/eu-sanctions-iran-in-response-to-supermarket-cyberattacks
-  pub_date: '2026-12-14T19:51:21'
-  source: SupplyChainBrain
-  title: EU Sanctions Iran in Response to Supermarket Cyberattacks
-- category: supply-chain
-  description: Canada has been actively seeking improved trading relationships with
-    nations other than the U.S.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581367/india-and-canada-agree-to-gut-bilateral-tariffs
-  pub_date: '2026-12-14T17:27:50'
-  source: SupplyChainBrain
-  title: India and Canada Agree to Gut Bilateral Tariffs
-- category: supply-chain
   description: Amazon now delivers fresh groceries the same day in more than 3,000
     U.S. cities and towns, including Buffalo, Carson City, and Daphne.
   icon: fa-box
@@ -136,14 +164,6 @@ articles:
   pub_date: '2026-12-14T14:40:00'
   source: Supply Chain 24/7
   title: Rising Shipping Costs Worry Small Businesses More Than Tariffs
-- category: supply-chain
-  description: The bill would effectively bar Chinese cars from the lucrative U.S.
-    market until at least 2042.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16581316/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill
-  pub_date: '2026-12-14T14:25:51'
-  source: SupplyChainBrain
-  title: China Summons GM, Other U.S. Automakers over Connected-Vehicle Security Bill
 - category: supply-chain
   description: ePost Global launched a returns service that moves customer returns
     from four overseas markets back to U.S. merchants in one to three weeks.
@@ -231,22 +251,4 @@ articles:
   pub_date: '2026-12-08T12:08:59'
   source: Circular Online
   title: Government taskforce calls on it to publish Circular Economy Growth Plan
-- category: circular
-  description: Broxtowe Borough Council now collects household batteries at the kerbside
-    on normal general waste or recycling collection days. The post Kerbside battery
-    collections launch in Broxtowe appeared first ...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/kerbside-battery-collections-launch-in-broxtowe/
-  pub_date: '2026-12-08T10:28:10'
-  source: Circular Online
-  title: Kerbside battery collections launch in Broxtowe
-- category: circular
-  description: Two Scottish universities have been awarded GBP1.2 million to develop
-    technologies that can repurpose processed ash into low-carbon materials to support
-    sustainability in construction. The post Resear...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/researchers-awarded-1-2m-to-repurpose-processed-ash-for-low-carbon-construction/
-  pub_date: '2026-12-08T09:42:56'
-  source: Circular Online
-  title: Researchers awarded £1.2m to repurpose processed ash for low carbon construction
-last_updated: '2026-12-16T01:57:34.023061'
+last_updated: '2026-12-16T16:45:29.144681'

@@ -1,5 +1,30 @@
 articles:
 - category: ai-research
+  description: Gemini Titanium logo on a metallic blue background
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+  pub_date: '2026-12-16T16:00:00'
+  source: Google AI Blog
+  title: Advancing frontier cyber defense with Gemini Titanium
+- category: machine-learning
+  description: Synthetic panels speed up behavioral research but produce overconfident,
+    sterile data. Learn why human-in-the-loop review still matters and how to build
+    a workflow that routes uncertain outputs to peo...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models
+  pub_date: '2026-12-16T15:00:00'
+  source: KDnuggets
+  title: Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models
+- category: machine-learning
+  description: Most statistical mistakes in data science aren't maths mistakes. The
+    mistake is in what you think the number means, and the same seven misreadings
+    show up again and again in notebooks, code reviews an...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them
+  pub_date: '2026-12-16T13:00:00'
+  source: KDnuggets
+  title: 7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)
+- category: ai-research
   description: a video showing the flow launch film
   icon: fa-google
   link: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
@@ -137,15 +162,6 @@ articles:
   pub_date: '2026-12-10T15:00:00'
   source: KDnuggets
   title: Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama
-- category: machine-learning
-  description: Which speech-to-speech AI models offer the most natural conversations?
-    We compare seven leading models on response speed, interruptions, task completion,
-    and cost.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations
-  pub_date: '2026-12-10T13:00:00'
-  source: KDnuggets
-  title: 7 Real-Time AI Models for Natural Voice Conversations
 - category: ai-research
   description: A new technique called AlgoPilot would help LLMs tackle multifaceted
     tasks like robot task planning or supply chain optimization.
@@ -182,14 +198,6 @@ articles:
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
 - category: ai-research
-  description: Google is co-designing Policy Compass, an AI assistant to help policymakers
-    test draft policies in South Africa. Get the details.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
-  pub_date: '2026-12-09T17:00:00'
-  source: Google AI Blog
-  title: We’re co-designing an AI research assistant for policymakers.
-- category: ai-research
   description: An AI model from MIT CSAIL detects signs of antidepressant use from
     breathing during sleep, which could help clinicians spot a lapse in treatment
     before symptoms return.
@@ -198,14 +206,6 @@ articles:
   pub_date: '2026-12-09T16:25:00'
   source: MIT AI News
   title: An AI sensor can tell from thin air when someone is taking an antidepressant
-- category: machine-learning
-  description: How to safely execute AI-generated code using E2B's isolated microVM
-    environment, from setup to a working agent loop.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide
-  pub_date: '2026-12-09T15:00:54'
-  source: KDnuggets
-  title: 'Running a Sandboxed Coding Agent: A Practical Guide'
 - category: ai-research
   description: The quantum computing system will enable researchers to work with on-premises
     hardware to explore the full transformative potential of quantum science and engineering.
@@ -248,4 +248,4 @@ articles:
   pub_date: '2026-12-07T14:00:00'
   source: MIT AI News
   title: What does it mean to be a scientist in a world with AI?
-last_updated: '2026-12-16T01:57:34.444697'
+last_updated: '2026-12-16T16:45:29.780573'
