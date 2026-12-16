@@ -1,5 +1,110 @@
 articles:
 - category: supply-chain
+  description: Woolworths is still working to bring its systems back online, but does
+    not have an exact timeline regarding how long that might...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16581578/woolworths-struggles-to-stock-shelves-following-cyberattack
+  pub_date: '2026-12-15T19:30:34'
+  source: SupplyChainBrain
+  title: Woolworths Struggles to Stock Shelves Following Cyberattack
+- category: supply-chain
+  description: It's unclear what U.S. tariff rates would be against either country
+    under the new agreements.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581572/trump-announces-trade-deals-with-india-vietnam-at-g20
+  pub_date: '2026-12-15T18:04:35'
+  source: SupplyChainBrain
+  title: Trump Announces Trade Deals with India, Vietnam at G20
+- category: supply-chain
+  description: With physical AI spending expected to rise nearly 30%, Gartner outlines
+    four steps companies can take to protect their robotics investments.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/gartner-warehouse-robotics-regulatory-risk
+  pub_date: '2026-12-15T17:12:00'
+  source: Supply Chain 24/7
+  title: Four Things to Consider Before Buying Your Next Warehouse Robot
+- category: supply-chain
+  description: Stellantis will pause production at nine North American plants for
+    up to eight weeks in early 2027 to reduce excess vehicle inventory.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/stellantis-to-cut-production-at-nine-plants-as-inventory-piles-up
+  pub_date: '2026-12-15T16:39:00'
+  source: Supply Chain 24/7
+  title: Stellantis to Cut Production at Nine Plants as Inventory Piles Up
+- category: supply-chain
+  description: The Commission has proposed harmonizing criteria for waste, by-product
+    and end-of-life products so companies no longer have to...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581537/european-commission-proposes-new-recycling-rules-to-boost-industry-security
+  pub_date: '2026-12-15T15:26:21'
+  source: SupplyChainBrain
+  title: European Commission Proposes New Recycling Rules to Boost Industry, Security
+- category: supply-chain
+  description: Congress extended highway funding through March 19, leaving incoming
+    Democrats to negotiate a $580 billion transportation bill.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/congress-delays-580-billion-highway-bill
+  pub_date: '2026-12-15T14:20:00'
+  source: Supply Chain 24/7
+  title: Congress Puts Off $580 Billion Highway Bill Until Next Year
+- category: supply-chain
+  description: Geotab urges freight carriers to verify unexpected delivery changes
+    and limit unattended shipments as cargo theft schemes grow more sophisticated.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/geotab-holiday-cargo-theft-warning
+  pub_date: '2026-12-15T14:19:00'
+  source: Supply Chain 24/7
+  title: The Five Days After Christmas Are Prime Time for Cargo Thieves
+- category: supply-chain
+  description: New York City will vote Dec. 17 on legislation that could change how
+    Amazon manages delivery drivers and runs its last-mile warehouses.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/nyc-amazon-last-mile-delivery-regulations
+  pub_date: '2026-12-15T14:04:00'
+  source: Supply Chain 24/7
+  title: NYC Sets Vote on Bill That Could Change How Amazon Makes Deliveries
+- category: circular
+  description: The Prime Minister has visited the team working on clearing 18,000-tonnes
+    of waste from an illegal site, which is spread across land owned by the King and
+    Wigan Council. The post PM visits illegal was...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/pm-visits-illegal-waste-site-on-kings-land-as-clean-up-progresses/
+  pub_date: '2026-12-15T10:04:53'
+  source: Circular Online
+  title: PM visits illegal waste site on King’s land as clean-up progresses
+- category: supply-chain
+  description: Businesses must aim to allocate each risk to whoever is best placed
+    to manage it, before attacks grow in scale and speed.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16541997/the-gap-exposed-by-supermarket-refrigeration-cyberattacks
+  pub_date: '2026-12-15T08:00:00'
+  source: SupplyChainBrain
+  title: The Gap Exposed by Supermarket Refrigeration Cyberattacks
+- category: supply-chain
+  description: Going digital doesn't always make for better procurement. In some cases,
+    it creates dependencies that businesses do not fully...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16542008/the-dark-side-of-procurement-digitization
+  pub_date: '2026-12-15T08:00:00'
+  source: SupplyChainBrain
+  title: The Dark Side of Procurement Digitization
+- category: supply-chain
+  description: Dubbed the 'Promoting Resilient Supply Chains Act,' the bill would
+    establish a federal supply chain working group led by the Commerce...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581441/congress-passes-bill-to-map-us-supply-chain-gaps
+  pub_date: '2026-12-15T08:00:00'
+  source: SupplyChainBrain
+  title: Congress Passes Bill to Map U.S. Supply Chain Gaps
+- category: supply-chain
+  description: BP first started operating in the North Sea in the 1960s, but has since
+    turned its attention elsewhere as the region's oil reserves...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/chemicals-energy/article/16581438/bp-to-sell-off-remaining-north-sea-assets
+  pub_date: '2026-12-15T08:00:00'
+  source: SupplyChainBrain
+  title: BP to Sell Off Remaining North Sea Assets
+- category: supply-chain
   description: The sanctions will freeze assets held within the EU by certain Iran
     Revolutionary Guard commanders, as well as by the leaders...
   icon: fa-truck
@@ -72,102 +177,6 @@ articles:
   pub_date: '2026-12-14T11:18:27'
   source: Circular Online
   title: Environment Agency investigates 2,000 tonne illegal waste site in Bradford
-- category: supply-chain
-  description: Are U.S. importers becoming accustomed to tariff chaos?
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/scb-feature/article/16581053/tariff-chaos-isnt-over-but-smart-importers-are-learning-how-to-adjust
-  pub_date: '2026-12-14T08:59:00'
-  source: SupplyChainBrain
-  title: Tariff Chaos Isn't Over, But Smart Importers Are Learning How to Adjust
-- category: supply-chain
-  description: Keeping parcel shipping costs under control requires understanding
-    how the agreement works, and which charges can change.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/parcel-express/article/16542154/transimpact-the-hidden-economics-of-peak-season-surcharges-and-general-rate-increases-in-parcel-contracts
-  pub_date: '2026-12-14T07:26:00'
-  source: SupplyChainBrain
-  title: The Hidden Economics of Peak Season Surcharges and General Rate Increases
-    in Parcel Contracts
-- category: supply-chain
-  description: Smaller portions, trimmed product weights and substitutions with cheaper
-    ingredients are also increasingly prevalent in the chocolate...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16581260/british-chocoholics-face-shock-price-increases-this-christmas
-  pub_date: '2026-12-13T09:53:00'
-  source: SupplyChainBrain
-  title: British Chocoholics Face Shock Price Increases This Christmas
-- category: supply-chain
-  description: Huang announced the company would retain ownership of its prized AI
-    chips even after they were shipped to some of its foreign...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581242/us-lawmakers-blast-nvidia-despite-its-new-move-to-fight-chip-smuggling
-  pub_date: '2026-12-12T07:53:00'
-  source: SupplyChainBrain
-  title: U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling
-- category: supply-chain
-  description: It's already difficult for U.S. drivers to buy Chinese cars because
-    they are required to go through a lengthy customs process...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16581264/congress-almost-banned-mercedesbenz-over-china-ties-heres-how
-  pub_date: '2026-12-11T22:11:42'
-  source: SupplyChainBrain
-  title: Congress Almost Banned Mercedes-Benz over China Ties. Here's How
-- category: supply-chain
-  description: Learn how warehouse operators can reduce walking, waiting, and process
-    waste to improve throughput, accuracy, and labor productivity.
-  icon: fa-box
-  link: https://www.supplychain247.com/paper/how-can-warehouse-leaders-eliminate-operational-waste-without-adding-labor
-  pub_date: '2026-12-11T17:30:00'
-  source: Supply Chain 24/7
-  title: How Can Warehouse Leaders Eliminate Operational Waste Without Adding Labor?
-- category: supply-chain
-  description: Climate shocks will increasingly create second-order effects, including
-    food insecurity and civil unrest, that will cascade through...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581212/report-super-el-nio-shows-how-climate-will-shape-the-future-of-trade
-  pub_date: '2026-12-11T16:57:25'
-  source: SupplyChainBrain
-  title: 'Report: ''Super'' El Niño Shows How Climate Will Shape the Future of Trade'
-- category: supply-chain
-  description: Amazon is testing robots in Austin that carry packages from vans to
-    doorsteps while drivers handle other work on the route.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/amazon-delivery-robots-austin-doorstep-test
-  pub_date: '2026-12-11T16:49:00'
-  source: Supply Chain 24/7
-  title: Amazon Puts Stair-Climbing RIVR Delivery Robots To Work In Austin, TX
-- category: supply-chain
-  description: An OpenAI spokesperson said the unit was established to support supply
-    chain operations.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16581178/openai-sets-up-first-mainland-china-subsidiary
-  pub_date: '2026-12-11T14:21:00'
-  source: SupplyChainBrain
-  title: OpenAI Sets up First Mainland China Subsidiary
-- category: supply-chain
-  description: PepsiCo ended its test of shared snack and drink deliveries after deciding
-    that fewer trucks and miles didn't justify the time and work involved.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/pepsico-snack-beverage-supply-chain-pilot
-  pub_date: '2026-12-11T14:08:00'
-  source: Supply Chain 24/7
-  title: PepsiCo Drops Supply Chain Plan to Deliver Snacks and Drinks Together
-- category: supply-chain
-  description: Millhouse Logistics CEO Bryan Foe explains when to expedite freight,
-    how to pick a truck, and what to have ready before the driver arrives.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/when-to-expedite-freight-bryan-foe
-  pub_date: '2026-12-11T14:01:00'
-  source: Supply Chain 24/7
-  title: When Is It Worth Paying More to Expedite a Freight Shipment?
-- category: supply-chain
-  description: Reveel's 2027 parcel rate guide shows how higher UPS and FedEx surcharges
-    could push some shipping bills above the carriers' 5.9% average rate increases.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/ups-fedex-parcel-surcharges-shipping-rates-2027
-  pub_date: '2026-12-11T13:48:00'
-  source: Supply Chain 24/7
-  title: UPS and FedEx Surcharges Could Push 2027 Parcel Costs Above 5.9%
 - category: circular
   description: LondonEnergy to test whether waste could be transported using London's
     waterways as part of new trial. The post LondonEnergy to transport waste using
@@ -240,14 +249,4 @@ articles:
   pub_date: '2026-12-08T09:42:56'
   source: Circular Online
   title: Researchers awarded £1.2m to repurpose processed ash for low carbon construction
-- category: circular
-  description: Scotland's major mainland non-hazardous landfill sites could run out
-    of capacity as early as April 2027, according to a new report from the CIWM. The
-    post Scotland's major mainland landfills could run...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/scotlands-major-mainland-landfills-could-run-out-of-capacity-next-year-ciwm-warns/
-  pub_date: '2026-12-08T09:19:27'
-  source: Circular Online
-  title: Scotland’s major mainland landfills could run out of capacity next year,
-    CIWM warns
-last_updated: '2026-12-15T00:44:07.164932'
+last_updated: '2026-12-16T01:57:34.023061'

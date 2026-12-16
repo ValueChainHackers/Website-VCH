@@ -1,5 +1,54 @@
 articles:
 - category: ai-research
+  description: a video showing the flow launch film
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+  pub_date: '2026-12-15T18:00:00'
+  source: Google AI Blog
+  title: A more helpful creative agent in Google Flow
+- category: ai-research
+  description: Abstract 3D digital art featuring a complex composition of translucent
+    frosted glass ribbons, blue molecular geometric lattice structures, thin gold
+    rods, and smooth spheres arranged on a stone pedest...
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+  pub_date: '2026-12-15T17:30:00'
+  source: Google AI Blog
+  title: How Gemini 4 is helping scientists accelerate their research
+- category: ai-research
+  description: 'Dark blue graphic with a glowing mesh of connected dots and the text
+    "Google AI & Economy. AI in Science: Early insights."'
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
+  pub_date: '2026-12-15T15:00:00'
+  source: Google AI Blog
+  title: How scientists really use AI, according to new data
+- category: machine-learning
+  description: three distinct sentinel patterns to cope with empty values' ambiguity,
+    through easy-to-follow examples.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way
+  pub_date: '2026-12-15T15:00:00'
+  source: KDnuggets
+  title: 'Beyond None: Using Sentinel Values in Python the Right Way'
+- category: ai-research
+  description: Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At
+    the top right is the Google G
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
+  pub_date: '2026-12-15T14:00:00'
+  source: Google AI Blog
+  title: 3 things we learned from 60 million AI interactions
+- category: machine-learning
+  description: I launched three independent AI agents to solve a miniature version
+    of Bitcoin's cryptographic problem and explored what their results mean for the
+    future of Bitcoin.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment
+  pub_date: '2026-12-15T13:00:00'
+  source: KDnuggets
+  title: Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
+- category: ai-research
   description: As the college's inaugural dean, Huttenlocher advanced research and
     educational programs at the forefront of computing and AI, reaching broadly across
     the Institute.
@@ -157,15 +206,6 @@ articles:
   pub_date: '2026-12-09T15:00:54'
   source: KDnuggets
   title: 'Running a Sandboxed Coding Agent: A Practical Guide'
-- category: machine-learning
-  description: 'Run five weekend projects with Claude Code and open data: hunt for
-    transiting planets in TESS light curves, screen solar cell materials, find the
-    first gravitational wave, measure aftershocks and chec...'
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents
-  pub_date: '2026-12-09T13:00:00'
-  source: KDnuggets
-  title: 5 Science Projects You Can Run with AI Agents
 - category: ai-research
   description: The quantum computing system will enable researchers to work with on-premises
     hardware to explore the full transformative potential of quantum science and engineering.
@@ -201,40 +241,6 @@ articles:
   title: MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows
     to discuss the future of physics
 - category: ai-research
-  description: Create and edit images in Google Search with Nano Banana 3. Enjoy precise
-    step-by-step editing and transparent backgrounds. See what's new.
-  icon: fa-google
-  link: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
-  pub_date: '2026-12-08T17:00:00'
-  source: Google AI Blog
-  title: Create and edit images in Search with Nano Banana 3, our best image model
-    yet.
-- category: ai-research
-  description: Review your 2026 results with Ask Advisor in Google Analytics. Use
-    conversational Gemini insights to diagnose performance. Get the details.
-  icon: fa-google
-  link: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
-  pub_date: '2026-12-08T17:00:00'
-  source: Google AI Blog
-  title: See what worked in 2026 before you plan 2027, with Ask Advisor in Google
-    Analytics.
-- category: machine-learning
-  description: Learn how to use the Gemini 4 Carbon API with Python, including thinking
-    levels, Google Search, code execution, structured outputs, PDF analysis, and background
-    tasks.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial
-  pub_date: '2026-12-08T15:00:50'
-  source: KDnuggets
-  title: 'Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial'
-- category: ai-research
-  description: Abstract intersecting boxes
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
-  pub_date: '2026-12-07T18:00:00'
-  source: Google AI Blog
-  title: Join Google and Kaggle’s new AI Evaluation Intensive
-- category: ai-research
   description: Nobel laureate Demis Hassabis discussed the technology's potential
     to transform scientific discovery in a conversation with MIT President Sally Kornbluth.
   icon: fa-graduation-cap
@@ -242,11 +248,4 @@ articles:
   pub_date: '2026-12-07T14:00:00'
   source: MIT AI News
   title: What does it mean to be a scientist in a world with AI?
-- category: ai-research
-  description: Mid-conversation instruction and tool changes preview
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
-  pub_date: '2026-12-03T18:00:00'
-  source: Google AI Blog
-  title: Introducing mid-conversation instructions in the Gemini API
-last_updated: '2026-12-15T00:44:07.737330'
+last_updated: '2026-12-16T01:57:34.444697'
