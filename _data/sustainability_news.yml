@@ -1,4 +1,61 @@
 articles:
+- category: circular
+  description: A children's book printed on recycled coffee cups has raised GBP10,021
+    for WasteAid. The post Kid's book printed on recycled coffee cups raises GBP10,000
+    for charity appeared first on Circular Online.
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/kids-book-printed-on-recycled-coffee-cups-raises-10000-for-charity/
+  pub_date: '2026-12-17T09:56:01'
+  source: Circular Online
+  title: Kid’s book printed on recycled coffee cups raises £10,000 for charity
+- category: supply-chain
+  description: A timeline was not provided for when construction would start on the
+    plant, or when production would begin.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581978/tsmc-plans-226b-texas-chip-plant-bringing-more-than-2000-jobs
+  pub_date: '2026-12-17T09:01:00'
+  source: SupplyChainBrain
+  title: TSMC Plans $22.6B Texas Chip Plant, Bringing More than 2,000 Jobs
+- category: supply-chain
+  description: The accusation is that senior executives deliberately categorized parcels
+    incorrectly so that drivers got paid less than they...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16581806/uk-serious-fraud-office-arrest-two-for-fraud-against-delivery-drivers
+  pub_date: '2026-12-17T08:23:00'
+  source: SupplyChainBrain
+  title: U.K. Serious Fraud Office Arrest Two for Fraud Against Delivery Drivers
+- category: supply-chain
+  description: For businesses that spent much of 2026 navigating a world of uncertainty,
+    some long-awaited answers could finally be on the horizon...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/scb-feature/article/16581721/2027-could-be-a-year-of-reckoning-for-global-supply-chains
+  pub_date: '2026-12-17T08:00:00'
+  source: SupplyChainBrain
+  title: 2027 Could Be a Year of Reckoning for Global Supply Chains
+- category: supply-chain
+  description: Not every asset will yield a result, but those that do may produce
+    defensible savings backed by documentation that can withstand...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16581819/does-your-property-tax-bill-include-nontaxable-intangibles
+  pub_date: '2026-12-17T08:00:00'
+  source: SupplyChainBrain
+  title: Does Your Property Tax Bill Include Non-Taxable Intangibles?
+- category: supply-chain
+  description: Two December cyber-attacks have affected the high street giant's customer-facing
+    websites as well as systems used to coordinate...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027
+  pub_date: '2026-12-16T19:30:00'
+  source: SupplyChainBrain
+  title: Australia’s Woolworths’ Online Services Suspended Until 2027
+- category: supply-chain
+  description: Flowers Foods issued the voluntary recall on December 14 after a routine
+    quality inspection uncovered pieces of aluminum in some...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16581731/daves-killer-bread-pulled-from-shelves
+  pub_date: '2026-12-16T17:27:10'
+  source: SupplyChainBrain
+  title: Dave’s ‘Killer’ Bread Pulled from Shelves
 - category: supply-chain
   description: Taiwan and Japan have close ties, which often irritate Beijing given
     it views Taiwan as its own territory.
@@ -7,6 +64,14 @@ articles:
   pub_date: '2026-12-16T15:30:20'
   source: SupplyChainBrain
   title: Taiwan Says It Has Signed Economic Framework Agreement With Japan
+- category: supply-chain
+  description: Tariffs and changing trade policies top ASCM's 2027 supply chain rankings,
+    overtaking artificial intelligence as companies rethink sourcing.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/top-10-supply-chain-trends-2027-ascm
+  pub_date: '2026-12-16T13:11:00'
+  source: Supply Chain 24/7
+  title: Top 10 Supply Chain Trends to Watch Heading Into 2027
 - category: circular
   description: The European Commission says the Circular Economy Act will strengthen
     the Single Market, simplify rules, and incentivise circularity along the value
@@ -50,48 +115,6 @@ articles:
   source: SupplyChainBrain
   title: China’s Robotics Slowdown Reveals the Next Battle for Manufacturing Competitiveness
 - category: supply-chain
-  description: Kodiak and IKEA have been testing autonomous trucking on the Dallas-to-Houston
-    route with human safety drivers in cabs since 2022...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/transportation-distribution/article/16581621/kodiak-partners-with-ikea-on-driverless-trucking-route-in-texas
-  pub_date: '2026-12-16T08:00:00'
-  source: SupplyChainBrain
-  title: Kodiak Partners With IKEA on Driverless Trucking Route in Texas
-- category: supply-chain
-  description: Advancing Construction Supply Chain & Procurement 2027 will bring the
-    industry together in Dallas to tackle the supply chain pressures...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581657/construction-supply-chains-take-center-stage-as-contractors-navigate-tariffs-capacity-constraints-and-delivery-risk
-  pub_date: '2026-12-16T02:30:00'
-  source: SupplyChainBrain
-  title: Construction Supply Chains Take Center Stage as Contractors Navigate Tariffs,
-    Capacity Constraints and Delivery Risk
-- category: supply-chain
-  description: ProcureCon Total Talent 2027 takes place on 17-18 March 2027, bringing
-    together more than 300 procurement professionals to discuss...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16581656/procurecon-total-talent-2027-returns-to-amsterdam-to-address-the-biggest-challenges-in-workforce-procurement
-  pub_date: '2026-12-16T02:23:39'
-  source: SupplyChainBrain
-  title: ProcureCon Total Talent 2027 Returns to Amsterdam to Address the Biggest
-    Challenges in Workforce Procurement
-- category: supply-chain
-  description: Woolworths is still working to bring its systems back online, but does
-    not have an exact timeline regarding how long that might...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16581578/woolworths-struggles-to-stock-shelves-following-cyberattack
-  pub_date: '2026-12-15T19:30:34'
-  source: SupplyChainBrain
-  title: Woolworths Struggles to Stock Shelves Following Cyberattack
-- category: supply-chain
-  description: It's unclear what U.S. tariff rates would be against either country
-    under the new agreements.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581572/trump-announces-trade-deals-with-india-vietnam-at-g20
-  pub_date: '2026-12-15T18:04:35'
-  source: SupplyChainBrain
-  title: Trump Announces Trade Deals with India, Vietnam at G20
-- category: supply-chain
   description: With physical AI spending expected to rise nearly 30%, Gartner outlines
     four steps companies can take to protect their robotics investments.
   icon: fa-box
@@ -107,14 +130,6 @@ articles:
   pub_date: '2026-12-15T16:39:00'
   source: Supply Chain 24/7
   title: Stellantis to Cut Production at Nine Plants as Inventory Piles Up
-- category: supply-chain
-  description: The Commission has proposed harmonizing criteria for waste, by-product
-    and end-of-life products so companies no longer have to...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581537/european-commission-proposes-new-recycling-rules-to-boost-industry-security
-  pub_date: '2026-12-15T15:26:21'
-  source: SupplyChainBrain
-  title: European Commission Proposes New Recycling Rules to Boost Industry, Security
 - category: supply-chain
   description: Congress extended highway funding through March 19, leaving incoming
     Democrats to negotiate a $580 billion transportation bill.
@@ -180,14 +195,6 @@ articles:
   pub_date: '2026-12-14T14:12:00'
   source: Supply Chain 24/7
   title: Five Ways Hospitals Can Cut Supply Costs in the Operating Room
-- category: supply-chain
-  description: Logistics costs kept rising to a multiyear high in November as warehouse
-    prices climbed at their fastest rate since the summer of 2022.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/logistics-costs-warehouse-prices-november-2026-lmi
-  pub_date: '2026-12-14T14:08:00'
-  source: Supply Chain 24/7
-  title: Warehouse Prices Rise at Their Fastest Pace Since the Summer of 2022
 - category: circular
   description: The Environment Agency is investigating if a 2,000 tonne illegal waste
     dump in an industrial unit in Bradford is connected to a separate site in Yorkshire.
@@ -242,13 +249,4 @@ articles:
   pub_date: '2026-12-09T09:31:15'
   source: Circular Online
   title: Wales delays mandatory collections of flexible plastics
-- category: circular
-  description: The government's own taskforce has called on it to publish the long-delayed
-    Circular Economy Growth Plan. The post Government taskforce calls on it to publish
-    Circular Economy Growth Plan appeared fir...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/government-taskforce-calls-on-it-to-publish-circular-economy-growth-plan/
-  pub_date: '2026-12-08T12:08:59'
-  source: Circular Online
-  title: Government taskforce calls on it to publish Circular Economy Growth Plan
-last_updated: '2026-12-16T16:45:29.144681'
+last_updated: '2026-12-17T12:29:29.975229'
