@@ -1,4 +1,126 @@
 articles:
+- category: supply-chain
+  description: State Department officials claimed that at least $1.2 billion worth
+    of illegally exported chips had reached China through networks...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582138/state-dept-cable-details-systemic-operation-to-divert-chips-to-china
+  pub_date: '2026-12-18T08:00:00'
+  source: SupplyChainBrain
+  title: State Dept. Cable Details 'Systemic' Operation to Divert Chips to China
+- category: supply-chain
+  description: Federal researchers 20 years ago discovered that cattle raised in pastures
+    that were fertilized with contaminated sludge were...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582203/report-agencies-downplayed-risk-of-pfas-in-us-food-supply-for-decades
+  pub_date: '2026-12-18T08:00:00'
+  source: SupplyChainBrain
+  title: 'Report: Agencies Downplayed Risk of PFAS in U.S. Food Supply for Decades'
+- category: supply-chain
+  description: There are secondary benefits of connecting disparate data, especially
+    through the use of AI models. Think of it as buying yourself...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579625/the-secret-payoff-of-connecting-your-supply-chain-data
+  pub_date: '2026-12-18T08:00:00'
+  source: SupplyChainBrain
+  title: The Secret Payoff of Connecting Your Supply Chain Data
+- category: supply-chain
+  description: Companies need to build processes and employ AI-driven systems to keep
+    country-of-origin evidence aligned with evolving supply...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16579962/navigating-cbps-crackdown-on-illegal-transshipment
+  pub_date: '2026-12-18T08:00:00'
+  source: SupplyChainBrain
+  title: Navigating CBP’s Crackdown on Illegal Transshipment
+- category: supply-chain
+  description: Marcus Evans will host the Supply Chain Europe Summit, taking place
+    15 to 16 March 2027 at the Fairmont Le Montreux Palace in...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582257/marcus-evans-announces-the-supply-chain-europe-summit-in-montreux
+  pub_date: '2026-12-18T00:52:16'
+  source: SupplyChainBrain
+  title: Marcus Evans Announces the Supply Chain Europe Summit in Montreux
+- category: supply-chain
+  description: Marcus Evans will be hosting the Supply Chain & Logistics Summit, taking
+    place 5 to 6 April 2027 at the Red Rock Casino Resort...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582256/marcus-evans-announces-the-supply-chain-logistics-summit-in-las-vegas
+  pub_date: '2026-12-18T00:48:12'
+  source: SupplyChainBrain
+  title: Marcus Evans Announces the Supply Chain & Logistics Summit in Las Vegas
+- category: supply-chain
+  description: Marcus Evans announces the Chief Procurement Officer Summit, taking
+    place 5 to 6 April 2027 at the Red Rock Casino Resort and...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16582254/chief-procurement-officer-summit-to-convene-senior-procurement-leaders-in-las-vegas
+  pub_date: '2026-12-18T00:43:06'
+  source: SupplyChainBrain
+  title: Chief Procurement Officer Summit to Convene Senior Procurement Leaders in
+    Las Vegas
+- category: supply-chain
+  description: The port also surpassed 10 million total TEUs combined over the first
+    11 months of the year for the first time ever.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582212/port-of-los-angeles-pulls-in-record-cargo-volumes-in-november
+  pub_date: '2026-12-17T20:48:07'
+  source: SupplyChainBrain
+  title: Port of Los Angeles Pulls in Record Cargo Volumes in November
+- category: supply-chain
+  description: The Wall Street Journal reports that all nine facilities will temporarily
+    close for up to eight weeks starting in the first week...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/business-strategy-alignment/article/16582170/stellantis-to-idle-north-american-plants-in-2027
+  pub_date: '2026-12-17T19:52:10'
+  source: SupplyChainBrain
+  title: Stellantis to Idle North American Plants in 2027
+- category: supply-chain
+  description: The proposed trial in Chorley is in partnership with drone delivery
+    operator Wing, owned by Google's parent company Alphabet...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16582085/uks-tesco-seeks-to-trial-drone-deliveries
+  pub_date: '2026-12-17T17:00:00'
+  source: SupplyChainBrain
+  title: U.K.’s Tesco Seeks to Trial Drone Deliveries
+- category: supply-chain
+  description: A new report outlines 10 AI and data security predictions for 2027,
+    including rising cyberattack risks and concerns about supplier oversight.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/10-ai-and-data-security-predictions-for-supply-chains-in-2027
+  pub_date: '2026-12-17T15:10:00'
+  source: Supply Chain 24/7
+  title: 10 AI and Data Security Predictions for Supply Chains in 2027
+- category: supply-chain
+  description: California authorities recovered more than $200 million in stolen Nvidia
+    chips and arrested two men following a cargo theft investigation.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/california-cargo-thieves-make-off-with-200-million-in-nvidia-chips
+  pub_date: '2026-12-17T15:10:00'
+  source: Supply Chain 24/7
+  title: California Cargo Thieves Make Off With $200 Million in Nvidia Chips
+- category: supply-chain
+  description: UniUni has halted all U.S. package pickups indefinitely as it works
+    to deliver a backlog of orders before Christmas.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/uniuni-halts-us-package-pickups-holiday-delivery-backlog
+  pub_date: '2026-12-17T14:18:00'
+  source: Supply Chain 24/7
+  title: UniUni Suspends U.S. Package Pickups in the Middle of the Holiday Rush
+- category: supply-chain
+  description: Infios has agreed to sell its warehouse software business, employing
+    600 people across Europe, back to Krber while naming a new CEO.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/infios-sells-warehouse-software-business-korber
+  pub_date: '2026-12-17T14:05:00'
+  source: Supply Chain 24/7
+  title: Infios To Sell Warehouse Software Unit To Körber, Names New CEO
+- category: supply-chain
+  description: Damon Carson of Repurposed Materials explains how warehouse managers
+    can make more money from unwanted equipment by finding buyers who can put it to
+    use elsewhere.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/used-warehouse-equipment-resale-repurposing
+  pub_date: '2026-12-17T13:04:00'
+  source: Supply Chain 24/7
+  title: Why Your Old Warehouse Equipment May Be Worth More Than You Think
 - category: circular
   description: A children's book printed on recycled coffee cups has raised GBP10,021
     for WasteAid. The post Kid's book printed on recycled coffee cups raises GBP10,000
@@ -8,62 +130,6 @@ articles:
   pub_date: '2026-12-17T09:56:01'
   source: Circular Online
   title: Kid’s book printed on recycled coffee cups raises £10,000 for charity
-- category: supply-chain
-  description: A timeline was not provided for when construction would start on the
-    plant, or when production would begin.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/high-tech-electronics/article/16581978/tsmc-plans-226b-texas-chip-plant-bringing-more-than-2000-jobs
-  pub_date: '2026-12-17T09:01:00'
-  source: SupplyChainBrain
-  title: TSMC Plans $22.6B Texas Chip Plant, Bringing More than 2,000 Jobs
-- category: supply-chain
-  description: The accusation is that senior executives deliberately categorized parcels
-    incorrectly so that drivers got paid less than they...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16581806/uk-serious-fraud-office-arrest-two-for-fraud-against-delivery-drivers
-  pub_date: '2026-12-17T08:23:00'
-  source: SupplyChainBrain
-  title: U.K. Serious Fraud Office Arrest Two for Fraud Against Delivery Drivers
-- category: supply-chain
-  description: For businesses that spent much of 2026 navigating a world of uncertainty,
-    some long-awaited answers could finally be on the horizon...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/scb-feature/article/16581721/2027-could-be-a-year-of-reckoning-for-global-supply-chains
-  pub_date: '2026-12-17T08:00:00'
-  source: SupplyChainBrain
-  title: 2027 Could Be a Year of Reckoning for Global Supply Chains
-- category: supply-chain
-  description: Not every asset will yield a result, but those that do may produce
-    defensible savings backed by documentation that can withstand...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16581819/does-your-property-tax-bill-include-nontaxable-intangibles
-  pub_date: '2026-12-17T08:00:00'
-  source: SupplyChainBrain
-  title: Does Your Property Tax Bill Include Non-Taxable Intangibles?
-- category: supply-chain
-  description: Two December cyber-attacks have affected the high street giant's customer-facing
-    websites as well as systems used to coordinate...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16581773/australias-woolworths-online-services-suspended-until-2027
-  pub_date: '2026-12-16T19:30:00'
-  source: SupplyChainBrain
-  title: Australia’s Woolworths’ Online Services Suspended Until 2027
-- category: supply-chain
-  description: Flowers Foods issued the voluntary recall on December 14 after a routine
-    quality inspection uncovered pieces of aluminum in some...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16581731/daves-killer-bread-pulled-from-shelves
-  pub_date: '2026-12-16T17:27:10'
-  source: SupplyChainBrain
-  title: Dave’s ‘Killer’ Bread Pulled from Shelves
-- category: supply-chain
-  description: Taiwan and Japan have close ties, which often irritate Beijing given
-    it views Taiwan as its own territory.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16581683/taiwan-says-it-has-signed-economic-framework-agreement-with-japan
-  pub_date: '2026-12-16T15:30:20'
-  source: SupplyChainBrain
-  title: Taiwan Says It Has Signed Economic Framework Agreement With Japan
 - category: supply-chain
   description: Tariffs and changing trade policies top ASCM's 2027 supply chain rankings,
     overtaking artificial intelligence as companies rethink sourcing.
@@ -90,30 +156,6 @@ articles:
   pub_date: '2026-12-16T09:19:24'
   source: Circular Online
   title: Co-op signs deal for 2,400 RVMs ahead of DRS launch
-- category: supply-chain
-  description: Tesla's assisted driving system has been widely available in the United
-    States since 2020, but has faced regulatory hurdles in...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581613/eu-approves-teslas-assisted-driving-system
-  pub_date: '2026-12-16T08:00:00'
-  source: SupplyChainBrain
-  title: EU Approves Tesla's Assisted Driving System
-- category: supply-chain
-  description: The real challenge is whether AI can understand the business context
-    behind data, and apply it within the rules, policies and...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16581085/the-knowledge-gap-holding-back-supply-chain-ai
-  pub_date: '2026-12-16T08:00:00'
-  source: SupplyChainBrain
-  title: The Knowledge Gap Holding Back Supply Chain AI
-- category: supply-chain
-  description: The highest-performing manufacturing automation initiatives begin with
-    process optimization, not equipment selection.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16542032/chinas-robotics-slowdown-reveals-the-next-battle-for-manufacturing-competitiveness
-  pub_date: '2026-12-16T08:00:00'
-  source: SupplyChainBrain
-  title: China’s Robotics Slowdown Reveals the Next Battle for Manufacturing Competitiveness
 - category: supply-chain
   description: With physical AI spending expected to rise nearly 30%, Gartner outlines
     four steps companies can take to protect their robotics investments.
@@ -146,14 +188,6 @@ articles:
   pub_date: '2026-12-15T14:19:00'
   source: Supply Chain 24/7
   title: The Five Days After Christmas Are Prime Time for Cargo Thieves
-- category: supply-chain
-  description: New York City will vote Dec. 17 on legislation that could change how
-    Amazon manages delivery drivers and runs its last-mile warehouses.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/nyc-amazon-last-mile-delivery-regulations
-  pub_date: '2026-12-15T14:04:00'
-  source: Supply Chain 24/7
-  title: NYC Sets Vote on Bill That Could Change How Amazon Makes Deliveries
 - category: circular
   description: The Prime Minister has visited the team working on clearing 18,000-tonnes
     of waste from an illegal site, which is spread across land owned by the King and
@@ -163,38 +197,6 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-- category: supply-chain
-  description: Amazon now delivers fresh groceries the same day in more than 3,000
-    U.S. cities and towns, including Buffalo, Carson City, and Daphne.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/amazon-same-day-grocery-delivery-3000-cities
-  pub_date: '2026-12-14T15:20:00'
-  source: Supply Chain 24/7
-  title: Amazon’s Same-Day Grocery Delivery Reaches 3,000 U.S. Cities and Towns
-- category: supply-chain
-  description: Rising shipping costs are a major concern for 52% of small and midsize
-    businesses, ahead of tariffs and weaker consumer spending.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/rising-shipping-costs-small-businesses-tariffs
-  pub_date: '2026-12-14T14:40:00'
-  source: Supply Chain 24/7
-  title: Rising Shipping Costs Worry Small Businesses More Than Tariffs
-- category: supply-chain
-  description: ePost Global launched a returns service that moves customer returns
-    from four overseas markets back to U.S. merchants in one to three weeks.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/epost-global-launches-international-managed-returns-service
-  pub_date: '2026-12-14T14:12:00'
-  source: Supply Chain 24/7
-  title: ePost Global Launches Service To Bring Overseas Returns Back To U.S.
-- category: supply-chain
-  description: AssistIQ's Lisa Israelovitch shares five ways hospitals can track surgical
-    supplies more accurately and spot pricing errors on invoices.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/hospital-supply-costs-operating-room
-  pub_date: '2026-12-14T14:12:00'
-  source: Supply Chain 24/7
-  title: Five Ways Hospitals Can Cut Supply Costs in the Operating Room
 - category: circular
   description: The Environment Agency is investigating if a 2,000 tonne illegal waste
     dump in an industrial unit in Bradford is connected to a separate site in Yorkshire.
@@ -249,4 +251,4 @@ articles:
   pub_date: '2026-12-09T09:31:15'
   source: Circular Online
   title: Wales delays mandatory collections of flexible plastics
-last_updated: '2026-12-17T12:29:29.975229'
+last_updated: '2026-12-18T12:04:05.234413'

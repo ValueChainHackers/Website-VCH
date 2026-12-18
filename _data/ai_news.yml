@@ -1,29 +1,43 @@
 articles:
 - category: ai-research
+  description: AI models tend to write out all their calculations during training,
+    but a new method helps them summarize those calculations, saving memory on hardware
+    with limited computing power.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
+  pub_date: '2026-12-17T21:00:00'
+  source: MIT AI News
+  title: To adapt an AI model to a small device, keep its training notes concise
+- category: ai-research
+  description: EmbeddingGemma for Biomedicine
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/
+  pub_date: '2026-12-17T17:00:00'
+  source: Google AI Blog
+  title: Introducing EmbeddingGemma for Biomedicine
+- category: ai-research
+  description: The new Google Finance app is now on iOS. Track portfolios with real-time
+    data and get instant AI insights. Download the app today.
+  icon: fa-google
+  link: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+  pub_date: '2026-12-17T17:00:00'
+  source: Google AI Blog
+  title: Try the new Google Finance app on iOS for real-time market data and instant
+    insights.
+- category: ai-research
+  description: Scrolling collage of various artistic works
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
+  pub_date: '2026-12-17T14:00:00'
+  source: Google AI Blog
+  title: What artists taught us about creative tools in 2026
+- category: ai-research
   description: Gemini Titanium logo on a metallic blue background
   icon: fa-google
   link: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
   pub_date: '2026-12-16T16:00:00'
   source: Google AI Blog
   title: Advancing frontier cyber defense with Gemini Titanium
-- category: machine-learning
-  description: Synthetic panels speed up behavioral research but produce overconfident,
-    sterile data. Learn why human-in-the-loop review still matters and how to build
-    a workflow that routes uncertain outputs to peo...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models
-  pub_date: '2026-12-16T15:00:00'
-  source: KDnuggets
-  title: Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models
-- category: machine-learning
-  description: Most statistical mistakes in data science aren't maths mistakes. The
-    mistake is in what you think the number means, and the same seven misreadings
-    show up again and again in notebooks, code reviews an...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them
-  pub_date: '2026-12-16T13:00:00'
-  source: KDnuggets
-  title: 7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)
 - category: ai-research
   description: a video showing the flow launch film
   icon: fa-google
@@ -48,14 +62,6 @@ articles:
   pub_date: '2026-12-15T15:00:00'
   source: Google AI Blog
   title: How scientists really use AI, according to new data
-- category: machine-learning
-  description: three distinct sentinel patterns to cope with empty values' ambiguity,
-    through easy-to-follow examples.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way
-  pub_date: '2026-12-15T15:00:00'
-  source: KDnuggets
-  title: 'Beyond None: Using Sentinel Values in Python the Right Way'
 - category: ai-research
   description: Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At
     the top right is the Google G
@@ -64,15 +70,6 @@ articles:
   pub_date: '2026-12-15T14:00:00'
   source: Google AI Blog
   title: 3 things we learned from 60 million AI interactions
-- category: machine-learning
-  description: I launched three independent AI agents to solve a miniature version
-    of Bitcoin's cryptographic problem and explored what their results mean for the
-    future of Bitcoin.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment
-  pub_date: '2026-12-15T13:00:00'
-  source: KDnuggets
-  title: Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
 - category: ai-research
   description: As the college's inaugural dean, Huttenlocher advanced research and
     educational programs at the forefront of computing and AI, reaching broadly across
@@ -82,46 +79,6 @@ articles:
   pub_date: '2026-12-14T18:00:00'
   source: MIT AI News
   title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing
-- category: machine-learning
-  description: A step-by-step guide to setting up Claude Code GitHub Actions.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code
-  pub_date: '2026-12-14T15:00:00'
-  source: KDnuggets
-  title: 7 Easy Steps to Set Up Automatic Code Reviews With Claude Code
-- category: machine-learning
-  description: Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify
-    and OpenHands, with setup commands, free hosting options and a plain reality check
-    on what free tiers and free models can actually ...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers
-  pub_date: '2026-12-14T13:00:00'
-  source: KDnuggets
-  title: 5 Self-Hosted AI Agents You Can Run on Free Tiers
-- category: machine-learning
-  description: I explored the crowded world of agent skills and MCP servers so you
-    don't have to. Here are 10 worth trying.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code
-  pub_date: '2026-12-12T13:00:00'
-  source: KDnuggets
-  title: 10 Skills, Plugins, and MCP Servers to Supercharge Claude Code
-- category: machine-learning
-  description: We tested how AI handles clear questions and ambiguous business requests.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job
-  pub_date: '2026-12-11T15:00:00'
-  source: KDnuggets
-  title: Can AI Pass a Data Science Interview but Fail the Actual Job?
-- category: machine-learning
-  description: Learn how to use Python, MoE Lightup, and OLMoE to explore interactive
-    animations of token routing, expert activation, and batch processing inside large
-    language models.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python
-  pub_date: '2026-12-11T13:00:00'
-  source: KDnuggets
-  title: 'See Inside an LLM: Visualize Mixture-of-Experts Routing with Python'
 - category: ai-research
   description: Google updates SynthID Detector to check C2PA Content Credentials and
     launches the Verify AI API. See what's new.
@@ -139,30 +96,6 @@ articles:
   source: Google AI Blog
   title: Playground is expanding to more countries and languages around the world.
 - category: ai-research
-  description: Google Search Live now delivers visual responses to support voice conversations.
-    Get the details.
-  icon: fa-google
-  link: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
-  pub_date: '2026-12-10T17:00:00'
-  source: Google AI Blog
-  title: Search Live adds new visual responses for your voice conversations.
-- category: ai-research
-  description: A barn in a grass field
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/
-  pub_date: '2026-12-10T16:00:00'
-  source: Google AI Blog
-  title: Our work with the Farm Bureau to support U.S. farmers
-- category: machine-learning
-  description: Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5,
-    and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing
-    accuracy, latency, and common failure modes.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama
-  pub_date: '2026-12-10T15:00:00'
-  source: KDnuggets
-  title: Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama
-- category: ai-research
   description: A new technique called AlgoPilot would help LLMs tackle multifaceted
     tasks like robot task planning or supply chain optimization.
   icon: fa-graduation-cap
@@ -170,15 +103,6 @@ articles:
   pub_date: '2026-12-10T05:00:00'
   source: MIT AI News
   title: Reasoning system guides LLMs to choose the best problem-solving strategy
-- category: ai-research
-  description: Minimal editorial banner showing the Gemini spark alongside Google
-    AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips
-    for Amp Code, fx from Vercel, Hermes Agent, omp, O...
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
-  pub_date: '2026-12-09T22:30:00'
-  source: Google AI Blog
-  title: Try your Google AI Ultra plan in eligible coding agents
 - category: ai-research
   description: At an event marking 10 years of the Social and Engineering Systems
     PhD program, attendees reflected on the program's beginnings, explored research,
@@ -240,12 +164,4 @@ articles:
   source: MIT AI News
   title: MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows
     to discuss the future of physics
-- category: ai-research
-  description: Nobel laureate Demis Hassabis discussed the technology's potential
-    to transform scientific discovery in a conversation with MIT President Sally Kornbluth.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207
-  pub_date: '2026-12-07T14:00:00'
-  source: MIT AI News
-  title: What does it mean to be a scientist in a world with AI?
-last_updated: '2026-12-17T12:29:30.561015'
+last_updated: '2026-12-18T12:04:05.997392'
