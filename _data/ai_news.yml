@@ -1,5 +1,21 @@
 articles:
 - category: ai-research
+  description: Collage of 2026 research visuals, including a robot in a kitchen, a
+    hummingbird, and tiles for Gemini Neon and Gemma 4.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
+  pub_date: '2026-12-18T16:00:00'
+  source: Google AI Blog
+  title: 'Google’s 2026 year in review: Research breakthroughs for the agentic era'
+- category: ai-research
+  description: The alumni-founded startup's phone-sized chip has analyzed 75 million
+    distinct combinations of microbes to help develop treatments and other products.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218
+  pub_date: '2026-12-18T16:00:00'
+  source: MIT AI News
+  title: Concerto Biosciences is tapping into the power of microbial communities
+- category: ai-research
   description: AI models tend to write out all their calculations during training,
     but a new method helps them summarize those calculations, saving memory on hardware
     with limited computing power.
@@ -88,14 +104,6 @@ articles:
   source: Google AI Blog
   title: New updates to SynthID Detector
 - category: ai-research
-  description: Google Playground expands to 30+ new countries and 40+ languages. Build
-    and share browser games without writing code. See what's new.
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
-  pub_date: '2026-12-10T17:00:00'
-  source: Google AI Blog
-  title: Playground is expanding to more countries and languages around the world.
-- category: ai-research
   description: A new technique called AlgoPilot would help LLMs tackle multifaceted
     tasks like robot task planning or supply chain optimization.
   icon: fa-graduation-cap
@@ -155,13 +163,4 @@ articles:
   pub_date: '2026-12-09T05:00:00'
   source: MIT AI News
   title: Designing deep-learning models that require less memory and power when deployed
-- category: ai-research
-  description: The MIT Center for Theoretical Physics - A Leinweber Institute invited
-    fellows from all nine Leinweber institutes and forums around the nation.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208
-  pub_date: '2026-12-08T21:50:00'
-  source: MIT AI News
-  title: MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows
-    to discuss the future of physics
-last_updated: '2026-12-18T12:04:05.997392'
+last_updated: '2026-12-19T11:34:13.383114'

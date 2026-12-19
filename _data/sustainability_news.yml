@@ -1,5 +1,61 @@
 articles:
 - category: supply-chain
+  description: Amazon went so far as to place warning stickers on packages delivered
+    to New Yorkers, warning customers the measure could add...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers
+  pub_date: '2026-12-18T18:39:25'
+  source: SupplyChainBrain
+  title: New York Passes Law Improving Status of Amazon Delivery Drivers
+- category: supply-chain
+  description: GM asked suppliers to build surplus inventories of parts from China
+    - in some cases enough to last a few years - and "bank" them...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16582347/gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say
+  pub_date: '2026-12-18T16:38:38'
+  source: SupplyChainBrain
+  title: GM Decelerates Effort to Pull Supply Chains from China, Sources Say
+- category: supply-chain
+  description: Smarter drones could help warehouses count inventory, inspect facilities,
+    and respond to security threats using the same equipment.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones
+  pub_date: '2026-12-18T14:36:00'
+  source: Supply Chain 24/7
+  title: Why 2027 Could Be a Breakthrough Year for Supply Chain Drones
+- category: supply-chain
+  description: Made4net has redesigned its warehouse management software to make it
+    easier for workers to find information, customize screens, and use AI.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search
+  pub_date: '2026-12-18T14:18:00'
+  source: Supply Chain 24/7
+  title: Made4net Adds AI Search and Interactive Maps to Warehouse Software
+- category: supply-chain
+  description: Fourteen supply chain leaders share what could change in 2027, from
+    shorter retail delivery windows to AI rebooking shipments that run late.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/2027-supply-chain-predictions-roundtable
+  pub_date: '2026-12-18T14:11:00'
+  source: Supply Chain 24/7
+  title: 'Roundtable: What’s One Supply Chain Change You Expect to See in 2027?'
+- category: supply-chain
+  description: Fourteen supply chain leaders share what they'd do first in 2027, from
+    securing power for new facilities to handing routine decisions to AI.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/supply-chain-leaders-first-quarter-2027-decisions
+  pub_date: '2026-12-18T14:10:00'
+  source: Supply Chain 24/7
+  title: 'Roundtable: What’s the First Decision You’d Make in Q1 2027?'
+- category: supply-chain
+  description: Trimble has agreed to sell its transportation and logistics business
+    in two deals worth $2.2 billion that are expected to close in early 2027.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/trimble-sells-transportation-logistics-business-2-2-billion
+  pub_date: '2026-12-18T11:37:00'
+  source: Supply Chain 24/7
+  title: Trimble Agrees to Sell Transportation and Logistics Business for $2.2B
+- category: supply-chain
   description: State Department officials claimed that at least $1.2 billion worth
     of illegally exported chips had reached China through networks...
   icon: fa-truck
@@ -65,21 +121,13 @@ articles:
   source: SupplyChainBrain
   title: Port of Los Angeles Pulls in Record Cargo Volumes in November
 - category: supply-chain
-  description: The Wall Street Journal reports that all nine facilities will temporarily
-    close for up to eight weeks starting in the first week...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/business-strategy-alignment/article/16582170/stellantis-to-idle-north-american-plants-in-2027
-  pub_date: '2026-12-17T19:52:10'
-  source: SupplyChainBrain
-  title: Stellantis to Idle North American Plants in 2027
-- category: supply-chain
-  description: The proposed trial in Chorley is in partnership with drone delivery
-    operator Wing, owned by Google's parent company Alphabet...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16582085/uks-tesco-seeks-to-trial-drone-deliveries
-  pub_date: '2026-12-17T17:00:00'
-  source: SupplyChainBrain
-  title: U.K.’s Tesco Seeks to Trial Drone Deliveries
+  description: Learn how warehouse operators can reduce walking, waiting, and process
+    waste to improve throughput, accuracy, and labor productivity.
+  icon: fa-box
+  link: https://www.supplychain247.com/paper/how-can-warehouse-leaders-eliminate-operational-waste-without-adding-labor
+  pub_date: '2026-12-17T18:58:00'
+  source: Supply Chain 24/7
+  title: How Can Warehouse Leaders Eliminate Operational Waste Without Adding Labor?
 - category: supply-chain
   description: A new report outlines 10 AI and data security predictions for 2027,
     including rising cyberattack risks and concerns about supplier oversight.
@@ -112,15 +160,6 @@ articles:
   pub_date: '2026-12-17T14:05:00'
   source: Supply Chain 24/7
   title: Infios To Sell Warehouse Software Unit To Körber, Names New CEO
-- category: supply-chain
-  description: Damon Carson of Repurposed Materials explains how warehouse managers
-    can make more money from unwanted equipment by finding buyers who can put it to
-    use elsewhere.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/used-warehouse-equipment-resale-repurposing
-  pub_date: '2026-12-17T13:04:00'
-  source: Supply Chain 24/7
-  title: Why Your Old Warehouse Equipment May Be Worth More Than You Think
 - category: circular
   description: A children's book printed on recycled coffee cups has raised GBP10,021
     for WasteAid. The post Kid's book printed on recycled coffee cups raises GBP10,000
@@ -130,14 +169,6 @@ articles:
   pub_date: '2026-12-17T09:56:01'
   source: Circular Online
   title: Kid’s book printed on recycled coffee cups raises £10,000 for charity
-- category: supply-chain
-  description: Tariffs and changing trade policies top ASCM's 2027 supply chain rankings,
-    overtaking artificial intelligence as companies rethink sourcing.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/top-10-supply-chain-trends-2027-ascm
-  pub_date: '2026-12-16T13:11:00'
-  source: Supply Chain 24/7
-  title: Top 10 Supply Chain Trends to Watch Heading Into 2027
 - category: circular
   description: The European Commission says the Circular Economy Act will strengthen
     the Single Market, simplify rules, and incentivise circularity along the value
@@ -156,38 +187,6 @@ articles:
   pub_date: '2026-12-16T09:19:24'
   source: Circular Online
   title: Co-op signs deal for 2,400 RVMs ahead of DRS launch
-- category: supply-chain
-  description: With physical AI spending expected to rise nearly 30%, Gartner outlines
-    four steps companies can take to protect their robotics investments.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/gartner-warehouse-robotics-regulatory-risk
-  pub_date: '2026-12-15T17:12:00'
-  source: Supply Chain 24/7
-  title: Four Things to Consider Before Buying Your Next Warehouse Robot
-- category: supply-chain
-  description: Stellantis will pause production at nine North American plants for
-    up to eight weeks in early 2027 to reduce excess vehicle inventory.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/stellantis-to-cut-production-at-nine-plants-as-inventory-piles-up
-  pub_date: '2026-12-15T16:39:00'
-  source: Supply Chain 24/7
-  title: Stellantis to Cut Production at Nine Plants as Inventory Piles Up
-- category: supply-chain
-  description: Congress extended highway funding through March 19, leaving incoming
-    Democrats to negotiate a $580 billion transportation bill.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/congress-delays-580-billion-highway-bill
-  pub_date: '2026-12-15T14:20:00'
-  source: Supply Chain 24/7
-  title: Congress Puts Off $580 Billion Highway Bill Until Next Year
-- category: supply-chain
-  description: Geotab urges freight carriers to verify unexpected delivery changes
-    and limit unattended shipments as cargo theft schemes grow more sophisticated.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/geotab-holiday-cargo-theft-warning
-  pub_date: '2026-12-15T14:19:00'
-  source: Supply Chain 24/7
-  title: The Five Days After Christmas Are Prime Time for Cargo Thieves
 - category: circular
   description: The Prime Minister has visited the team working on clearing 18,000-tonnes
     of waste from an illegal site, which is spread across land owned by the King and
@@ -251,4 +250,4 @@ articles:
   pub_date: '2026-12-09T09:31:15'
   source: Circular Online
   title: Wales delays mandatory collections of flexible plastics
-last_updated: '2026-12-18T12:04:05.234413'
+last_updated: '2026-12-19T11:34:12.737970'
