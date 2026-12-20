@@ -1,4 +1,14 @@
 articles:
+- category: machine-learning
+  description: Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing
+    the latest documentation, researching, personalizing writing, scraping websites,
+    analyzing data, managing notes, building apps,...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing
+  pub_date: '2026-12-19T13:00:00'
+  source: KDnuggets
+  title: 'You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth
+    Installing'
 - category: ai-research
   description: Collage of 2026 research visuals, including a robot in a kitchen, a
     hummingbird, and tiles for Gemini Neon and Gemma 4.
@@ -15,6 +25,23 @@ articles:
   pub_date: '2026-12-18T16:00:00'
   source: MIT AI News
   title: Concerto Biosciences is tapping into the power of microbial communities
+- category: machine-learning
+  description: SQL, statistics, and clear metrics answer many business questions without
+    machine learning.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model
+  pub_date: '2026-12-18T15:00:00'
+  source: KDnuggets
+  title: The Data Scientist Who Never Built a Model
+- category: machine-learning
+  description: The AI coding tool space has never been more crowded, and for data
+    scientists, picking the wrong one costs real time. Here's a direct comparison
+    of the three leading contenders in 2026.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict
+  pub_date: '2026-12-18T13:00:00'
+  source: KDnuggets
+  title: 'Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict'
 - category: ai-research
   description: AI models tend to write out all their calculations during training,
     but a new method helps them summarize those calculations, saving memory on hardware
@@ -40,6 +67,16 @@ articles:
   source: Google AI Blog
   title: Try the new Google Finance app on iOS for real-time market data and instant
     insights.
+- category: machine-learning
+  description: Learn how self-optimizing inference engines use agents to find bottlenecks,
+    rewrite kernels and schedulers, and keep only verified gains, plus five projects
+    to know and what you can do for your agent ...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents
+  pub_date: '2026-12-17T15:00:00'
+  source: KDnuggets
+  title: 'Self-Optimizing Inference Engines: What They Are and Why They Matter for
+    AI Agents'
 - category: ai-research
   description: Scrolling collage of various artistic works
   icon: fa-google
@@ -47,6 +84,14 @@ articles:
   pub_date: '2026-12-17T14:00:00'
   source: Google AI Blog
   title: What artists taught us about creative tools in 2026
+- category: machine-learning
+  description: Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a
+    powerful AI coding model compressed to under 6GB with ternary quantization.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb
+  pub_date: '2026-12-17T13:00:00'
+  source: KDnuggets
+  title: This 27B AI Coding Model Is Smaller Than 6GB
 - category: ai-research
   description: Gemini Titanium logo on a metallic blue background
   icon: fa-google
@@ -54,6 +99,24 @@ articles:
   pub_date: '2026-12-16T16:00:00'
   source: Google AI Blog
   title: Advancing frontier cyber defense with Gemini Titanium
+- category: machine-learning
+  description: Synthetic panels speed up behavioral research but produce overconfident,
+    sterile data. Learn why human-in-the-loop review still matters and how to build
+    a workflow that routes uncertain outputs to peo...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models
+  pub_date: '2026-12-16T15:00:00'
+  source: KDnuggets
+  title: Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models
+- category: machine-learning
+  description: Most statistical mistakes in data science aren't maths mistakes. The
+    mistake is in what you think the number means, and the same seven misreadings
+    show up again and again in notebooks, code reviews an...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them
+  pub_date: '2026-12-16T13:00:00'
+  source: KDnuggets
+  title: 7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)
 - category: ai-research
   description: a video showing the flow launch film
   icon: fa-google
@@ -78,6 +141,14 @@ articles:
   pub_date: '2026-12-15T15:00:00'
   source: Google AI Blog
   title: How scientists really use AI, according to new data
+- category: machine-learning
+  description: three distinct sentinel patterns to cope with empty values' ambiguity,
+    through easy-to-follow examples.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way
+  pub_date: '2026-12-15T15:00:00'
+  source: KDnuggets
+  title: 'Beyond None: Using Sentinel Values in Python the Right Way'
 - category: ai-research
   description: Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At
     the top right is the Google G
@@ -86,6 +157,15 @@ articles:
   pub_date: '2026-12-15T14:00:00'
   source: Google AI Blog
   title: 3 things we learned from 60 million AI interactions
+- category: machine-learning
+  description: I launched three independent AI agents to solve a miniature version
+    of Bitcoin's cryptographic problem and explored what their results mean for the
+    future of Bitcoin.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment
+  pub_date: '2026-12-15T13:00:00'
+  source: KDnuggets
+  title: Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment
 - category: ai-research
   description: As the college's inaugural dean, Huttenlocher advanced research and
     educational programs at the forefront of computing and AI, reaching broadly across
@@ -95,6 +175,13 @@ articles:
   pub_date: '2026-12-14T18:00:00'
   source: MIT AI News
   title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing
+- category: machine-learning
+  description: A step-by-step guide to setting up Claude Code GitHub Actions.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code
+  pub_date: '2026-12-14T15:00:00'
+  source: KDnuggets
+  title: 7 Easy Steps to Set Up Automatic Code Reviews With Claude Code
 - category: ai-research
   description: Google updates SynthID Detector to check C2PA Content Credentials and
     launches the Verify AI API. See what's new.
@@ -163,4 +250,4 @@ articles:
   pub_date: '2026-12-09T05:00:00'
   source: MIT AI News
   title: Designing deep-learning models that require less memory and power when deployed
-last_updated: '2026-12-19T11:34:13.383114'
+last_updated: '2026-12-20T11:42:39.984960'
