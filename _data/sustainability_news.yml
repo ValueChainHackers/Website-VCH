@@ -1,5 +1,65 @@
 articles:
 - category: supply-chain
+  description: Producing a liter of tequila generates roughly 10 to 15 liters of the
+    waste known as vinasse, which, if untreated, can damage...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16582498/mexican-waterways-choked-with-waste-from-booming-tequila-industry
+  pub_date: '2026-12-21T11:18:00'
+  source: SupplyChainBrain
+  title: Mexican Waterways Choked with Waste from Booming Tequila Industry
+- category: supply-chain
+  description: The legislation requires retailers to designate a nation other than
+    the U.S. as the country of origin for beef from cattle born...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/food-beverage/article/16582497/us-retailers-must-identify-origins-of-some-beef-under-farm-bill
+  pub_date: '2026-12-21T11:06:00'
+  source: SupplyChainBrain
+  title: U.S. Retailers Must Identify Origins of Some Beef Under Farm Bill
+- category: supply-chain
+  description: The future of supply chain management and resilience depends on connecting
+    accurate inventory data across systems and locations...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots
+  pub_date: '2026-12-21T10:57:00'
+  source: SupplyChainBrain
+  title: Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots
+- category: circular
+  description: The Scottish Government has launched a consultation on proposals to
+    allow biodegradable municipal waste to be sent to landfill in exceptional circumstances,
+    such as a major fire or breakdown at a trea...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/scotland-proposes-emergency-exemption-to-landfill-ban-amid-capacity-concerns/
+  pub_date: '2026-12-21T10:03:21'
+  source: Circular Online
+  title: Scotland proposes emergency exemption to landfill ban amid capacity concerns
+- category: circular
+  description: The UK's largest newspaper and magazine wholesaler, Smiths News, has
+    secured an exclusive seven-year contract to collect drinks containers under the
+    UK's Deposit Return Scheme (DRS). Exchange For Chan...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/smiths-news-wins-seven-year-uk-drs-contract-as-biffa-secures-welsh-collections/
+  pub_date: '2026-12-21T09:22:38'
+  source: Circular Online
+  title: Smiths News wins seven-year UK DRS contract as Biffa secures Welsh collections
+- category: circular
+  description: Reconomy has called for changes to the European Commission's proposed
+    Circular Economy Act, warning that new rules could restrict competition and discourage
+    investment in circular economy solutions. T...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/eu-circular-economy-act-could-restrict-producer-choice-reconomy-warns/
+  pub_date: '2026-12-21T08:57:10'
+  source: Circular Online
+  title: EU Circular Economy Act could restrict producer choice, Reconomy warns
+- category: supply-chain
+  description: For a substantial part of the global apparel industry, supply chain
+    traceability and compliance aren't exactly in fashion.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581824/in-meeting-new-compliance-demands-fashion-brands-have-their-work-cut-out-for-them
+  pub_date: '2026-12-21T07:16:00'
+  source: SupplyChainBrain
+  title: In Meeting New Compliance Demands, Fashion Brands Have Their Work Cut Out
+    for Them
+- category: supply-chain
   description: Amazon went so far as to place warning stickers on packages delivered
     to New Yorkers, warning customers the measure could add...
   icon: fa-truck
@@ -87,39 +147,6 @@ articles:
   pub_date: '2026-12-18T08:00:00'
   source: SupplyChainBrain
   title: Navigating CBP’s Crackdown on Illegal Transshipment
-- category: supply-chain
-  description: Marcus Evans will host the Supply Chain Europe Summit, taking place
-    15 to 16 March 2027 at the Fairmont Le Montreux Palace in...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582257/marcus-evans-announces-the-supply-chain-europe-summit-in-montreux
-  pub_date: '2026-12-18T00:52:16'
-  source: SupplyChainBrain
-  title: Marcus Evans Announces the Supply Chain Europe Summit in Montreux
-- category: supply-chain
-  description: Marcus Evans will be hosting the Supply Chain & Logistics Summit, taking
-    place 5 to 6 April 2027 at the Red Rock Casino Resort...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582256/marcus-evans-announces-the-supply-chain-logistics-summit-in-las-vegas
-  pub_date: '2026-12-18T00:48:12'
-  source: SupplyChainBrain
-  title: Marcus Evans Announces the Supply Chain & Logistics Summit in Las Vegas
-- category: supply-chain
-  description: Marcus Evans announces the Chief Procurement Officer Summit, taking
-    place 5 to 6 April 2027 at the Red Rock Casino Resort and...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sourcing-procurement-srm/article/16582254/chief-procurement-officer-summit-to-convene-senior-procurement-leaders-in-las-vegas
-  pub_date: '2026-12-18T00:43:06'
-  source: SupplyChainBrain
-  title: Chief Procurement Officer Summit to Convene Senior Procurement Leaders in
-    Las Vegas
-- category: supply-chain
-  description: The port also surpassed 10 million total TEUs combined over the first
-    11 months of the year for the first time ever.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16582212/port-of-los-angeles-pulls-in-record-cargo-volumes-in-november
-  pub_date: '2026-12-17T20:48:07'
-  source: SupplyChainBrain
-  title: Port of Los Angeles Pulls in Record Cargo Volumes in November
 - category: supply-chain
   description: Learn how warehouse operators can reduce walking, waiting, and process
     waste to improve throughput, accuracy, and labor productivity.
@@ -223,31 +250,4 @@ articles:
   pub_date: '2026-12-10T09:17:54'
   source: Circular Online
   title: Circular Economy Minister urges Brits to recycle old tech this Christmas
-- category: circular
-  description: Government commits GBP37.5m as part of Landfill Tax rebate scheme for
-    councils to clear illegal waste sites. The post Government to cut councils' bills
-    for clearing illegal waste sites appeared first ...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites/
-  pub_date: '2026-12-10T08:30:00'
-  source: Circular Online
-  title: Government to cut councils’ bills for clearing illegal waste sites
-- category: circular
-  description: Material recovery facilities monitored by Greyparrot lost a smaller
-    share of recyclables to residue in 2026, new Greyparrot report finds. The post
-    MRFs lost a smaller share of recyclables to residue i...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/mrfs-lost-a-smaller-share-of-recyclables-to-residue-in-2026-greyparrot-finds/
-  pub_date: '2026-12-09T11:01:20'
-  source: Circular Online
-  title: MRFs lost a smaller share of recyclables to residue in 2026, Greyparrot finds
-- category: circular
-  description: Welsh Government confirms it has delayed the mandatory collection of
-    flexible plastic until 2028. The post Wales delays mandatory collections of flexible
-    plastics appeared first on Circular Online.
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/wales-delays-mandatory-collections-of-flexible-plastics/
-  pub_date: '2026-12-09T09:31:15'
-  source: Circular Online
-  title: Wales delays mandatory collections of flexible plastics
-last_updated: '2026-12-20T11:42:39.346880'
+last_updated: '2026-12-21T14:24:45.882451'

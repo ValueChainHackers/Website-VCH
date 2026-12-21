@@ -1,5 +1,13 @@
 articles:
 - category: machine-learning
+  description: Gartner predicts 40% of agentic AI projects will be canceled by 2027.
+    Here's what's working, what isn't, and what data scientists need to know.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped
+  pub_date: '2026-12-21T13:00:00'
+  source: KDnuggets
+  title: 'The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped'
+- category: machine-learning
   description: Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing
     the latest documentation, researching, personalizing writing, scraping websites,
     analyzing data, managing notes, building apps,...
@@ -175,13 +183,6 @@ articles:
   pub_date: '2026-12-14T18:00:00'
   source: MIT AI News
   title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing
-- category: machine-learning
-  description: A step-by-step guide to setting up Claude Code GitHub Actions.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code
-  pub_date: '2026-12-14T15:00:00'
-  source: KDnuggets
-  title: 7 Easy Steps to Set Up Automatic Code Reviews With Claude Code
 - category: ai-research
   description: Google updates SynthID Detector to check C2PA Content Credentials and
     launches the Verify AI API. See what's new.
@@ -250,4 +251,4 @@ articles:
   pub_date: '2026-12-09T05:00:00'
   source: MIT AI News
   title: Designing deep-learning models that require less memory and power when deployed
-last_updated: '2026-12-20T11:42:39.984960'
+last_updated: '2026-12-21T14:24:46.689750'
