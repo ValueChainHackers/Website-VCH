@@ -1,5 +1,134 @@
 articles:
 - category: supply-chain
+  description: Supply Chain 24/7 revisits 10 favorite stories from 2026, from electric
+    highways and warehouse robotics to World Cup cargo theft.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/editors-picks-our-10-favorite-supply-chain-24-7-stories-of-2026
+  pub_date: '2026-12-22T12:22:00'
+  source: Supply Chain 24/7
+  title: 'Editor’s Picks: Our 10 Favorite Supply Chain 24/7 Stories of 2026'
+- category: supply-chain
+  description: AI jumped from seventh to fourth on NASPO's 2027 list of state procurement
+    priorities, while modernizing purchasing remained No. 1.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/state-procurement-priorities-2027-ai-naspo
+  pub_date: '2026-12-22T12:17:00'
+  source: Supply Chain 24/7
+  title: The 10 Biggest Priorities for State Procurement Leaders in 2027
+- category: supply-chain
+  description: Amazon will begin using Zipline drones in 2027 to deliver orders from
+    smaller facilities as it expands its 30-minute delivery service.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/amazon-zipline-drone-delivery-2027
+  pub_date: '2026-12-22T11:17:00'
+  source: Supply Chain 24/7
+  title: Amazon Teams Up With Zipline to Expand 30-Minute Drone Delivery
+- category: circular
+  description: Skip hire company must pay over GBP11,000, including a farmer's clean-up
+    costs, after being prosecuted for two serious fly-tipping offences. The post Skip
+    hire company must pay GBP11,000 after 'seriou...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/skip-hire-company-must-pay-11000-after-serious-fly-tipping-offences/
+  pub_date: '2026-12-22T10:36:22'
+  source: Circular Online
+  title: Skip hire company must pay £11,000 after ‘serious’ fly-tipping offences
+- category: supply-chain
+  description: Costco will look to slash prices on a handful of items starting in
+    the first quarter of 2027, including ribeye steaks, bath tissue...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/retail/article/16582609/costco-to-funnel-tariff-refund-into-price-cuts-for-customers
+  pub_date: '2026-12-22T08:00:00'
+  source: SupplyChainBrain
+  title: Costco to Funnel Tariff Refund into Price Cuts for Customers
+- category: supply-chain
+  description: A foreign company investing in a new U.S. manufacturing or distribution
+    site needs first to hire an operations or supply chain...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/education-professional-development/article/16579964/making-the-first-hire-who-leads-a-foreign-companys-new-us-operation
+  pub_date: '2026-12-22T08:00:00'
+  source: SupplyChainBrain
+  title: 'Making the First Hire: Who Leads a Foreign Company''s New U.S. Operation?'
+- category: supply-chain
+  description: A finance leader who watched carrier rates come down last quarter would
+    reasonably expect the parcel line to follow. For many...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16581092/parcel-carrier-rates-fell-33-operators-paid-06-less
+  pub_date: '2026-12-22T08:00:00'
+  source: SupplyChainBrain
+  title: Parcel Carrier Rates Fell 3.3%. Operators Paid 0.6% Less.
+- category: supply-chain
+  description: Documents from an ongoing investigation show some wood came from five
+    companies fined for falsifying records about the origins...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582615/brazils-top-corn-ethanol-producers-burned-wood-from-amazon-rainforest
+  pub_date: '2026-12-22T08:00:00'
+  source: SupplyChainBrain
+  title: Brazil’s Top Corn Ethanol Producers Burned Wood From Amazon Rainforest
+- category: supply-chain
+  description: The U.K.'s Maritime Trade Operations Agency reports that at least 13
+    vessels were attacked in and around the Strait of Hormuz...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs
+  pub_date: '2026-12-21T20:19:19'
+  source: SupplyChainBrain
+  title: Strait of Hormuz Shipping Attacks Hit Record Highs
+- category: supply-chain
+  description: The bill would require companies to verify that chips shipped overseas
+    haven't been diverted to unauthorized destinations.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582558/us-senate-approves-bill-to-tighten-control-of-chip-exports
+  pub_date: '2026-12-21T19:07:07'
+  source: SupplyChainBrain
+  title: U.S. Senate Approves Bill to Tighten Control of Chip Exports
+- category: supply-chain
+  description: Boxes, not forklifts, show up most in warehouse injury reports, and
+    lifting and carrying cause most serious injuries, a new OSHA data study finds.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/warehouse-injury-reports-boxes-pallets-forklifts
+  pub_date: '2026-12-21T15:03:00'
+  source: Supply Chain 24/7
+  title: Boxes, Not Forklifts, Top the List in Warehouse Injury Reports
+- category: supply-chain
+  description: Descartes' Johannes Panzer explains how retailers can spot AI-assisted
+    return fraud and avoid issuing refunds for merchandise they never get back.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/holiday-return-fraud-ai-warehouse-retailers
+  pub_date: '2026-12-21T14:59:00'
+  source: Supply Chain 24/7
+  title: From Fake Photos to Boxes of Pennies, Return Fraud Is Evolving
+- category: supply-chain
+  description: Previously, a Democratic board majority said that captive audience
+    meetings are coercive and unlawfully interfere with workers...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case
+  pub_date: '2026-12-21T14:57:34'
+  source: SupplyChainBrain
+  title: U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case
+- category: supply-chain
+  description: Fourteen supply chain leaders share what they'd do first in 2027, from
+    securing power for new facilities to handing routine decisions to AI.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/supply-chain-leaders-first-quarter-2027-decisions
+  pub_date: '2026-12-21T14:51:00'
+  source: Supply Chain 24/7
+  title: 'Roundtable: What’s the First Decision You’d Make in Q1 2027?'
+- category: supply-chain
+  description: The Port of Los Angeles is closing in on its annual cargo record after
+    handling more than 10 million TEUs through November, up 7% from 2025.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/port-los-angeles-annual-cargo-record-2026
+  pub_date: '2026-12-21T14:49:00'
+  source: Supply Chain 24/7
+  title: Port of Los Angeles on Track to Break Its All-Time Cargo Record
+- category: supply-chain
+  description: Apple has begun assembling and shipping Mac mini computers from Houston
+    for the first time, doubling the size of its manufacturing site there.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/apple-mac-mini-assembly-houston-factory
+  pub_date: '2026-12-21T12:15:00'
+  source: Supply Chain 24/7
+  title: Apple Begins Shipping Mac mini Computers From Houston for First Time
+- category: supply-chain
   description: Producing a liter of tequila generates roughly 10 to 15 liters of the
     waste known as vinasse, which, if untreated, can damage...
   icon: fa-truck
@@ -51,30 +180,13 @@ articles:
   source: Circular Online
   title: EU Circular Economy Act could restrict producer choice, Reconomy warns
 - category: supply-chain
-  description: For a substantial part of the global apparel industry, supply chain
-    traceability and compliance aren't exactly in fashion.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16581824/in-meeting-new-compliance-demands-fashion-brands-have-their-work-cut-out-for-them
-  pub_date: '2026-12-21T07:16:00'
-  source: SupplyChainBrain
-  title: In Meeting New Compliance Demands, Fashion Brands Have Their Work Cut Out
-    for Them
-- category: supply-chain
-  description: Amazon went so far as to place warning stickers on packages delivered
-    to New Yorkers, warning customers the measure could add...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582369/new-york-passes-law-improving-status-of-amazon-delivery-drivers
-  pub_date: '2026-12-18T18:39:25'
-  source: SupplyChainBrain
-  title: New York Passes Law Improving Status of Amazon Delivery Drivers
-- category: supply-chain
-  description: GM asked suppliers to build surplus inventories of parts from China
-    - in some cases enough to last a few years - and "bank" them...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/automotive/article/16582347/gm-decelerates-effort-to-pull-supply-chains-from-china-sources-say
-  pub_date: '2026-12-18T16:38:38'
-  source: SupplyChainBrain
-  title: GM Decelerates Effort to Pull Supply Chains from China, Sources Say
+  description: Fourteen supply chain leaders share what could change in 2027, from
+    shorter retail delivery windows to AI rebooking shipments that run late.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/2027-supply-chain-predictions-roundtable
+  pub_date: '2026-12-20T14:51:00'
+  source: Supply Chain 24/7
+  title: 'Roundtable: What’s One Supply Chain Change You Expect to See in 2027?'
 - category: supply-chain
   description: Smarter drones could help warehouses count inventory, inspect facilities,
     and respond to security threats using the same equipment.
@@ -83,110 +195,6 @@ articles:
   pub_date: '2026-12-18T14:36:00'
   source: Supply Chain 24/7
   title: Why 2027 Could Be a Breakthrough Year for Supply Chain Drones
-- category: supply-chain
-  description: Made4net has redesigned its warehouse management software to make it
-    easier for workers to find information, customize screens, and use AI.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/made4net-warehouse-management-software-ai-search
-  pub_date: '2026-12-18T14:18:00'
-  source: Supply Chain 24/7
-  title: Made4net Adds AI Search and Interactive Maps to Warehouse Software
-- category: supply-chain
-  description: Fourteen supply chain leaders share what could change in 2027, from
-    shorter retail delivery windows to AI rebooking shipments that run late.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/2027-supply-chain-predictions-roundtable
-  pub_date: '2026-12-18T14:11:00'
-  source: Supply Chain 24/7
-  title: 'Roundtable: What’s One Supply Chain Change You Expect to See in 2027?'
-- category: supply-chain
-  description: Fourteen supply chain leaders share what they'd do first in 2027, from
-    securing power for new facilities to handing routine decisions to AI.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/supply-chain-leaders-first-quarter-2027-decisions
-  pub_date: '2026-12-18T14:10:00'
-  source: Supply Chain 24/7
-  title: 'Roundtable: What’s the First Decision You’d Make in Q1 2027?'
-- category: supply-chain
-  description: Trimble has agreed to sell its transportation and logistics business
-    in two deals worth $2.2 billion that are expected to close in early 2027.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/trimble-sells-transportation-logistics-business-2-2-billion
-  pub_date: '2026-12-18T11:37:00'
-  source: Supply Chain 24/7
-  title: Trimble Agrees to Sell Transportation and Logistics Business for $2.2B
-- category: supply-chain
-  description: State Department officials claimed that at least $1.2 billion worth
-    of illegally exported chips had reached China through networks...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582138/state-dept-cable-details-systemic-operation-to-divert-chips-to-china
-  pub_date: '2026-12-18T08:00:00'
-  source: SupplyChainBrain
-  title: State Dept. Cable Details 'Systemic' Operation to Divert Chips to China
-- category: supply-chain
-  description: Federal researchers 20 years ago discovered that cattle raised in pastures
-    that were fertilized with contaminated sludge were...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582203/report-agencies-downplayed-risk-of-pfas-in-us-food-supply-for-decades
-  pub_date: '2026-12-18T08:00:00'
-  source: SupplyChainBrain
-  title: 'Report: Agencies Downplayed Risk of PFAS in U.S. Food Supply for Decades'
-- category: supply-chain
-  description: There are secondary benefits of connecting disparate data, especially
-    through the use of AI models. Think of it as buying yourself...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16579625/the-secret-payoff-of-connecting-your-supply-chain-data
-  pub_date: '2026-12-18T08:00:00'
-  source: SupplyChainBrain
-  title: The Secret Payoff of Connecting Your Supply Chain Data
-- category: supply-chain
-  description: Companies need to build processes and employ AI-driven systems to keep
-    country-of-origin evidence aligned with evolving supply...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16579962/navigating-cbps-crackdown-on-illegal-transshipment
-  pub_date: '2026-12-18T08:00:00'
-  source: SupplyChainBrain
-  title: Navigating CBP’s Crackdown on Illegal Transshipment
-- category: supply-chain
-  description: Learn how warehouse operators can reduce walking, waiting, and process
-    waste to improve throughput, accuracy, and labor productivity.
-  icon: fa-box
-  link: https://www.supplychain247.com/paper/how-can-warehouse-leaders-eliminate-operational-waste-without-adding-labor
-  pub_date: '2026-12-17T18:58:00'
-  source: Supply Chain 24/7
-  title: How Can Warehouse Leaders Eliminate Operational Waste Without Adding Labor?
-- category: supply-chain
-  description: A new report outlines 10 AI and data security predictions for 2027,
-    including rising cyberattack risks and concerns about supplier oversight.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/10-ai-and-data-security-predictions-for-supply-chains-in-2027
-  pub_date: '2026-12-17T15:10:00'
-  source: Supply Chain 24/7
-  title: 10 AI and Data Security Predictions for Supply Chains in 2027
-- category: supply-chain
-  description: California authorities recovered more than $200 million in stolen Nvidia
-    chips and arrested two men following a cargo theft investigation.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/california-cargo-thieves-make-off-with-200-million-in-nvidia-chips
-  pub_date: '2026-12-17T15:10:00'
-  source: Supply Chain 24/7
-  title: California Cargo Thieves Make Off With $200 Million in Nvidia Chips
-- category: supply-chain
-  description: UniUni has halted all U.S. package pickups indefinitely as it works
-    to deliver a backlog of orders before Christmas.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/uniuni-halts-us-package-pickups-holiday-delivery-backlog
-  pub_date: '2026-12-17T14:18:00'
-  source: Supply Chain 24/7
-  title: UniUni Suspends U.S. Package Pickups in the Middle of the Holiday Rush
-- category: supply-chain
-  description: Infios has agreed to sell its warehouse software business, employing
-    600 people across Europe, back to Krber while naming a new CEO.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/infios-sells-warehouse-software-business-korber
-  pub_date: '2026-12-17T14:05:00'
-  source: Supply Chain 24/7
-  title: Infios To Sell Warehouse Software Unit To Körber, Names New CEO
 - category: circular
   description: A children's book printed on recycled coffee cups has raised GBP10,021
     for WasteAid. The post Kid's book printed on recycled coffee cups raises GBP10,000
@@ -241,13 +249,4 @@ articles:
   pub_date: '2026-12-11T11:05:17'
   source: Circular Online
   title: LondonEnergy to transport waste using waterways as part of trial
-- category: circular
-  description: The Minister for Waste Crime and the Circular Economy Emma Hardy is
-    urging Brits to recycle old tech items this Christmas. The post Circular Economy
-    Minister urges Brits to recycle old tech this Chris...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/circular-economy-minister-urges-brits-to-recycle-old-tech-this-christmas/
-  pub_date: '2026-12-10T09:17:54'
-  source: Circular Online
-  title: Circular Economy Minister urges Brits to recycle old tech this Christmas
-last_updated: '2026-12-21T14:24:45.882451'
+last_updated: '2026-12-22T13:34:45.994793'
