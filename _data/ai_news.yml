@@ -1,5 +1,49 @@
 articles:
 - category: machine-learning
+  description: Compare six Python libraries that return typed objects from LLM responses
+    using retries, constrained decoding, validators, and more.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs
+  pub_date: '2026-12-23T13:00:00'
+  source: KDnuggets
+  title: Top 6 Python Libraries for Structured LLM Outputs
+- category: ai-research
+  description: Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni,
+    are honored for highly impactful inventions.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222
+  pub_date: '2026-12-22T20:15:00'
+  source: MIT AI News
+  title: MIT community members elected to the National Academy of Inventors for 2026
+- category: machine-learning
+  description: Find out how artificial intelligence (AI) is changing the way business
+    processes are handled and how entrepreneurs can use AI-based agents and automation
+    to grow and run their businesses.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/abacus-ai-for-business-automation
+  pub_date: '2026-12-22T18:25:40'
+  source: KDnuggets
+  title: 'AI for Business Automation: How to Build and Run a Company With AI Agents,
+    Tools, and Real Examples'
+- category: machine-learning
+  description: 'Guardio vs Bitdefender: Guardio''s browser-focused scam and phishing
+    protection next to Bitdefender Total Security''s broader device defences.'
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite
+  pub_date: '2026-12-22T16:53:47'
+  source: KDnuggets
+  title: 'Guardio vs Bitdefender: Browser Protection or Full Suite'
+- category: machine-learning
+  description: 'Build a batch URL checker in Python four ways: a sequential loop,
+    threading, asyncio, and a production-level version with semaphores, timeouts,
+    and queuing. Compare their speed and resilience for I/O-...'
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio
+  pub_date: '2026-12-22T15:00:00'
+  source: KDnuggets
+  title: 'Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready
+    Asyncio'
+- category: machine-learning
   description: Explore free AI engineering courses to learn AI agents, agentic RAG,
     context engineering, harness engineering, agent evaluation, LLM fine-tuning, and
     vision-language models over the holiday break.
@@ -109,16 +153,6 @@ articles:
   source: Google AI Blog
   title: Try the new Google Finance app on iOS for real-time market data and instant
     insights.
-- category: machine-learning
-  description: Learn how self-optimizing inference engines use agents to find bottlenecks,
-    rewrite kernels and schedulers, and keep only verified gains, plus five projects
-    to know and what you can do for your agent ...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents
-  pub_date: '2026-12-17T15:00:00'
-  source: KDnuggets
-  title: 'Self-Optimizing Inference Engines: What They Are and Why They Matter for
-    AI Agents'
 - category: ai-research
   description: Scrolling collage of various artistic works
   icon: fa-google
@@ -126,14 +160,6 @@ articles:
   pub_date: '2026-12-17T14:00:00'
   source: Google AI Blog
   title: What artists taught us about creative tools in 2026
-- category: machine-learning
-  description: Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a
-    powerful AI coding model compressed to under 6GB with ternary quantization.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb
-  pub_date: '2026-12-17T13:00:00'
-  source: KDnuggets
-  title: This 27B AI Coding Model Is Smaller Than 6GB
 - category: ai-research
   description: Gemini Titanium logo on a metallic blue background
   icon: fa-google
@@ -141,24 +167,6 @@ articles:
   pub_date: '2026-12-16T16:00:00'
   source: Google AI Blog
   title: Advancing frontier cyber defense with Gemini Titanium
-- category: machine-learning
-  description: Synthetic panels speed up behavioral research but produce overconfident,
-    sterile data. Learn why human-in-the-loop review still matters and how to build
-    a workflow that routes uncertain outputs to peo...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models
-  pub_date: '2026-12-16T15:00:00'
-  source: KDnuggets
-  title: Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models
-- category: machine-learning
-  description: Most statistical mistakes in data science aren't maths mistakes. The
-    mistake is in what you think the number means, and the same seven misreadings
-    show up again and again in notebooks, code reviews an...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them
-  pub_date: '2026-12-16T13:00:00'
-  source: KDnuggets
-  title: 7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)
 - category: ai-research
   description: a video showing the flow launch film
   icon: fa-google
@@ -243,12 +251,4 @@ articles:
   pub_date: '2026-12-09T11:30:00'
   source: MIT AI News
   title: MIT to site a Google quantum computer at its new Quantum Systems Laboratory
-- category: ai-research
-  description: The "ICEBERG" deep-learning model could accelerate drug discovery,
-    improve disease diagnoses, or enhance pollution monitoring.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209
-  pub_date: '2026-12-09T10:00:00'
-  source: MIT AI News
-  title: A better way to identify unknown molecules
-last_updated: '2026-12-22T13:34:46.595180'
+last_updated: '2026-12-23T13:11:44.308247'

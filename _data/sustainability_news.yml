@@ -1,4 +1,94 @@
 articles:
+- category: circular
+  description: Bradford Council have launched its first communal food waste bins to
+    residents in low rise flats. The post Bradford Council launch first communal food
+    waste bins for flats appeared first on Circular O...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/bradford-council-launch-first-communal-food-waste-bins-for-flats/
+  pub_date: '2026-12-23T09:28:22'
+  source: Circular Online
+  title: Bradford Council launch first communal food waste bins for flats
+- category: supply-chain
+  description: This season, the security plan has to protect information as carefully
+    as it protects the cargo.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582682/holiday-hiring-and-long-weekends-give-cargo-thieves-access-and-time
+  pub_date: '2026-12-23T08:24:00'
+  source: SupplyChainBrain
+  title: Holiday Hiring and Long Weekends Give Cargo Thieves Access and Time
+- category: supply-chain
+  description: An AI agent that can act on behalf of procurement executives now needs
+    an additional acceptance test.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order
+  pub_date: '2026-12-23T08:00:00'
+  source: SupplyChainBrain
+  title: Procurement’s AI Agents Need a Stop Drill Before Touching a Purchase Order
+- category: supply-chain
+  description: The lawsuit alleges that Ford was aware of the potentially deadly defect
+    for years before it issued a recall notice for more than...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582722/ford-faces-wrongful-death-lawsuit-over-vehicle-carbon-monoxide-leak
+  pub_date: '2026-12-23T08:00:00'
+  source: SupplyChainBrain
+  title: Ford Faces Wrongful Death Lawsuit Over Vehicle Carbon Monoxide Leak
+- category: supply-chain
+  description: The FAA cited ongoing congestion issues as the main reason for the
+    cuts, with the agency calling San Diego 'consistently one of...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/aerospace-defense/article/16582715/faa-to-cut-flights-at-san-diego-airport-in-2027
+  pub_date: '2026-12-23T08:00:00'
+  source: SupplyChainBrain
+  title: FAA to Cut Flights at San Diego Airport in 2027
+- category: supply-chain
+  description: Supply chain and finance leaders can close four common audit triggers
+    before a CBP Form 28 Request for Information arrives.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581103/four-customs-valuation-and-tariff-gaps-hiding-between-your-erp-ledger-and-cbp-form-7501
+  pub_date: '2026-12-23T08:00:00'
+  source: SupplyChainBrain
+  title: Four Customs Valuation and Tariff Gaps Hiding Between Your ERP Ledger and
+    CBP Form 7501
+- category: supply-chain
+  description: Learn how AI-enabled supply chain execution coordinates orders, warehousing
+    and transportation to improve disruption response and protect customer commitments.
+  icon: fa-box
+  link: https://www.supplychain247.com/paper/how-can-ai-improve-supply-chain-disruption-response
+  pub_date: '2026-12-22T20:13:00'
+  source: Supply Chain 24/7
+  title: How Can AI Improve Supply Chain Disruption Response?
+- category: supply-chain
+  description: One EU leader accused the U.S. of 'crossing a red line' in its attempt
+    to dictate how other nations should approach trade with...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls
+  pub_date: '2026-12-22T18:12:33'
+  source: SupplyChainBrain
+  title: China and EU Threaten Retaliation Over U.S. Chip Export Controls
+- category: supply-chain
+  description: Judge Richard Eaton in Manhattan ordered the government to update its
+    electronic refund system and allow access to more importers...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582686/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers
+  pub_date: '2026-12-22T16:42:36'
+  source: SupplyChainBrain
+  title: U.S. Agrees to Extend Trump Tariff Refunds for Smaller Importers
+- category: supply-chain
+  description: OnTrac's Vijay Ramachandran explains how vague delivery estimates at
+    checkout could be costing retailers holiday sales.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/holiday-shopping-delivery-estimates-cart-abandonment
+  pub_date: '2026-12-22T15:33:00'
+  source: Supply Chain 24/7
+  title: The Hidden Cost of Telling Shoppers ‘4–6 Business Days’ at Checkout
+- category: supply-chain
+  description: Colombia said 81% of the value of its exports to the United States
+    would be exempt from the reciprocal tariff, up from 69% currently...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports
+  pub_date: '2026-12-22T14:44:03'
+  source: SupplyChainBrain
+  title: U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports
 - category: supply-chain
   description: Supply Chain 24/7 revisits 10 favorite stories from 2026, from electric
     highways and warehouse robotics to World Cup cargo theft.
@@ -7,6 +97,14 @@ articles:
   pub_date: '2026-12-22T12:22:00'
   source: Supply Chain 24/7
   title: 'Editor’s Picks: Our 10 Favorite Supply Chain 24/7 Stories of 2026'
+- category: supply-chain
+  description: A Super El Nio could disrupt global shipping and drive up grocery prices
+    as extreme weather affects supply chains well into 2027.
+  icon: fa-box
+  link: https://www.supplychain247.com/article/supply-chain-101-super-el-nino-global-shipping
+  pub_date: '2026-12-22T12:20:00'
+  source: Supply Chain 24/7
+  title: 'Supply Chain 101: How a Super El Niño Could Disrupt Global Trade'
 - category: supply-chain
   description: AI jumped from seventh to fourth on NASPO's 2027 list of state procurement
     priorities, while modernizing purchasing remained No. 1.
@@ -49,38 +147,6 @@ articles:
   source: SupplyChainBrain
   title: 'Making the First Hire: Who Leads a Foreign Company''s New U.S. Operation?'
 - category: supply-chain
-  description: A finance leader who watched carrier rates come down last quarter would
-    reasonably expect the parcel line to follow. For many...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16581092/parcel-carrier-rates-fell-33-operators-paid-06-less
-  pub_date: '2026-12-22T08:00:00'
-  source: SupplyChainBrain
-  title: Parcel Carrier Rates Fell 3.3%. Operators Paid 0.6% Less.
-- category: supply-chain
-  description: Documents from an ongoing investigation show some wood came from five
-    companies fined for falsifying records about the origins...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582615/brazils-top-corn-ethanol-producers-burned-wood-from-amazon-rainforest
-  pub_date: '2026-12-22T08:00:00'
-  source: SupplyChainBrain
-  title: Brazil’s Top Corn Ethanol Producers Burned Wood From Amazon Rainforest
-- category: supply-chain
-  description: The U.K.'s Maritime Trade Operations Agency reports that at least 13
-    vessels were attacked in and around the Strait of Hormuz...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582566/strait-of-hormuz-shipping-attacks-hit-record-highs
-  pub_date: '2026-12-21T20:19:19'
-  source: SupplyChainBrain
-  title: Strait of Hormuz Shipping Attacks Hit Record Highs
-- category: supply-chain
-  description: The bill would require companies to verify that chips shipped overseas
-    haven't been diverted to unauthorized destinations.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sc-security-risk-mgmt/article/16582558/us-senate-approves-bill-to-tighten-control-of-chip-exports
-  pub_date: '2026-12-21T19:07:07'
-  source: SupplyChainBrain
-  title: U.S. Senate Approves Bill to Tighten Control of Chip Exports
-- category: supply-chain
   description: Boxes, not forklifts, show up most in warehouse injury reports, and
     lifting and carrying cause most serious injuries, a new OSHA data study finds.
   icon: fa-box
@@ -97,14 +163,6 @@ articles:
   source: Supply Chain 24/7
   title: From Fake Photos to Boxes of Pennies, Return Fraud Is Evolving
 - category: supply-chain
-  description: Previously, a Democratic board majority said that captive audience
-    meetings are coercive and unlawfully interfere with workers...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582521/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case
-  pub_date: '2026-12-21T14:57:34'
-  source: SupplyChainBrain
-  title: U.S. Labor Board Overturns Ban on Mandatory Anti-Union Meetings in UPS Case
-- category: supply-chain
   description: Fourteen supply chain leaders share what they'd do first in 2027, from
     securing power for new facilities to handing routine decisions to AI.
   icon: fa-box
@@ -120,38 +178,6 @@ articles:
   pub_date: '2026-12-21T14:49:00'
   source: Supply Chain 24/7
   title: Port of Los Angeles on Track to Break Its All-Time Cargo Record
-- category: supply-chain
-  description: Apple has begun assembling and shipping Mac mini computers from Houston
-    for the first time, doubling the size of its manufacturing site there.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/apple-mac-mini-assembly-houston-factory
-  pub_date: '2026-12-21T12:15:00'
-  source: Supply Chain 24/7
-  title: Apple Begins Shipping Mac mini Computers From Houston for First Time
-- category: supply-chain
-  description: Producing a liter of tequila generates roughly 10 to 15 liters of the
-    waste known as vinasse, which, if untreated, can damage...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/sustainability-corporate-social-responsibility/article/16582498/mexican-waterways-choked-with-waste-from-booming-tequila-industry
-  pub_date: '2026-12-21T11:18:00'
-  source: SupplyChainBrain
-  title: Mexican Waterways Choked with Waste from Booming Tequila Industry
-- category: supply-chain
-  description: The legislation requires retailers to designate a nation other than
-    the U.S. as the country of origin for beef from cattle born...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/food-beverage/article/16582497/us-retailers-must-identify-origins-of-some-beef-under-farm-bill
-  pub_date: '2026-12-21T11:06:00'
-  source: SupplyChainBrain
-  title: U.S. Retailers Must Identify Origins of Some Beef Under Farm Bill
-- category: supply-chain
-  description: The future of supply chain management and resilience depends on connecting
-    accurate inventory data across systems and locations...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582496/building-a-more-resilient-supply-chain-by-eliminating-inventory-blind-spots
-  pub_date: '2026-12-21T10:57:00'
-  source: SupplyChainBrain
-  title: Building a More Resilient Supply Chain by Eliminating Inventory Blind Spots
 - category: circular
   description: The Scottish Government has launched a consultation on proposals to
     allow biodegradable municipal waste to be sent to landfill in exceptional circumstances,
@@ -179,22 +205,6 @@ articles:
   pub_date: '2026-12-21T08:57:10'
   source: Circular Online
   title: EU Circular Economy Act could restrict producer choice, Reconomy warns
-- category: supply-chain
-  description: Fourteen supply chain leaders share what could change in 2027, from
-    shorter retail delivery windows to AI rebooking shipments that run late.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/2027-supply-chain-predictions-roundtable
-  pub_date: '2026-12-20T14:51:00'
-  source: Supply Chain 24/7
-  title: 'Roundtable: What’s One Supply Chain Change You Expect to See in 2027?'
-- category: supply-chain
-  description: Smarter drones could help warehouses count inventory, inspect facilities,
-    and respond to security threats using the same equipment.
-  icon: fa-box
-  link: https://www.supplychain247.com/article/why-2027-could-be-a-breakthrough-year-for-supply-chain-drones
-  pub_date: '2026-12-18T14:36:00'
-  source: Supply Chain 24/7
-  title: Why 2027 Could Be a Breakthrough Year for Supply Chain Drones
 - category: circular
   description: A children's book printed on recycled coffee cups has raised GBP10,021
     for WasteAid. The post Kid's book printed on recycled coffee cups raises GBP10,000
@@ -240,13 +250,4 @@ articles:
   pub_date: '2026-12-14T11:18:27'
   source: Circular Online
   title: Environment Agency investigates 2,000 tonne illegal waste site in Bradford
-- category: circular
-  description: LondonEnergy to test whether waste could be transported using London's
-    waterways as part of new trial. The post LondonEnergy to transport waste using
-    waterways as part of trial appeared first on Circu...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/londonenergy-to-transport-waste-using-waterways-as-part-of-trial/
-  pub_date: '2026-12-11T11:05:17'
-  source: Circular Online
-  title: LondonEnergy to transport waste using waterways as part of trial
-last_updated: '2026-12-22T13:34:45.994793'
+last_updated: '2026-12-23T13:11:43.626485'
