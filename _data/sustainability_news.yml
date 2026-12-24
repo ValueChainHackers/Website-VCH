@@ -1,4 +1,72 @@
 articles:
+- category: supply-chain
+  description: LTL pricing has always had some variability built in, but what shippers
+    are experiencing now reflects genuine structural change...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16581693/why-ltl-freight-rates-are-becoming-harder-to-predict
+  pub_date: '2026-12-24T09:02:00'
+  source: SupplyChainBrain
+  title: Why LTL Freight Rates Are Becoming Harder to Predict
+- category: supply-chain
+  description: The 'terrible fact' facing policymakers in the aftermath of the crash
+    was that it was preventable, said Representative Don Beyer...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582850/two-years-after-deadly-potomac-plane-crash-congress-passes-major-air-safety-bill
+  pub_date: '2026-12-24T08:55:00'
+  source: SupplyChainBrain
+  title: Two Years After Deadly Potomac Plane Crash, Congress Passes Major Air Safety
+    Bill
+- category: circular
+  description: The director of a building firm in Essex has been sentenced to 12 months
+    in prison, suspended for a year, after 10,000 tonnes of waste was stored illegally
+    on land he managed. The post Man handed susp...
+  icon: fa-recycle
+  link: https://www.circularonline.co.uk/news/man-handed-suspended-prison-term-after-illegally-storing-10000-tonnes-of-waste/
+  pub_date: '2026-12-24T08:30:00'
+  source: Circular Online
+  title: Man handed suspended prison term after illegally storing 10,000 tonnes of
+    waste
+- category: supply-chain
+  description: The judge ruled the law, requiring app-based delivery services to have
+    just cause to deactivate drivers, would interfere with...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582847/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber
+  pub_date: '2026-12-24T08:24:00'
+  source: SupplyChainBrain
+  title: U.S. Judge Blocks New York City Delivery Driver Protection Law in Win for
+    Amazon, Uber
+- category: supply-chain
+  description: The brands that build a real competitive advantage treat each high-volume
+    period as an input into a standing operating plan, not...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582729/turning-peakseason-lessons-into-a-yearround-operating-strategy
+  pub_date: '2026-12-24T07:15:00'
+  source: SupplyChainBrain
+  title: Turning Peak-Season Lessons into a Year-Round Operating Strategy
+- category: supply-chain
+  description: The U.S. is in a battle with China for commercial dominance in Africa.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582844/us-announces-59b-in-deals-and-commitments-at-the-usafrica-business-summit
+  pub_date: '2026-12-23T20:40:00'
+  source: SupplyChainBrain
+  title: U.S. Announces $5.9B in Deals and Commitments at the U.S.-Africa Business
+    Summit
+- category: supply-chain
+  description: Europe's factories are among the most automated in the world, offering
+    a wealth of know-how, real-world data and a dense network...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china
+  pub_date: '2026-12-23T19:11:21'
+  source: SupplyChainBrain
+  title: Europe Bets on Factory Know-How in AI Robot Race Against U.S., China
+- category: supply-chain
+  description: A Reuters analysis highlights the limits of trade diplomacy in reducing
+    Canada's economic dependence on the U.S.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582778/canada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle
+  pub_date: '2026-12-23T15:01:13'
+  source: SupplyChainBrain
+  title: Canada Diversifies Trade in Tariff-Free Sectors, While Manufacturers Struggle
 - category: circular
   description: Bradford Council have launched its first communal food waste bins to
     residents in low rise flats. The post Bradford Council launch first communal food
@@ -33,23 +101,6 @@ articles:
   source: SupplyChainBrain
   title: Ford Faces Wrongful Death Lawsuit Over Vehicle Carbon Monoxide Leak
 - category: supply-chain
-  description: The FAA cited ongoing congestion issues as the main reason for the
-    cuts, with the agency calling San Diego 'consistently one of...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/aerospace-defense/article/16582715/faa-to-cut-flights-at-san-diego-airport-in-2027
-  pub_date: '2026-12-23T08:00:00'
-  source: SupplyChainBrain
-  title: FAA to Cut Flights at San Diego Airport in 2027
-- category: supply-chain
-  description: Supply chain and finance leaders can close four common audit triggers
-    before a CBP Form 28 Request for Information arrives.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16581103/four-customs-valuation-and-tariff-gaps-hiding-between-your-erp-ledger-and-cbp-form-7501
-  pub_date: '2026-12-23T08:00:00'
-  source: SupplyChainBrain
-  title: Four Customs Valuation and Tariff Gaps Hiding Between Your ERP Ledger and
-    CBP Form 7501
-- category: supply-chain
   description: Learn how AI-enabled supply chain execution coordinates orders, warehousing
     and transportation to improve disruption response and protect customer commitments.
   icon: fa-box
@@ -58,22 +109,6 @@ articles:
   source: Supply Chain 24/7
   title: How Can AI Improve Supply Chain Disruption Response?
 - category: supply-chain
-  description: One EU leader accused the U.S. of 'crossing a red line' in its attempt
-    to dictate how other nations should approach trade with...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582703/china-and-eu-threaten-retaliation-over-us-chip-export-controls
-  pub_date: '2026-12-22T18:12:33'
-  source: SupplyChainBrain
-  title: China and EU Threaten Retaliation Over U.S. Chip Export Controls
-- category: supply-chain
-  description: Judge Richard Eaton in Manhattan ordered the government to update its
-    electronic refund system and allow access to more importers...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582686/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers
-  pub_date: '2026-12-22T16:42:36'
-  source: SupplyChainBrain
-  title: U.S. Agrees to Extend Trump Tariff Refunds for Smaller Importers
-- category: supply-chain
   description: OnTrac's Vijay Ramachandran explains how vague delivery estimates at
     checkout could be costing retailers holiday sales.
   icon: fa-box
@@ -81,14 +116,6 @@ articles:
   pub_date: '2026-12-22T15:33:00'
   source: Supply Chain 24/7
   title: The Hidden Cost of Telling Shoppers ‘4–6 Business Days’ at Checkout
-- category: supply-chain
-  description: Colombia said 81% of the value of its exports to the United States
-    would be exempt from the reciprocal tariff, up from 69% currently...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582659/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports
-  pub_date: '2026-12-22T14:44:03'
-  source: SupplyChainBrain
-  title: U.S., Colombia Tie up Trade Deal Easing Tariffs on Key Exports
 - category: supply-chain
   description: Supply Chain 24/7 revisits 10 favorite stories from 2026, from electric
     highways and warehouse robotics to World Cup cargo theft.
@@ -130,22 +157,6 @@ articles:
   pub_date: '2026-12-22T10:36:22'
   source: Circular Online
   title: Skip hire company must pay £11,000 after ‘serious’ fly-tipping offences
-- category: supply-chain
-  description: Costco will look to slash prices on a handful of items starting in
-    the first quarter of 2027, including ribeye steaks, bath tissue...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/industries/retail/article/16582609/costco-to-funnel-tariff-refund-into-price-cuts-for-customers
-  pub_date: '2026-12-22T08:00:00'
-  source: SupplyChainBrain
-  title: Costco to Funnel Tariff Refund into Price Cuts for Customers
-- category: supply-chain
-  description: A foreign company investing in a new U.S. manufacturing or distribution
-    site needs first to hire an operations or supply chain...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/education-professional-development/article/16579964/making-the-first-hire-who-leads-a-foreign-companys-new-us-operation
-  pub_date: '2026-12-22T08:00:00'
-  source: SupplyChainBrain
-  title: 'Making the First Hire: Who Leads a Foreign Company''s New U.S. Operation?'
 - category: supply-chain
   description: Boxes, not forklifts, show up most in warehouse injury reports, and
     lifting and carrying cause most serious injuries, a new OSHA data study finds.
@@ -241,13 +252,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-- category: circular
-  description: The Environment Agency is investigating if a 2,000 tonne illegal waste
-    dump in an industrial unit in Bradford is connected to a separate site in Yorkshire.
-    The post Environment Agency investigates 2,0...
-  icon: fa-recycle
-  link: https://www.circularonline.co.uk/news/environment-agency-investigates-2000-tonne-illegal-waste-site-in-bradford/
-  pub_date: '2026-12-14T11:18:27'
-  source: Circular Online
-  title: Environment Agency investigates 2,000 tonne illegal waste site in Bradford
-last_updated: '2026-12-23T13:11:43.626485'
+last_updated: '2026-12-24T13:20:48.607955'

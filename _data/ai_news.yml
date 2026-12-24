@@ -1,5 +1,32 @@
 articles:
 - category: machine-learning
+  description: What can you build with Claude Code over the holidays? How about your
+    own AI podcast generator, investment research team, or murder mystery game? Here
+    are 5 fun projects to try during the break.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models
+  pub_date: '2026-12-24T13:00:00'
+  source: KDnuggets
+  title: 5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)
+- category: machine-learning
+  description: Discover Nod, an open-source personal AI assistant from the team behind
+    n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate
+    everyday tasks.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer
+  pub_date: '2026-12-23T15:00:00'
+  source: KDnuggets
+  title: The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer
+- category: ai-research
+  description: A leading database-systems researcher, Madden brings a record of scholarly
+    achievement, teaching, and Institute-wide leadership to the role.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223
+  pub_date: '2026-12-23T14:40:00'
+  source: MIT AI News
+  title: Samuel Madden named head of the Department of Electrical Engineering and
+    Computer Science
+- category: machine-learning
   description: Compare six Python libraries that return typed objects from LLM responses
     using retries, constrained decoding, validators, and more.
   icon: fa-chart-bar
@@ -111,23 +138,6 @@ articles:
   pub_date: '2026-12-18T16:00:00'
   source: MIT AI News
   title: Concerto Biosciences is tapping into the power of microbial communities
-- category: machine-learning
-  description: SQL, statistics, and clear metrics answer many business questions without
-    machine learning.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model
-  pub_date: '2026-12-18T15:00:00'
-  source: KDnuggets
-  title: The Data Scientist Who Never Built a Model
-- category: machine-learning
-  description: The AI coding tool space has never been more crowded, and for data
-    scientists, picking the wrong one costs real time. Here's a direct comparison
-    of the three leading contenders in 2026.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict
-  pub_date: '2026-12-18T13:00:00'
-  source: KDnuggets
-  title: 'Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict'
 - category: ai-research
   description: AI models tend to write out all their calculations during training,
     but a new method helps them summarize those calculations, saving memory on hardware
@@ -243,12 +253,4 @@ articles:
   pub_date: '2026-12-09T16:25:00'
   source: MIT AI News
   title: An AI sensor can tell from thin air when someone is taking an antidepressant
-- category: ai-research
-  description: The quantum computing system will enable researchers to work with on-premises
-    hardware to explore the full transformative potential of quantum science and engineering.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209
-  pub_date: '2026-12-09T11:30:00'
-  source: MIT AI News
-  title: MIT to site a Google quantum computer at its new Quantum Systems Laboratory
-last_updated: '2026-12-23T13:11:44.308247'
+last_updated: '2026-12-24T13:20:49.173476'
