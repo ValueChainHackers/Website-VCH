@@ -1,5 +1,29 @@
 articles:
 - category: supply-chain
+  description: The cause of the collapse remains unknown, but the Governor-Elect said
+    local authorities are investigating.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas
+  pub_date: '2026-12-25T08:49:00'
+  source: SupplyChainBrain
+  title: Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas
+- category: supply-chain
+  description: U.S. Central Command has often disputed Iran's nearly daily claims
+    of tankers ablaze in the Strait after not following Iranian...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz
+  pub_date: '2026-12-24T18:20:00'
+  source: SupplyChainBrain
+  title: Iran Claims More Tankers Ablaze in Strait of Hormuz
+- category: supply-chain
+  description: Meanwhile, China is reportedly considering broad new controls on exports
+    of rare earth minerals, including an outright ban,
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions
+  pub_date: '2026-12-24T15:00:43'
+  source: SupplyChainBrain
+  title: U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions
+- category: supply-chain
   description: LTL pricing has always had some variability built in, but what shippers
     are experiencing now reflects genuine structural change...
   icon: fa-truck
@@ -76,30 +100,6 @@ articles:
   pub_date: '2026-12-23T09:28:22'
   source: Circular Online
   title: Bradford Council launch first communal food waste bins for flats
-- category: supply-chain
-  description: This season, the security plan has to protect information as carefully
-    as it protects the cargo.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582682/holiday-hiring-and-long-weekends-give-cargo-thieves-access-and-time
-  pub_date: '2026-12-23T08:24:00'
-  source: SupplyChainBrain
-  title: Holiday Hiring and Long Weekends Give Cargo Thieves Access and Time
-- category: supply-chain
-  description: An AI agent that can act on behalf of procurement executives now needs
-    an additional acceptance test.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582735/procurements-ai-agents-need-a-stop-drill-before-touching-a-purchase-order
-  pub_date: '2026-12-23T08:00:00'
-  source: SupplyChainBrain
-  title: Procurement’s AI Agents Need a Stop Drill Before Touching a Purchase Order
-- category: supply-chain
-  description: The lawsuit alleges that Ford was aware of the potentially deadly defect
-    for years before it issued a recall notice for more than...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582722/ford-faces-wrongful-death-lawsuit-over-vehicle-carbon-monoxide-leak
-  pub_date: '2026-12-23T08:00:00'
-  source: SupplyChainBrain
-  title: Ford Faces Wrongful Death Lawsuit Over Vehicle Carbon Monoxide Leak
 - category: supply-chain
   description: Learn how AI-enabled supply chain execution coordinates orders, warehousing
     and transportation to improve disruption response and protect customer commitments.
@@ -252,4 +252,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-24T13:20:48.607955'
+last_updated: '2026-12-25T13:09:40.266574'

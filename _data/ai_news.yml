@@ -1,4 +1,13 @@
 articles:
+- category: ai-research
+  description: From climate finance and carbon markets to clean energy innovation,
+    the MIT community brought perspectives to global climate discussions that led
+    to real-world progress.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224
+  pub_date: '2026-12-24T16:40:00'
+  source: MIT AI News
+  title: 'MIT at COP31: Progress beyond the negotiating table'
 - category: machine-learning
   description: What can you build with Claude Code over the holidays? How about your
     own AI podcast generator, investment research team, or murder mystery game? Here
@@ -244,13 +253,4 @@ articles:
   source: MIT AI News
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
-- category: ai-research
-  description: An AI model from MIT CSAIL detects signs of antidepressant use from
-    breathing during sleep, which could help clinicians spot a lapse in treatment
-    before symptoms return.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209
-  pub_date: '2026-12-09T16:25:00'
-  source: MIT AI News
-  title: An AI sensor can tell from thin air when someone is taking an antidepressant
-last_updated: '2026-12-24T13:20:49.173476'
+last_updated: '2026-12-25T13:09:40.869855'
