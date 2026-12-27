@@ -1,4 +1,12 @@
 articles:
+- category: machine-learning
+  description: Discover 12 new Python libraries to try in 2027 for data science, machine
+    learning, AI development, web scraping, and automation.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027
+  pub_date: '2026-12-26T13:00:00'
+  source: KDnuggets
+  title: 12 New Python Libraries You Need to Try in 2027
 - category: ai-research
   description: From climate finance and carbon markets to clean energy innovation,
     the MIT community brought perspectives to global climate discussions that led
@@ -121,16 +129,6 @@ articles:
   pub_date: '2026-12-21T13:00:00'
   source: KDnuggets
   title: 'The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped'
-- category: machine-learning
-  description: Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing
-    the latest documentation, researching, personalizing writing, scraping websites,
-    analyzing data, managing notes, building apps,...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing
-  pub_date: '2026-12-19T13:00:00'
-  source: KDnuggets
-  title: 'You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth
-    Installing'
 - category: ai-research
   description: Collage of 2026 research visuals, including a robot in a kitchen, a
     hummingbird, and tiles for Gemini Neon and Gemma 4.
@@ -253,4 +251,4 @@ articles:
   source: MIT AI News
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
-last_updated: '2026-12-26T12:31:57.450119'
+last_updated: '2026-12-27T12:44:36.427868'
