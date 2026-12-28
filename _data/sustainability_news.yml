@@ -1,5 +1,37 @@
 articles:
 - category: supply-chain
+  description: Legislation passed by Congress can become law without a presidential
+    signature if the president neither signs nor vetoes it within...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614349/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law
+  pub_date: '2026-12-28T15:24:33'
+  source: SupplyChainBrain
+  title: Trump Will Not Sign China AI Chip Bill but Will Let It Become Law
+- category: supply-chain
+  description: If the potential of AI is to be fully realized in 2027, businesses
+    will first have to start strengthening the foundations it's...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582819/can-ai-live-up-to-its-promises-for-supply-chains-in-2027
+  pub_date: '2026-12-28T08:40:00'
+  source: SupplyChainBrain
+  title: Can AI Live Up to Its Promises for Supply Chains in 2027?
+- category: supply-chain
+  description: The announcement comes at a delicate moment for the world's two largest
+    economies.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings
+  pub_date: '2026-12-28T08:34:00'
+  source: SupplyChainBrain
+  title: China Completes U.S. Trade Barrier Probes, Holds Back Findings
+- category: supply-chain
+  description: A company can succeed in every major technology investment it undertakes
+    and still fail to allocate its resources effectively...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments
+  pub_date: '2026-12-28T08:27:00'
+  source: SupplyChainBrain
+  title: The Hidden Cost of Technology Investments
+- category: supply-chain
   description: The cause of the collapse remains unknown, but the Governor-Elect said
     local authorities are investigating.
   icon: fa-truck
@@ -59,38 +91,6 @@ articles:
   source: SupplyChainBrain
   title: U.S. Judge Blocks New York City Delivery Driver Protection Law in Win for
     Amazon, Uber
-- category: supply-chain
-  description: The brands that build a real competitive advantage treat each high-volume
-    period as an input into a standing operating plan, not...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16582729/turning-peakseason-lessons-into-a-yearround-operating-strategy
-  pub_date: '2026-12-24T07:15:00'
-  source: SupplyChainBrain
-  title: Turning Peak-Season Lessons into a Year-Round Operating Strategy
-- category: supply-chain
-  description: The U.S. is in a battle with China for commercial dominance in Africa.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582844/us-announces-59b-in-deals-and-commitments-at-the-usafrica-business-summit
-  pub_date: '2026-12-23T20:40:00'
-  source: SupplyChainBrain
-  title: U.S. Announces $5.9B in Deals and Commitments at the U.S.-Africa Business
-    Summit
-- category: supply-chain
-  description: Europe's factories are among the most automated in the world, offering
-    a wealth of know-how, real-world data and a dense network...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/warehousing/warehouse-automation/article/16582839/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china
-  pub_date: '2026-12-23T19:11:21'
-  source: SupplyChainBrain
-  title: Europe Bets on Factory Know-How in AI Robot Race Against U.S., China
-- category: supply-chain
-  description: A Reuters analysis highlights the limits of trade diplomacy in reducing
-    Canada's economic dependence on the U.S.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582778/canada-diversifies-trade-in-tarifffree-sectors-while-manufacturers-struggle
-  pub_date: '2026-12-23T15:01:13'
-  source: SupplyChainBrain
-  title: Canada Diversifies Trade in Tariff-Free Sectors, While Manufacturers Struggle
 - category: circular
   description: Bradford Council have launched its first communal food waste bins to
     residents in low rise flats. The post Bradford Council launch first communal food
@@ -252,4 +252,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-27T12:44:35.829763'
+last_updated: '2026-12-28T15:42:48.673168'
