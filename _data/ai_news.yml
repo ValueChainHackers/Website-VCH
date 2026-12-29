@@ -1,5 +1,23 @@
 articles:
 - category: machine-learning
+  description: Explore the most popular GitHub repositories of 2026, featuring open-source
+    AI agents, agent skills, coding tools, context optimization, workflow automation,
+    and autonomous research.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-10-github-repositories-that-defined-2026-and-are-still-worth-starring
+  pub_date: '2026-12-29T13:00:00'
+  source: KDnuggets
+  title: The 10 GitHub Repositories That Defined 2026 (and Are Still Worth Starring)
+- category: ai-research
+  description: Animation with varying color backgrounds and "2027". Instead of the
+    0 there are different products, one at a time, and a Google search bar over each
+    product
+  icon: fa-google
+  link: https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/
+  pub_date: '2026-12-28T16:00:00'
+  source: Google AI Blog
+  title: 6 ways to stick to your 2027 resolutions with Search
+- category: machine-learning
   description: Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for
     tracing, evaluating and self-hosting AI agents, with the same example agent instrumented
     in each so you can pick the right one for y...
@@ -120,15 +138,6 @@ articles:
   pub_date: '2026-12-21T16:00:00'
   source: Google AI Blog
   title: 70 of our most helpful tips and prompts of 2026
-- category: machine-learning
-  description: Recent advances in AI and quantum computing are challenging modern
-    encryption, from online banking to Bitcoin. Here's why the threat is real and
-    why we need cryptographically agile systems that can ev...
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready
-  pub_date: '2026-12-21T15:00:00'
-  source: KDnuggets
-  title: 'AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?'
 - category: ai-research
   description: Collage of 2026 research visuals, including a robot in a kitchen, a
     hummingbird, and tiles for Gemini Neon and Gemma 4.
@@ -209,14 +218,6 @@ articles:
   source: Google AI Blog
   title: How scientists really use AI, according to new data
 - category: ai-research
-  description: Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At
-    the top right is the Google G
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
-  pub_date: '2026-12-15T14:00:00'
-  source: Google AI Blog
-  title: 3 things we learned from 60 million AI interactions
-- category: ai-research
   description: As the college's inaugural dean, Huttenlocher advanced research and
     educational programs at the forefront of computing and AI, reaching broadly across
     the Institute.
@@ -251,4 +252,4 @@ articles:
   source: MIT AI News
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
-last_updated: '2026-12-28T15:42:49.476833'
+last_updated: '2026-12-29T14:38:12.054590'

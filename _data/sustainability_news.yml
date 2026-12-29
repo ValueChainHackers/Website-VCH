@@ -1,5 +1,54 @@
 articles:
 - category: supply-chain
+  description: Just seven months ago the company was valued at $1 billion in a proposed
+    transaction to take it public.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop
+  pub_date: '2026-12-29T08:31:00'
+  source: SupplyChainBrain
+  title: UniUni Shuts up Shop
+- category: supply-chain
+  description: A U.S. appeals court had found that the Pentagon had violated Chinese
+    lidar maker Hesai's rights by blacklisting it without giving...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614401/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows
+  pub_date: '2026-12-29T08:09:00'
+  source: SupplyChainBrain
+  title: U.S. Removes CXMT from Pentagon's List of Chinese Military Companies, Notice
+    Shows
+- category: supply-chain
+  description: Sustainable building strategies increasingly consider flexibility for
+    automation, robotics and evolving logistics systems while...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16614395/a-blueprint-for-clientarchitect-collaboration-for-warehouse-sustainability
+  pub_date: '2026-12-29T08:01:00'
+  source: SupplyChainBrain
+  title: A Blueprint for Client-Architect Collaboration for Warehouse Sustainability
+- category: supply-chain
+  description: AI can help write, monitor and update the deterministic logic that
+    runs an operation, but it should work within limits established...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16614388/ainative-or-aiadded-how-to-tell-the-difference-in-warehouse-software
+  pub_date: '2026-12-29T07:45:00'
+  source: SupplyChainBrain
+  title: AI-Native or AI-Added? How to Tell the Difference in Warehouse Software
+- category: supply-chain
+  description: Construction work is expected to begin in 2028, with extra cargo operations
+    to commence when a new berth is completed in early...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal
+  pub_date: '2026-12-28T20:41:54'
+  source: SupplyChainBrain
+  title: CMA CGM, Los Angeles Port to Invest $1B to Expand Container Terminal
+- category: supply-chain
+  description: The recruiting, sales, and lead-generation online platform compared
+    searches from January through June 2025 with the same months...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/article/16614370/signalhire-releases-sc-search-activity-data-for-first-half-of-2026
+  pub_date: '2026-12-28T17:54:29'
+  source: SupplyChainBrain
+  title: SignalHire Releases SC Search Activity Data for First Half of 2026
+- category: supply-chain
   description: Legislation passed by Congress can become law without a presidential
     signature if the president neither signs nor vetoes it within...
   icon: fa-truck
@@ -31,47 +80,6 @@ articles:
   pub_date: '2026-12-28T08:27:00'
   source: SupplyChainBrain
   title: The Hidden Cost of Technology Investments
-- category: supply-chain
-  description: The cause of the collapse remains unknown, but the Governor-Elect said
-    local authorities are investigating.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/warehousing/article/16583014/gina-hinojosa-responds-to-deadly-warehouse-collapse-in-south-texas
-  pub_date: '2026-12-25T08:49:00'
-  source: SupplyChainBrain
-  title: Gina Hinojosa Responds to Deadly Warehouse Collapse in South Texas
-- category: supply-chain
-  description: U.S. Central Command has often disputed Iran's nearly daily claims
-    of tankers ablaze in the Strait after not following Iranian...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16582910/iran-claims-more-tankers-ablaze-in-strait-of-hormuz
-  pub_date: '2026-12-24T18:20:00'
-  source: SupplyChainBrain
-  title: Iran Claims More Tankers Ablaze in Strait of Hormuz
-- category: supply-chain
-  description: Meanwhile, China is reportedly considering broad new controls on exports
-    of rare earth minerals, including an outright ban,
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582909/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions
-  pub_date: '2026-12-24T15:00:43'
-  source: SupplyChainBrain
-  title: U.S., China Agree to Extend Trade Truce for Six Months Despite Chip Tensions
-- category: supply-chain
-  description: LTL pricing has always had some variability built in, but what shippers
-    are experiencing now reflects genuine structural change...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ltl-truckload-services/article/16581693/why-ltl-freight-rates-are-becoming-harder-to-predict
-  pub_date: '2026-12-24T09:02:00'
-  source: SupplyChainBrain
-  title: Why LTL Freight Rates Are Becoming Harder to Predict
-- category: supply-chain
-  description: The 'terrible fact' facing policymakers in the aftermath of the crash
-    was that it was preventable, said Representative Don Beyer...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16582850/two-years-after-deadly-potomac-plane-crash-congress-passes-major-air-safety-bill
-  pub_date: '2026-12-24T08:55:00'
-  source: SupplyChainBrain
-  title: Two Years After Deadly Potomac Plane Crash, Congress Passes Major Air Safety
-    Bill
 - category: circular
   description: The director of a building firm in Essex has been sentenced to 12 months
     in prison, suspended for a year, after 10,000 tonnes of waste was stored illegally
@@ -82,15 +90,6 @@ articles:
   source: Circular Online
   title: Man handed suspended prison term after illegally storing 10,000 tonnes of
     waste
-- category: supply-chain
-  description: The judge ruled the law, requiring app-based delivery services to have
-    just cause to deactivate drivers, would interfere with...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/hr-labor-management/article/16582847/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber
-  pub_date: '2026-12-24T08:24:00'
-  source: SupplyChainBrain
-  title: U.S. Judge Blocks New York City Delivery Driver Protection Law in Win for
-    Amazon, Uber
 - category: circular
   description: Bradford Council have launched its first communal food waste bins to
     residents in low rise flats. The post Bradford Council launch first communal food
@@ -252,4 +251,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-28T15:42:48.673168'
+last_updated: '2026-12-29T14:38:11.540628'
