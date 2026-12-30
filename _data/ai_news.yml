@@ -1,5 +1,30 @@
 articles:
 - category: machine-learning
+  description: From zero-shot basics to production-grade techniques, here's how to
+    get consistent, reliable results from large language models in your data science
+    work.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026
+  pub_date: '2026-12-30T13:00:00'
+  source: KDnuggets
+  title: The Prompt Engineering Toolkit Every Data Scientist Needs in 2026
+- category: ai-research
+  description: Large cream 2026 over a dark grid of animated 3D colored blocks displaying
+    Google product, hardware, and AI launch visuals
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/
+  pub_date: '2026-12-29T15:00:00'
+  source: Google AI Blog
+  title: 60 of our biggest announcements in 2026
+- category: ai-research
+  description: Curved arc highlighting Frontier & creative models above cards for
+    Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.
+  icon: fa-google
+  link: https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/
+  pub_date: '2026-12-29T15:00:00'
+  source: Google AI Blog
+  title: The latest AI news we announced in December 2026
+- category: machine-learning
   description: Explore the most popular GitHub repositories of 2026, featuring open-source
     AI agents, agent skills, coding tools, context optimization, workflow automation,
     and autonomous research.
@@ -113,15 +138,6 @@ articles:
   source: KDnuggets
   title: 'Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready
     Asyncio'
-- category: machine-learning
-  description: Explore free AI engineering courses to learn AI agents, agentic RAG,
-    context engineering, harness engineering, agent evaluation, LLM fine-tuning, and
-    vision-language models over the holiday break.
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break
-  pub_date: '2026-12-22T13:00:00'
-  source: KDnuggets
-  title: 7 Free Courses to Learn AI Engineering Over the Holiday Break
 - category: ai-research
   description: A new system navigates fluctuating conditions to determine how hydrogen
     electrolyzers should ramp up or down, minimizing materials degradation.
@@ -201,23 +217,6 @@ articles:
   source: Google AI Blog
   title: A more helpful creative agent in Google Flow
 - category: ai-research
-  description: Abstract 3D digital art featuring a complex composition of translucent
-    frosted glass ribbons, blue molecular geometric lattice structures, thin gold
-    rods, and smooth spheres arranged on a stone pedest...
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-  pub_date: '2026-12-15T17:30:00'
-  source: Google AI Blog
-  title: How Gemini 4 is helping scientists accelerate their research
-- category: ai-research
-  description: 'Dark blue graphic with a glowing mesh of connected dots and the text
-    "Google AI & Economy. AI in Science: Early insights."'
-  icon: fa-google
-  link: https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
-  pub_date: '2026-12-15T15:00:00'
-  source: Google AI Blog
-  title: How scientists really use AI, according to new data
-- category: ai-research
   description: As the college's inaugural dean, Huttenlocher advanced research and
     educational programs at the forefront of computing and AI, reaching broadly across
     the Institute.
@@ -252,4 +251,4 @@ articles:
   source: MIT AI News
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
-last_updated: '2026-12-29T14:38:12.054590'
+last_updated: '2026-12-30T13:44:40.076768'

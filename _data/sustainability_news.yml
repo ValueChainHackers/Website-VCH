@@ -1,5 +1,53 @@
 articles:
 - category: supply-chain
+  description: In 2027, manufacturing organizations will have to factor tariffs into
+    their decision-making in ways many haven't before.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/business-strategy-alignment/article/16581757/beyond-compliance-how-tariffs-are-a-business-strategy-driver
+  pub_date: '2026-12-30T08:00:00'
+  source: SupplyChainBrain
+  title: 'Beyond Compliance: How Tariffs Are a Business Strategy Driver'
+- category: supply-chain
+  description: The best humanitarian responses come from changing what's possible
+    by instilling readiness. There lies the foundation of better...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/supply-chains-in-crisis/article/16582007/the-readiness-formula-for-better-humanitarian-aid
+  pub_date: '2026-12-30T08:00:00'
+  source: SupplyChainBrain
+  title: The Readiness Formula for Better Humanitarian Aid
+- category: supply-chain
+  description: The cost of shipping a 40-foot container from Asia to the U.S. West
+    Coast rose by 11% to $7,393 over the two-week period that...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16614435/ocean-freight-rates-jump-ahead-of-lunar-new-year-tariff-deadline
+  pub_date: '2026-12-30T08:00:00'
+  source: SupplyChainBrain
+  title: Ocean Freight Rates Jump Ahead of Lunar New Year, Tariff Deadline
+- category: supply-chain
+  description: The probe also now includes nearly all Teslas on U.S. roads, spanning
+    3.7 million Model S, X, 3, Y and Cybertruck vehicles with...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16614441/us-regulator-expands-tesla-door-handle-probe-to-37m-vehicles
+  pub_date: '2026-12-30T08:00:00'
+  source: SupplyChainBrain
+  title: U.S. Regulator Expands Tesla Door Handle Probe to 3.7M Vehicles
+- category: supply-chain
+  description: Trump singled out American grocery giant Kroger, which previously announced
+    plans to cut 3,000 U.S. jobs in corporate positions...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-supply-chain-management/article/16614429/trump-issues-call-to-curb-corporate-offshoring
+  pub_date: '2026-12-29T18:44:46'
+  source: SupplyChainBrain
+  title: Trump Issues Call to Curb Corporate Offshoring
+- category: supply-chain
+  description: Taiwan Premier Cho Jung-tai said Taiwan can share economic growth with
+    its partners and build 'non-red' supply chains with like-minded...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614415/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift
+  pub_date: '2026-12-29T14:47:06'
+  source: SupplyChainBrain
+  title: Trump's Remarks Raise Concerns in Taiwan Over U.S. Policy Shift
+- category: supply-chain
   description: Just seven months ago the company was valued at $1 billion in a proposed
     transaction to take it public.
   icon: fa-truck
@@ -32,54 +80,6 @@ articles:
   pub_date: '2026-12-29T07:45:00'
   source: SupplyChainBrain
   title: AI-Native or AI-Added? How to Tell the Difference in Warehouse Software
-- category: supply-chain
-  description: Construction work is expected to begin in 2028, with extra cargo operations
-    to commence when a new berth is completed in early...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/global-gateways/article/16614403/cma-cgm-los-angeles-port-to-invest-1b-to-expand-container-terminal
-  pub_date: '2026-12-28T20:41:54'
-  source: SupplyChainBrain
-  title: CMA CGM, Los Angeles Port to Invest $1B to Expand Container Terminal
-- category: supply-chain
-  description: The recruiting, sales, and lead-generation online platform compared
-    searches from January through June 2025 with the same months...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/article/16614370/signalhire-releases-sc-search-activity-data-for-first-half-of-2026
-  pub_date: '2026-12-28T17:54:29'
-  source: SupplyChainBrain
-  title: SignalHire Releases SC Search Activity Data for First Half of 2026
-- category: supply-chain
-  description: Legislation passed by Congress can become law without a presidential
-    signature if the president neither signs nor vetoes it within...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614349/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law
-  pub_date: '2026-12-28T15:24:33'
-  source: SupplyChainBrain
-  title: Trump Will Not Sign China AI Chip Bill but Will Let It Become Law
-- category: supply-chain
-  description: If the potential of AI is to be fully realized in 2027, businesses
-    will first have to start strengthening the foundations it's...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/technology/artificial-intelligence/article/16582819/can-ai-live-up-to-its-promises-for-supply-chains-in-2027
-  pub_date: '2026-12-28T08:40:00'
-  source: SupplyChainBrain
-  title: Can AI Live Up to Its Promises for Supply Chains in 2027?
-- category: supply-chain
-  description: The announcement comes at a delicate moment for the world's two largest
-    economies.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16583574/china-completes-us-trade-barrier-probes-holds-back-findings
-  pub_date: '2026-12-28T08:34:00'
-  source: SupplyChainBrain
-  title: China Completes U.S. Trade Barrier Probes, Holds Back Findings
-- category: supply-chain
-  description: A company can succeed in every major technology investment it undertakes
-    and still fail to allocate its resources effectively...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/article/16581112/the-hidden-cost-of-technology-investments
-  pub_date: '2026-12-28T08:27:00'
-  source: SupplyChainBrain
-  title: The Hidden Cost of Technology Investments
 - category: circular
   description: The director of a building firm in Essex has been sentenced to 12 months
     in prison, suspended for a year, after 10,000 tonnes of waste was stored illegally
@@ -251,4 +251,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-29T14:38:11.540628'
+last_updated: '2026-12-30T13:44:39.541172'
