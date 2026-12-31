@@ -1,5 +1,29 @@
 articles:
 - category: supply-chain
+  description: The two ports introduced a mandatory appointment system in 2018 to
+    address congestion, which the FMC alleges has been less effective...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614498/fmc-opens-probe-into-truck-fees-at-los-angeles-long-beach-ports
+  pub_date: '2026-12-30T19:26:00'
+  source: SupplyChainBrain
+  title: FMC Opens Probe into Truck Fees at Los Angeles, Long Beach Ports
+- category: supply-chain
+  description: An investigation into the defect was first launched in 2019 after reports
+    that certain Hyundai and Kia vehicles with four-cylinder...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/industries/automotive/article/16614494/kia-hyundai-reach-80m-settlement-over-engine-fire-defect
+  pub_date: '2026-12-30T17:52:20'
+  source: SupplyChainBrain
+  title: Kia, Hyundai Reach $80M Settlement Over Engine Fire Defect
+- category: supply-chain
+  description: Beijing has opposed the legislation that U.S. President Donald Trump
+    said he will allow to become law without his signature.
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16614476/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill
+  pub_date: '2026-12-30T14:11:09'
+  source: SupplyChainBrain
+  title: China Blames Taiwan for Betraying its Own Interests over U.S. Chip Bill
+- category: supply-chain
   description: In 2027, manufacturing organizations will have to factor tariffs into
     their decision-making in ways many haven't before.
   icon: fa-truck
@@ -19,10 +43,10 @@ articles:
   description: The cost of shipping a 40-foot container from Asia to the U.S. West
     Coast rose by 11% to $7,393 over the two-week period that...
   icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16614435/ocean-freight-rates-jump-ahead-of-lunar-new-year-tariff-deadline
+  link: https://www.supplychainbrain.com/logistics/ocean-transportation/article/16614435/ocean-freight-rates-rise-ahead-of-lunar-new-year-tariff-deadline
   pub_date: '2026-12-30T08:00:00'
   source: SupplyChainBrain
-  title: Ocean Freight Rates Jump Ahead of Lunar New Year, Tariff Deadline
+  title: Ocean Freight Rates Rise Ahead of Lunar New Year, Tariff Deadline
 - category: supply-chain
   description: The probe also now includes nearly all Teslas on U.S. roads, spanning
     3.7 million Model S, X, 3, Y and Cybertruck vehicles with...
@@ -55,31 +79,6 @@ articles:
   pub_date: '2026-12-29T08:31:00'
   source: SupplyChainBrain
   title: UniUni Shuts up Shop
-- category: supply-chain
-  description: A U.S. appeals court had found that the Pentagon had violated Chinese
-    lidar maker Hesai's rights by blacklisting it without giving...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614401/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows
-  pub_date: '2026-12-29T08:09:00'
-  source: SupplyChainBrain
-  title: U.S. Removes CXMT from Pentagon's List of Chinese Military Companies, Notice
-    Shows
-- category: supply-chain
-  description: Sustainable building strategies increasingly consider flexibility for
-    automation, robotics and evolving logistics systems while...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16614395/a-blueprint-for-clientarchitect-collaboration-for-warehouse-sustainability
-  pub_date: '2026-12-29T08:01:00'
-  source: SupplyChainBrain
-  title: A Blueprint for Client-Architect Collaboration for Warehouse Sustainability
-- category: supply-chain
-  description: AI can help write, monitor and update the deterministic logic that
-    runs an operation, but it should work within limits established...
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/blogs/think-tank/blog/16614388/ainative-or-aiadded-how-to-tell-the-difference-in-warehouse-software
-  pub_date: '2026-12-29T07:45:00'
-  source: SupplyChainBrain
-  title: AI-Native or AI-Added? How to Tell the Difference in Warehouse Software
 - category: circular
   description: The director of a building firm in Essex has been sentenced to 12 months
     in prison, suspended for a year, after 10,000 tonnes of waste was stored illegally
@@ -251,4 +250,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-30T13:44:39.541172'
+last_updated: '2026-12-31T13:57:43.804480'

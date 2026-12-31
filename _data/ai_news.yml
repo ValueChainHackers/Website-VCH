@@ -1,5 +1,23 @@
 articles:
 - category: machine-learning
+  description: Here are the 10 articles you read the most this year, plus 10 more
+    that came close.
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026
+  pub_date: '2026-12-31T13:00:00'
+  source: KDnuggets
+  title: 'Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles
+    of 2026'
+- category: machine-learning
+  description: Learn what vibe coding really means, what changed in 2026, and how
+    the nine layers of a modern stack fit together, with tools to pick for each layer
+    and two starter stacks for developers and non-devel...
+  icon: fa-chart-bar
+  link: https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding
+  pub_date: '2026-12-30T15:00:00'
+  source: KDnuggets
+  title: The 2027 Tech Stack for Vibe Coding
+- category: machine-learning
   description: From zero-shot basics to production-grade techniques, here's how to
     get consistent, reliable results from large language models in your data science
     work.
@@ -120,24 +138,6 @@ articles:
   pub_date: '2026-12-22T18:25:40'
   source: KDnuggets
   title: 'AI for Business Automation: Build and Run a Company With AI Agents'
-- category: machine-learning
-  description: 'Guardio vs Bitdefender: Guardio''s browser-focused scam and phishing
-    protection next to Bitdefender Total Security''s broader device defences.'
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite
-  pub_date: '2026-12-22T16:53:47'
-  source: KDnuggets
-  title: 'Guardio vs Bitdefender: Browser Protection or Full Suite'
-- category: machine-learning
-  description: 'Build a batch URL checker in Python four ways: a sequential loop,
-    threading, asyncio, and a production-level version with semaphores, timeouts,
-    and queuing. Compare their speed and resilience for I/O-...'
-  icon: fa-chart-bar
-  link: https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio
-  pub_date: '2026-12-22T15:00:00'
-  source: KDnuggets
-  title: 'Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready
-    Asyncio'
 - category: ai-research
   description: A new system navigates fluctuating conditions to determine how hydrogen
     electrolyzers should ramp up or down, minimizing materials degradation.
@@ -251,4 +251,4 @@ articles:
   source: MIT AI News
   title: Data centers can produce pollution that is detectable from space, MIT study
     finds
-last_updated: '2026-12-30T13:44:40.076768'
+last_updated: '2026-12-31T13:57:44.460325'
