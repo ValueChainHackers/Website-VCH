@@ -1,4 +1,12 @@
 articles:
+- category: ai-research
+  description: MIT researchers developed a way to simulate the effect of microstructural
+    defects in the superconducting magnets that enable smaller fusion reactors.
+  icon: fa-graduation-cap
+  link: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+  pub_date: '2026-12-31T16:00:00'
+  source: MIT AI News
+  title: AI-powered approach could unlock more powerful magnets for fusion energy
 - category: machine-learning
   description: Here are the 10 articles you read the most this year, plus 10 more
     that came close.
@@ -242,13 +250,4 @@ articles:
   pub_date: '2026-12-09T22:15:00'
   source: MIT AI News
   title: Tackling society’s biggest challenges with interdisciplinary expertise
-- category: ai-research
-  description: Engineers used satellite observations to show a significant spike in
-    nitrogen oxide emissions from a major data center in the U.S.
-  icon: fa-graduation-cap
-  link: https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208
-  pub_date: '2026-12-09T19:20:00'
-  source: MIT AI News
-  title: Data centers can produce pollution that is detectable from space, MIT study
-    finds
-last_updated: '2026-12-31T13:57:44.460325'
+last_updated: '2027-01-01T14:35:49.289314'

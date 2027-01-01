@@ -1,5 +1,13 @@
 articles:
 - category: supply-chain
+  description: The proposal would require ships operating in designated Arctic waters
+    to switch from heavier, more polluting fuels to cleaner...
+  icon: fa-truck
+  link: https://www.supplychainbrain.com/general-scm/regulation-compliance/article/16614503/imo-to-weigh-proposal-to-cut-arctic-black-carbon-emissions
+  pub_date: '2027-01-01T10:52:00'
+  source: SupplyChainBrain
+  title: IMO to Weigh Proposal to Cut Arctic Black Carbon Emissions
+- category: supply-chain
   description: The two ports introduced a mandatory appointment system in 2018 to
     address congestion, which the FMC alleges has been less effective...
   icon: fa-truck
@@ -71,14 +79,6 @@ articles:
   pub_date: '2026-12-29T14:47:06'
   source: SupplyChainBrain
   title: Trump's Remarks Raise Concerns in Taiwan Over U.S. Policy Shift
-- category: supply-chain
-  description: Just seven months ago the company was valued at $1 billion in a proposed
-    transaction to take it public.
-  icon: fa-truck
-  link: https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop
-  pub_date: '2026-12-29T08:31:00'
-  source: SupplyChainBrain
-  title: UniUni Shuts up Shop
 - category: circular
   description: The director of a building firm in Essex has been sentenced to 12 months
     in prison, suspended for a year, after 10,000 tonnes of waste was stored illegally
@@ -250,4 +250,4 @@ articles:
   pub_date: '2026-12-15T10:04:53'
   source: Circular Online
   title: PM visits illegal waste site on King’s land as clean-up progresses
-last_updated: '2026-12-31T13:57:43.804480'
+last_updated: '2027-01-01T14:35:48.812219'
